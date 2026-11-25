@@ -1,0 +1,775 @@
+# Copyright (C) 2026 VISITAZO
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: VISITAZO 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/visitazo-theme\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-25T07:07:54+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: visitazo\n"
+
+#. Theme Name of the theme
+#. Author of the theme
+#: style.css
+#: functions.php:68
+#: patterns/page-header.php:14
+msgid "VISITAZO"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://example.com/visitazo"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Tema de bloques ligero para VISITAZO, producción audiovisual y marketing inmobiliario en Puerto Vallarta y Bahía de Banderas. Incluye patrones editables para Inicio, Servicios, Portafolio, Nosotros, Contacto y Aviso de privacidad. Se recomienda usarlo junto con el plugin VISITAZO Core (formulario de cotización, portafolio, WhatsApp, SEO y analítica con consentimiento)."
+msgstr ""
+
+#: functions.php:69
+msgid "Secciones del sitio VISITAZO."
+msgstr ""
+
+#: functions.php:75
+msgid "VISITAZO · Páginas completas"
+msgstr ""
+
+#: functions.php:76
+msgid "Composiciones completas de página."
+msgstr ""
+
+#: functions.php:141
+msgid "Aviso para administradores: activa el plugin «VISITAZO Core» para mostrar esta sección."
+msgstr ""
+
+#: functions.php:153
+msgid "El tema VISITAZO funciona mejor con el plugin «VISITAZO Core» (formulario de cotización, portafolio, WhatsApp, SEO y analítica). Instálalo y actívalo desde Plugins."
+msgstr ""
+
+#: patterns/about.php
+msgctxt "Pattern title"
+msgid "Nosotros (sección)"
+msgstr ""
+
+#: patterns/about.php
+msgctxt "Pattern description"
+msgid "Texto de presentación de la marca."
+msgstr ""
+
+#: patterns/about.php:14
+msgid "VISITAZO nace para ayudar a profesionales inmobiliarios a presentar sus propiedades con imágenes que comuniquen su verdadero valor."
+msgstr ""
+
+#: patterns/about.php:18
+msgid "Combinamos producción visual y marketing digital con un enfoque local en Puerto Vallarta y Bahía de Banderas."
+msgstr ""
+
+#: patterns/about.php:22
+msgid "No somos una inmobiliaria ni un portal de compraventa: trabajamos con asesores, agencias, propietarios, administradores de propiedades y desarrolladores para que su inventario se presente con la calidad que merece."
+msgstr ""
+
+#: patterns/about.php:28
+msgid "Ilustración de demostración: terraza con alberca frente al mar"
+msgstr ""
+
+#: patterns/about.php:36
+msgid "Lo que nos importa"
+msgstr ""
+
+#: patterns/about.php:40
+msgid "Imágenes honestas que muestren la propiedad tal como es, en su mejor luz."
+msgstr ""
+
+#: patterns/about.php:46
+msgid "Cómo lo hacemos"
+msgstr ""
+
+#: patterns/about.php:50
+msgid "Planeamos cada producción según la propiedad, el canal donde se publicará y el público al que va dirigida."
+msgstr ""
+
+#: patterns/about.php:56
+msgid "Dónde trabajamos"
+msgstr ""
+
+#: patterns/about.php:60
+msgid "Puerto Vallarta, Riviera Nayarit y Bahía de Banderas, con cobertura sujeta a confirmación."
+msgstr ""
+
+#: patterns/benefits.php
+msgctxt "Pattern title"
+msgid "Beneficios"
+msgstr ""
+
+#: patterns/benefits.php
+msgctxt "Pattern description"
+msgid "Tres beneficios sin promesas de resultados."
+msgstr ""
+
+#: patterns/benefits.php:15
+msgid "Por qué VISITAZO"
+msgstr ""
+
+#: patterns/benefits.php:19
+msgid "Una presentación a la altura de tu propiedad"
+msgstr ""
+
+#: patterns/benefits.php:23
+msgid "La primera impresión de una propiedad suele ocurrir en una pantalla. Cuidamos esa impresión de principio a fin."
+msgstr ""
+
+#: patterns/benefits.php:31
+msgid "Presentación profesional"
+msgstr ""
+
+#: patterns/benefits.php:35
+msgid "Composición, luz y edición cuidadas para que los espacios se vean amplios, reales y atractivos."
+msgstr ""
+
+#: patterns/benefits.php:41
+msgid "Contenido optimizado por canal"
+msgstr ""
+
+#: patterns/benefits.php:45
+msgid "Formatos y proporciones pensados para portales, sitio web, redes sociales y WhatsApp."
+msgstr ""
+
+#: patterns/benefits.php:51
+msgid "Atención local"
+msgstr ""
+
+#: patterns/benefits.php:55
+msgid "Conocemos Puerto Vallarta y Bahía de Banderas, su luz, sus distancias y lo que buscan quienes compran o rentan aquí."
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern title"
+msgid "Contacto (formulario completo)"
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern description"
+msgid "Formulario completo de cotización, WhatsApp y datos de contacto."
+msgstr ""
+
+#: patterns/contact.php:22
+msgid "Otras formas de contacto"
+msgstr ""
+
+#: patterns/contact.php:34
+msgid "Qué pasa después"
+msgstr ""
+
+#: patterns/contact.php:39
+msgid "Revisamos tu solicitud y la información de la propiedad."
+msgstr ""
+
+#: patterns/contact.php:43
+msgid "Te contactamos por el medio que nos indicaste para afinar detalles."
+msgstr ""
+
+#: patterns/contact.php:47
+msgid "Te enviamos una propuesta con alcance y condiciones."
+msgstr ""
+
+#: patterns/coverage.php
+msgctxt "Pattern title"
+msgid "Cobertura geográfica"
+msgstr ""
+
+#: patterns/coverage.php
+msgctxt "Pattern description"
+msgid "Localidades atendidas (propuesta editable sujeta a confirmación)."
+msgstr ""
+
+#: patterns/coverage.php:15
+msgid "Cobertura"
+msgstr ""
+
+#: patterns/coverage.php:19
+msgid "Puerto Vallarta y Bahía de Banderas"
+msgstr ""
+
+#: patterns/coverage.php:23
+msgid "Trabajamos en estas zonas. Si tu propiedad está en otra localidad cercana, escríbenos y confirmamos disponibilidad."
+msgstr ""
+
+#: patterns/coverage.php:55
+msgid "Cobertura sujeta a confirmación según fecha y tipo de producción."
+msgstr ""
+
+#: patterns/cta-quote.php
+msgctxt "Pattern title"
+msgid "CTA final con formulario breve"
+msgstr ""
+
+#: patterns/cta-quote.php
+msgctxt "Pattern description"
+msgid "Llamada a la acción final con formulario breve de cotización."
+msgstr ""
+
+#: patterns/cta-quote.php:15
+msgid "Cotización"
+msgstr ""
+
+#: patterns/cta-quote.php:19
+msgid "¿Tienes una propiedad que presentar?"
+msgstr ""
+
+#: patterns/cta-quote.php:23
+msgid "Déjanos tus datos y te enviaremos una propuesta según la propiedad y los servicios que necesitas."
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero principal"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern description"
+msgid "Imagen de gran formato con título, subtítulo y dos llamadas a la acción."
+msgstr ""
+
+#: patterns/hero.php:11
+#: patterns/hero.php:12
+msgid "Ilustración de demostración: villa con alberca frente a la bahía al atardecer"
+msgstr ""
+
+#: patterns/hero.php:13
+msgid "Puerto Vallarta · Riviera Nayarit"
+msgstr ""
+
+#: patterns/hero.php:17
+msgid "Hacemos que tus propiedades destaquen."
+msgstr ""
+
+#: patterns/hero.php:21
+msgid "Fotografía, video y marketing inmobiliario en Puerto Vallarta y Riviera Nayarit."
+msgstr ""
+
+#: patterns/hero.php:26
+#: patterns/page-contact.php:19
+msgid "Solicita una cotización"
+msgstr ""
+
+#: patterns/hero.php:30
+msgid "Explora nuestros servicios"
+msgstr ""
+
+#: patterns/hero.php:35
+msgid "Ilustración de demostración · reemplázala por una fotografía real"
+msgstr ""
+
+#: patterns/packages.php
+msgctxt "Pattern title"
+msgid "Paquetes y precios (oculto hasta aprobación)"
+msgstr ""
+
+#: patterns/packages.php
+msgctxt "Pattern description"
+msgid "Tabla de paquetes con marcadores. No está incluida en ninguna página: insértala solo cuando el negocio apruebe precios."
+msgstr ""
+
+#: patterns/packages.php:12
+msgid "Plantilla de paquetes: sustituye todos los campos entre corchetes por información aprobada antes de publicar. Elimina este aviso al terminar."
+msgstr ""
+
+#: patterns/packages.php:16
+msgid "Paquetes"
+msgstr ""
+
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "Página: Nosotros"
+msgstr ""
+
+#: patterns/page-about.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página Nosotros."
+msgstr ""
+
+#: patterns/page-about.php:15
+msgid "Nosotros"
+msgstr ""
+
+#: patterns/page-about.php:19
+msgid "Imágenes que comunican el valor de cada propiedad"
+msgstr ""
+
+#: patterns/page-about.php:23
+msgid "Producción visual y marketing digital con enfoque local."
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Página: Contacto / Cotización"
+msgstr ""
+
+#: patterns/page-contact.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página de contacto y cotización."
+msgstr ""
+
+#: patterns/page-contact.php:15
+msgid "Contacto"
+msgstr ""
+
+#: patterns/page-contact.php:23
+msgid "Cuéntanos sobre tu propiedad y los servicios que te interesan. Te responderemos por el medio que prefieras."
+msgstr ""
+
+#: patterns/page-header.php
+msgctxt "Pattern title"
+msgid "Encabezado de página interior"
+msgstr ""
+
+#: patterns/page-header.php
+msgctxt "Pattern description"
+msgid "Título y entrada para páginas interiores."
+msgstr ""
+
+#: patterns/page-header.php:18
+msgid "Título de la página"
+msgstr ""
+
+#: patterns/page-header.php:22
+msgid "Entrada breve de la página."
+msgstr ""
+
+#: patterns/page-home.php
+msgctxt "Pattern title"
+msgid "Página: Inicio"
+msgstr ""
+
+#: patterns/page-home.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página de inicio."
+msgstr ""
+
+#: patterns/page-portfolio.php
+msgctxt "Pattern title"
+msgid "Página: Portafolio"
+msgstr ""
+
+#: patterns/page-portfolio.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página de portafolio."
+msgstr ""
+
+#: patterns/page-portfolio.php:15
+msgid "Portafolio"
+msgstr ""
+
+#: patterns/page-portfolio.php:19
+msgid "Proyectos"
+msgstr ""
+
+#: patterns/page-portfolio.php:23
+msgid "Una selección de producciones de fotografía, video, dron y contenido para redes."
+msgstr ""
+
+#: patterns/page-services.php
+msgctxt "Pattern title"
+msgid "Página: Servicios"
+msgstr ""
+
+#: patterns/page-services.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página de servicios."
+msgstr ""
+
+#: patterns/page-services.php:15
+#: patterns/services-grid.php:14
+msgid "Servicios"
+msgstr ""
+
+#: patterns/page-services.php:19
+msgid "Producción visual y marketing para bienes raíces"
+msgstr ""
+
+#: patterns/page-services.php:23
+msgid "Fotografía, video, dron, contenido para redes y campañas digitales para presentar propiedades en Puerto Vallarta y Riviera Nayarit."
+msgstr ""
+
+#: patterns/portfolio-full.php
+msgctxt "Pattern title"
+msgid "Portafolio (completo con filtros)"
+msgstr ""
+
+#: patterns/portfolio-full.php
+msgctxt "Pattern description"
+msgid "Rejilla completa de proyectos con filtros por categoría."
+msgstr ""
+
+#: patterns/portfolio-home.php
+msgctxt "Pattern title"
+msgid "Portafolio (vista previa)"
+msgstr ""
+
+#: patterns/portfolio-home.php
+msgctxt "Pattern description"
+msgid "Muestra los proyectos publicados. Si no hay proyectos, la sección no se muestra a los visitantes."
+msgstr ""
+
+#: patterns/privacy.php
+msgctxt "Pattern title"
+msgid "Aviso de privacidad (borrador)"
+msgstr ""
+
+#: patterns/privacy.php
+msgctxt "Pattern description"
+msgid "Borrador de aviso de privacidad, pendiente de revisión legal."
+msgstr ""
+
+#: patterns/privacy.php:12
+msgid "BORRADOR PENDIENTE DE REVISIÓN."
+msgstr ""
+
+#: patterns/privacy.php:12
+msgid "Este texto es una base inicial y no constituye asesoría legal. Antes de publicar el sitio, complétalo con los datos reales del responsable y haz que lo revise una persona especialista en protección de datos personales (LFPDPPP). Elimina este recuadro cuando el aviso esté aprobado."
+msgstr ""
+
+#: patterns/privacy.php:17
+msgid "Responsable del tratamiento"
+msgstr ""
+
+#: patterns/privacy.php:21
+msgid "[NOMBRE O RAZÓN SOCIAL DEL RESPONSABLE], con domicilio en [DOMICILIO PARA OÍR Y RECIBIR NOTIFICACIONES] y correo de contacto [CORREO DE PRIVACIDAD], es responsable del tratamiento de los datos personales que nos proporcionas a través de este sitio, bajo el nombre comercial VISITAZO."
+msgstr ""
+
+#: patterns/privacy.php:25
+msgid "Datos que recabamos"
+msgstr ""
+
+#: patterns/privacy.php:29
+msgid "A través del formulario de cotización recabamos: nombre, correo electrónico y/o teléfono o WhatsApp, el servicio de interés, la localidad de la propiedad y el mensaje que decidas enviarnos. No solicitamos datos personales sensibles."
+msgstr ""
+
+#: patterns/privacy.php:33
+msgid "Finalidades"
+msgstr ""
+
+#: patterns/privacy.php:37
+msgid "Finalidad primaria: atender tu solicitud de cotización, contactarte para darle seguimiento y, en su caso, prestarte los servicios contratados. Finalidad secundaria: [DESCRIBIR, por ejemplo, envío de información comercial — o eliminar este párrafo si no aplica]. Puedes negarte a las finalidades secundarias escribiendo a [CORREO DE PRIVACIDAD]."
+msgstr ""
+
+#: patterns/privacy.php:41
+msgid "Conservación y transferencias"
+msgstr ""
+
+#: patterns/privacy.php:45
+msgid "Las solicitudes se reciben por correo electrónico y, si la opción está activa, se guarda una copia en el administrador del sitio durante [PLAZO, p. ej. 180 días], tras lo cual se elimina automáticamente. Los datos se alojan con [PROVEEDOR DE HOSTING Y CORREO]. No transferimos tus datos a terceros salvo [DESCRIBIR o indicar que no aplica] y en los casos previstos por la ley."
+msgstr ""
+
+#: patterns/privacy.php:49
+msgid "Cookies y analítica"
+msgstr ""
+
+#: patterns/privacy.php:53
+msgid "Este sitio solo carga herramientas de medición o publicidad (como Google Analytics, Google Tag Manager o Meta Pixel) si las aceptas en el aviso de cookies. Puedes cambiar tu decisión en cualquier momento desde el enlace «Preferencias de cookies» del pie de página. [AJUSTAR según las herramientas que realmente se activen]."
+msgstr ""
+
+#: patterns/privacy.php:57
+msgid "Derechos ARCO y revocación del consentimiento"
+msgstr ""
+
+#: patterns/privacy.php:61
+msgid "Puedes acceder, rectificar, cancelar u oponerte al tratamiento de tus datos, así como revocar tu consentimiento, enviando una solicitud a [CORREO DE PRIVACIDAD] con [REQUISITOS Y PLAZOS DE RESPUESTA]."
+msgstr ""
+
+#: patterns/privacy.php:65
+msgid "Cambios al aviso"
+msgstr ""
+
+#: patterns/privacy.php:69
+msgid "Cualquier cambio a este aviso se publicará en esta página. Última actualización: [FECHA]."
+msgstr ""
+
+#: patterns/process.php
+msgctxt "Pattern title"
+msgid "Cómo trabajamos"
+msgstr ""
+
+#: patterns/process.php
+msgctxt "Pattern description"
+msgid "Tres pasos del proceso de trabajo."
+msgstr ""
+
+#: patterns/process.php:13
+msgid "Cómo trabajamos"
+msgstr ""
+
+#: patterns/process.php:17
+msgid "Un proceso simple, de la solicitud a la entrega"
+msgstr ""
+
+#: patterns/process.php:27
+msgid "Comparte tu propiedad"
+msgstr ""
+
+#: patterns/process.php:31
+msgid "Cuéntanos qué propiedad quieres presentar, dónde está y qué servicios te interesan."
+msgstr ""
+
+#: patterns/process.php:41
+msgid "Coordinamos la producción"
+msgstr ""
+
+#: patterns/process.php:45
+msgid "Acordamos alcance, fecha y horario de la sesión según la luz, el clima y la disponibilidad de la propiedad."
+msgstr ""
+
+#: patterns/process.php:55
+msgid "Recibe tus materiales"
+msgstr ""
+
+#: patterns/process.php:59
+msgid "Te entregamos el material editado en los formatos acordados, listo para publicar y compartir."
+msgstr ""
+
+#: patterns/services-detail.php
+msgctxt "Pattern title"
+msgid "Servicios (detalle)"
+msgstr ""
+
+#: patterns/services-detail.php
+msgctxt "Pattern description"
+msgid "Bloques individuales por servicio con descripción, entregables orientativos, tipo de cliente y CTA."
+msgstr ""
+
+#: patterns/services-detail.php:16
+msgid "Ilustración de demostración: sala con ventanales hacia el mar"
+msgstr ""
+
+#: patterns/services-detail.php:22
+#: patterns/services-grid.php:33
+msgid "Fotografía inmobiliaria"
+msgstr ""
+
+#: patterns/services-detail.php:26
+msgid "Fotografía de interiores y exteriores con composición arquitectónica, corrección de perspectiva y edición cuidada de color y luz. Pensada para portales, fichas de venta, renta vacacional y presentaciones a clientes."
+msgstr ""
+
+#: patterns/services-detail.php:30
+#: patterns/services-detail.php:72
+#: patterns/services-detail.php:126
+#: patterns/services-detail.php:168
+#: patterns/services-detail.php:222
+msgid "Entregables orientativos"
+msgstr ""
+
+#: patterns/services-detail.php:35
+msgid "Selección de fotografías editadas en alta resolución"
+msgstr ""
+
+#: patterns/services-detail.php:39
+msgid "Versiones optimizadas para web y portales"
+msgstr ""
+
+#: patterns/services-detail.php:43
+msgid "Tomas de detalles, amenidades y áreas comunes"
+msgstr ""
+
+#: patterns/services-detail.php:48
+#: patterns/services-detail.php:90
+#: patterns/services-detail.php:144
+#: patterns/services-detail.php:186
+#: patterns/services-detail.php:240
+msgid "Ideal para:"
+msgstr ""
+
+#: patterns/services-detail.php:48
+msgid "Asesores, agencias, propietarios y administradores de renta vacacional."
+msgstr ""
+
+#: patterns/services-detail.php:53
+#: patterns/services-detail.php:95
+#: patterns/services-detail.php:149
+#: patterns/services-detail.php:191
+#: patterns/services-detail.php:245
+msgid "Cotizar este servicio"
+msgstr ""
+
+#: patterns/services-detail.php:64
+msgid "Video y recorridos cinematográficos"
+msgstr ""
+
+#: patterns/services-detail.php:68
+msgid "Recorridos que cuentan cómo se vive la propiedad: distribución, luz, acabados y entorno. Edición con música licenciada y un ritmo pensado para retener la atención."
+msgstr ""
+
+#: patterns/services-detail.php:77
+msgid "Video horizontal editado para web y YouTube"
+msgstr ""
+
+#: patterns/services-detail.php:81
+msgid "Versión corta para anuncios y redes"
+msgstr ""
+
+#: patterns/services-detail.php:85
+msgid "Música con licencia de uso"
+msgstr ""
+
+#: patterns/services-detail.php:90
+msgid "Propiedades de gama media y alta, desarrollos y lanzamientos."
+msgstr ""
+
+#: patterns/services-detail.php:102
+msgid "Ilustración de demostración: cocina contemporánea"
+msgstr ""
+
+#: patterns/services-detail.php:112
+msgid "Ilustración de demostración: vista aérea de la costa"
+msgstr ""
+
+#: patterns/services-detail.php:118
+msgid "Fotografía y video aéreo con dron"
+msgstr ""
+
+#: patterns/services-detail.php:122
+msgid "Tomas aéreas para mostrar ubicación, vistas, cercanía al mar y contexto del desarrollo. Cada vuelo depende de las condiciones climáticas, las restricciones del espacio aéreo y los permisos aplicables, que se revisan antes de confirmar la producción."
+msgstr ""
+
+#: patterns/services-detail.php:131
+msgid "Fotografías aéreas editadas"
+msgstr ""
+
+#: patterns/services-detail.php:135
+msgid "Clips aéreos integrables al video de la propiedad"
+msgstr ""
+
+#: patterns/services-detail.php:139
+msgid "Revisión previa de viabilidad del vuelo"
+msgstr ""
+
+#: patterns/services-detail.php:144
+msgid "Terrenos, desarrollos, villas con vista y propiedades frente al mar."
+msgstr ""
+
+#: patterns/services-detail.php:160
+msgid "Videos verticales para redes sociales"
+msgstr ""
+
+#: patterns/services-detail.php:164
+msgid "Piezas cortas en formato 9:16 pensadas para Reels, TikTok, historias y estados de WhatsApp. Ritmo ágil, textos en pantalla y versiones listas para publicar."
+msgstr ""
+
+#: patterns/services-detail.php:173
+msgid "Videos verticales editados"
+msgstr ""
+
+#: patterns/services-detail.php:177
+msgid "Portadas y textos en pantalla"
+msgstr ""
+
+#: patterns/services-detail.php:181
+msgid "Formatos adaptados a cada red"
+msgstr ""
+
+#: patterns/services-detail.php:186
+msgid "Asesores que promueven su inventario en redes y agencias con presencia digital."
+msgstr ""
+
+#: patterns/services-detail.php:198
+msgid "Ilustración de demostración: recámara en formato vertical"
+msgstr ""
+
+#: patterns/services-detail.php:208
+msgid "Ilustración de demostración: fachada de residencia al anochecer"
+msgstr ""
+
+#: patterns/services-detail.php:214
+msgid "Campañas digitales y generación de prospectos"
+msgstr ""
+
+#: patterns/services-detail.php:218
+msgid "Servicio complementario para dar visibilidad a tus propiedades con campañas segmentadas y formularios de contacto. Los resultados dependen del mercado, la propiedad y el presupuesto de pauta; no se garantizan ventas ni un número de prospectos."
+msgstr ""
+
+#: patterns/services-detail.php:227
+msgid "Planeación de campaña y públicos"
+msgstr ""
+
+#: patterns/services-detail.php:231
+msgid "Creatividades a partir del material producido"
+msgstr ""
+
+#: patterns/services-detail.php:235
+msgid "Reporte de resultados de la campaña"
+msgstr ""
+
+#: patterns/services-detail.php:240
+msgid "Agencias, desarrolladores y propietarios con inventario activo."
+msgstr ""
+
+#: patterns/services-detail.php:253
+msgid "Los entregables son orientativos y se confirman en cada cotización según la propiedad, la localidad y el alcance acordado. Paquetes, precios y tiempos de entrega se definen caso por caso."
+msgstr ""
+
+#: patterns/services-grid.php
+msgctxt "Pattern title"
+msgid "Servicios (tarjetas)"
+msgstr ""
+
+#: patterns/services-grid.php
+msgctxt "Pattern description"
+msgid "Cinco tarjetas de servicio con enlace al detalle."
+msgstr ""
+
+#: patterns/services-grid.php:18
+msgid "Todo lo que tu propiedad necesita para presentarse bien"
+msgstr ""
+
+#: patterns/services-grid.php:22
+msgid "Producción visual y marketing para asesores, agencias, propietarios, administradores y desarrolladores."
+msgstr ""
+
+#: patterns/services-grid.php:37
+msgid "Imágenes profesionales con luz cuidada y composición arquitectónica para que cada espacio se vea como es en su mejor momento."
+msgstr ""
+
+#: patterns/services-grid.php:41
+#: patterns/services-grid.php:59
+#: patterns/services-grid.php:77
+#: patterns/services-grid.php:95
+#: patterns/services-grid.php:113
+msgid "Ver detalle"
+msgstr ""
+
+#: patterns/services-grid.php:51
+msgid "Video y recorridos"
+msgstr ""
+
+#: patterns/services-grid.php:55
+msgid "Recorridos cinematográficos que muestran la distribución, los acabados y la experiencia de vivir la propiedad."
+msgstr ""
+
+#: patterns/services-grid.php:69
+msgid "Fotografía y video con dron"
+msgstr ""
+
+#: patterns/services-grid.php:73
+msgid "Tomas aéreas para mostrar ubicación, vistas y entorno, sujetas a condiciones climáticas, espacio aéreo y permisos aplicables."
+msgstr ""
+
+#: patterns/services-grid.php:87
+msgid "Contenido para redes"
+msgstr ""
+
+#: patterns/services-grid.php:91
+msgid "Videos verticales y piezas cortas pensadas para Instagram, TikTok, Facebook y WhatsApp."
+msgstr ""
+
+#: patterns/services-grid.php:105
+msgid "Campañas y prospectos"
+msgstr ""
+
+#: patterns/services-grid.php:109
+msgid "Como servicio complementario, campañas digitales para dar visibilidad a tus propiedades y captar contactos interesados."
+msgstr ""

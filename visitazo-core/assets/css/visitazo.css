@@ -1,0 +1,133 @@
+/* VISITAZO Core — componentes. Usa variables del tema si existen. */
+:root {
+	--vz-deep: var(--wp--preset--color--deep, #102B36);
+	--vz-teal: var(--wp--preset--color--teal, #267A73);
+	--vz-teal-light: var(--wp--preset--color--teal-light, #8FD3CA);
+	--vz-ink: var(--wp--preset--color--ink, #202B30);
+	--vz-muted: var(--wp--preset--color--muted, #4F5D63);
+	--vz-line: var(--wp--preset--color--line, #DAD6CC);
+	--vz-ivory: var(--wp--preset--color--ivory, #F6F4EF);
+	--vz-error: #B32D2E;
+}
+
+.vz-admin-note { border: 2px dashed #B7791F; background: #FFF8EC; color: #5B3A07; padding: 1rem; border-radius: 8px; font-size: 0.9rem; }
+
+/* ---------- Formulario ---------- */
+.vz-form { display: grid; gap: 1.1rem; }
+.vz-form label, .vz-fieldset legend { display: block; font-weight: 600; margin-bottom: 0.35rem; color: var(--vz-deep); }
+.vz-req { font-weight: 400; color: var(--vz-muted); font-size: 0.85em; }
+.vz-form input[type="text"], .vz-form input[type="email"], .vz-form input[type="tel"], .vz-form select, .vz-form textarea {
+	width: 100%; box-sizing: border-box; font: inherit; color: var(--vz-ink);
+	background: #fff; border: 1.5px solid #9AA3A6; border-radius: 10px; padding: 0.75rem 0.9rem; min-height: 48px;
+	transition: border-color .15s ease, box-shadow .15s ease;
+}
+.vz-form textarea { min-height: 0; resize: vertical; }
+.vz-form input:focus, .vz-form select:focus, .vz-form textarea:focus { border-color: var(--vz-teal); box-shadow: 0 0 0 3px rgba(38,122,115,.25); outline: none; }
+.vz-form [aria-invalid="true"] { border-color: var(--vz-error); }
+.vz-field__error { color: var(--vz-error); font-size: 0.9rem; margin: 0.35rem 0 0; font-weight: 500; }
+.vz-field__error::before { content: "⚠ "; }
+.vz-fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.vz-hint { margin: 0 0 0.6rem; font-size: 0.9rem; color: var(--vz-muted); }
+.vz-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.vz-field--check { display: grid; grid-template-columns: auto 1fr; gap: 0.6rem; align-items: start; }
+.vz-field--check input { width: 1.25rem; height: 1.25rem; margin: 0.2rem 0 0; accent-color: var(--vz-teal); }
+.vz-field--check label { font-weight: 400; margin: 0; color: var(--vz-ink); }
+.vz-field--check .vz-field__error { grid-column: 1 / -1; }
+.vz-form__submit { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+.vz-form__submit[disabled] { opacity: .7; cursor: progress; }
+.vz-form__status { padding: 0.85rem 1rem; border-radius: 10px; background: #FDECEC; color: #7A1E1E; border: 1px solid #F2B8B8; }
+.vz-form-success { padding: 1.25rem 1.4rem; border-radius: 12px; background: #E6F3F1; color: #0F3D39; border: 1px solid #B3DAD4; }
+.vz-form-success:focus { outline: 3px solid var(--vz-teal); outline-offset: 3px; }
+.vz-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+
+/* ---------- WhatsApp ---------- */
+.vz-wa-btn {
+	display: inline-flex; align-items: center; gap: 0.55rem; text-decoration: none !important;
+	border: 2px solid #1F7A45; color: #145A32 !important; border-radius: 999px; padding: 0.65rem 1.2rem; font-weight: 600;
+	transition: background-color .2s ease, color .2s ease;
+}
+.vz-wa-btn:hover { background: #1F7A45; color: #fff !important; }
+.vz-wa-float {
+	position: fixed; right: 1rem; bottom: 1rem; z-index: 90; width: 56px; height: 56px; border-radius: 50%;
+	display: grid; place-items: center; background: #1F7A45; color: #fff; box-shadow: 0 10px 24px -8px rgba(0,0,0,.45);
+	transition: transform .2s ease;
+}
+.vz-wa-float svg { width: 28px; height: 28px; }
+.vz-wa-float:hover { transform: scale(1.06); color: #fff; }
+.vz-wa-float:focus-visible { outline: 3px solid var(--vz-deep); outline-offset: 3px; }
+
+/* ---------- Contacto ---------- */
+.vz-contact { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.55rem; }
+.vz-contact__label { display: block; font-size: 0.75rem; letter-spacing: .14em; text-transform: uppercase; opacity: .8; }
+.vz-linkbtn { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+
+/* ---------- Portafolio ---------- */
+.vz-portfolio { padding-block: var(--wp--preset--spacing--70, 5rem); }
+.vz-portfolio__inner { max-width: var(--wp--style--global--wide-size, 1240px); margin-inline: auto; padding-inline: var(--wp--style--root--padding-left, clamp(1rem, 4vw, 2.5rem)); box-sizing: border-box; }
+.vz-portfolio__head { max-width: 760px; margin-bottom: 1.75rem; }
+.vz-portfolio__head h2 { margin: 0; }
+.vz-demo-note { font-size: 0.875rem; color: #5B3A07; background: #FFF8EC; border-left: 3px solid #B7791F; padding: 0.6rem 0.9rem; margin: 0 0 1.5rem; }
+.vz-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.75rem; }
+.vz-filter {
+	font: inherit; font-weight: 600; font-size: 0.925rem; cursor: pointer; border-radius: 999px; padding: 0.55rem 1.1rem; min-height: 44px;
+	border: 1.5px solid var(--vz-deep); background: transparent; color: var(--vz-deep); transition: background-color .15s ease, color .15s ease;
+}
+.vz-filter:hover { background: rgba(16,43,54,.06); }
+.vz-filter[aria-pressed="true"] { background: var(--vz-deep); color: #fff; }
+.vz-pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.75rem 1.5rem; }
+.vz-pcard { position: relative; }
+.vz-pcard[hidden] { display: none; }
+.vz-pcard__media { display: block; position: relative; overflow: hidden; border-radius: 14px; aspect-ratio: 3 / 2; background: #DCD6CA; }
+.vz-pcard__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.vz-pcard:hover .vz-pcard__media img { transform: scale(1.035); }
+.vz-pcard__noimg { display: block; width: 100%; height: 100%; background: linear-gradient(135deg, #DCD6CA, #C9C1B1); }
+.vz-pcard__play { position: absolute; left: 1rem; bottom: 1rem; width: 44px; height: 44px; border-radius: 50%; background: rgba(16,43,54,.78); }
+.vz-pcard__play::after { content: ""; position: absolute; left: 17px; top: 13px; border-left: 14px solid #fff; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.vz-badge-demo {
+	display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+	background: #FFF1D6; color: #5B3A07; border: 1px solid #E2B867; border-radius: 4px; padding: 0.15rem 0.5rem;
+}
+.vz-pcard > .vz-badge-demo { position: absolute; top: 0.75rem; left: 0.75rem; }
+.vz-pcard__title { font-size: 1.125rem; margin: 0.9rem 0 0.2rem; }
+.vz-pcard__title a { color: var(--vz-deep); text-decoration: none; }
+.vz-pcard__title a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+.vz-pcard__title a:hover { text-decoration: underline; }
+.vz-pcard__title a:focus-visible { outline: none; }
+.vz-pcard__title a:focus-visible::after { outline: 3px solid var(--vz-teal); outline-offset: 4px; }
+.vz-pcard__meta { margin: 0; font-size: 0.9rem; color: var(--vz-muted); }
+.vz-portfolio__more { margin-top: 2rem; }
+
+/* ---------- Proyecto individual ---------- */
+.vz-project-meta { margin-block: 1rem 1.75rem; }
+.vz-demo-banner { background: #FFF8EC; border: 1px solid #E2B867; color: #5B3A07; padding: 0.75rem 1rem; border-radius: 10px; font-size: 0.925rem; }
+.vz-project-meta__list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin: 0 0 1.25rem; }
+.vz-project-meta__list span { display: block; font-size: 0.75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--vz-muted); }
+.vz-video { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: var(--vz-deep) center / cover no-repeat; margin-bottom: 1.75rem; }
+.vz-video iframe, .vz-video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vz-video--facade::before { content: ""; position: absolute; inset: 0; background: rgba(16,43,54,.45); }
+.vz-video__play {
+	position: absolute; inset: 0; margin: auto; width: max-content; height: max-content; display: inline-flex; align-items: center; gap: 0.75rem;
+	font: inherit; font-weight: 600; color: #fff; background: rgba(16,43,54,.85); border: 2px solid #fff; border-radius: 999px; padding: 0.8rem 1.4rem; cursor: pointer;
+}
+.vz-video__play:hover { background: var(--vz-teal); }
+.vz-video__play:focus-visible { outline: 3px solid var(--vz-teal-light); outline-offset: 3px; }
+.vz-video__icon { width: 0; height: 0; border-left: 14px solid #fff; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.vz-video__note { position: absolute; left: 0; right: 0; bottom: 0.6rem; margin: 0; text-align: center; font-size: 0.78rem; color: #E8EEEF; }
+
+/* ---------- Consentimiento ---------- */
+.vz-consent {
+	position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 100; max-width: 44rem; margin-inline: auto;
+	background: #fff; color: var(--vz-ink); border: 1px solid var(--vz-line); border-radius: 14px; padding: 1rem 1.25rem;
+	box-shadow: 0 20px 40px -20px rgba(16,43,54,.5); display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center;
+}
+.vz-consent[hidden] { display: none; }
+.vz-consent p { margin: 0; flex: 1 1 18rem; font-size: 0.925rem; }
+.vz-consent a { color: var(--vz-teal); }
+.vz-consent__actions { display: flex; gap: 0.5rem; }
+.vz-consent__btn { font: inherit; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 0.6rem 1.2rem; min-height: 44px; border: 2px solid var(--vz-teal); background: var(--vz-teal); color: #fff; }
+.vz-consent__btn--ghost { background: transparent; color: var(--vz-deep); border-color: var(--vz-deep); }
+
+@media (prefers-reduced-motion: reduce) {
+	.vz-pcard__media img, .vz-wa-float, .vz-wa-btn, .vz-filter { transition: none !important; }
+	.vz-pcard:hover .vz-pcard__media img, .vz-wa-float:hover { transform: none; }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+<rect width="1200" height="800" fill="#ece5d8"/>
+<rect x="0" y="0" width="1200" height="120" fill="#e2d9c8"/>
+<g fill="#102b36"><rect x="300" y="120" width="4" height="120"/><rect x="600" y="120" width="4" height="120"/><rect x="900" y="120" width="4" height="120"/></g>
+<g fill="#f2c27f"><circle cx="302" cy="250" r="22"/><circle cx="602" cy="250" r="22"/><circle cx="902" cy="250" r="22"/></g>
+<rect x="120" y="300" width="960" height="180" fill="#d3c7b2"/>
+<g fill="#c3b59c"><rect x="140" y="320" width="220" height="140"/><rect x="380" y="320" width="220" height="140"/><rect x="620" y="320" width="220" height="140"/><rect x="860" y="320" width="200" height="140"/></g>
+<rect x="200" y="500" width="800" height="40" fill="#f8f6f1"/>
+<rect x="220" y="540" width="760" height="170" fill="#102b36"/>
+<g fill="#267a73"><rect x="300" y="600" width="60" height="110"/><rect x="840" y="600" width="60" height="110"/></g>
+<rect y="710" width="1200" height="90" fill="#b9a789"/>
+</svg>
