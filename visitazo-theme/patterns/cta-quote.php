@@ -8,19 +8,19 @@
  * Viewport Width: 1400
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"vz-cta","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"backgroundColor":"white","layout":{"type":"constrained","contentSize":"1240px"}} -->
-<section class="wp-block-group alignfull vz-cta has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
-<div class="wp-block-columns alignwide"><!-- wp:column {"width":"40%"} -->
-<div class="wp-block-column" style="flex-basis:40%"><!-- wp:paragraph {"className":"vz-eyebrow"} -->
-<p class="vz-eyebrow"><?php esc_html_e( 'Cotización', 'visitazo' ); ?></p>
+<!-- wp:group {"tagName":"section","align":"full","className":"vz-cta","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained","contentSize":"1240px"}} -->
+<section class="wp-block-group alignfull vz-cta" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
+<div class="wp-block-columns alignwide"><!-- wp:column {"width":"45%"} -->
+<div class="wp-block-column" style="flex-basis:45%"><!-- wp:paragraph {"className":"vz-eyebrow"} -->
+<p class="vz-eyebrow"><?php esc_html_e( 'Cotizaciones', 'visitazo' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading -->
-<h2 class="wp-block-heading"><?php esc_html_e( '¿Tienes una propiedad que presentar?', 'visitazo' ); ?></h2>
+<!-- wp:heading {"fontSize":"xx-large"} -->
+<h2 class="wp-block-heading has-xx-large-font-size"><?php echo wp_kses( __( '¿Dónde está <em>tu propiedad?</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"muted"} -->
-<p class="has-muted-color has-text-color"><?php esc_html_e( 'Déjanos tus datos y te enviaremos una propuesta según la propiedad y los servicios que necesitas.', 'visitazo' ); ?></p>
+<p class="has-muted-color has-text-color"><?php esc_html_e( 'Pásanos la colonia o el nombre del desarrollo y qué necesitas. Te respondemos con una propuesta por el medio que prefieras.', 'visitazo' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:shortcode -->

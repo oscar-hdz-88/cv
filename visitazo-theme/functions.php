@@ -174,3 +174,14 @@ function visitazo_fix_root_relative_links( $content ) {
 	return preg_replace( '#href="/(?!/)#', 'href="' . esc_url( $base ) . '/', $content );
 }
 add_filter( 'render_block', 'visitazo_fix_root_relative_links', 20 );
+
+/**
+ * Precarga de las tipografías principales para evitar saltos de diseño (CLS).
+ */
+function visitazo_preload_fonts() {
+	$fonts = array( 'dm-sans-latin-wght-normal.woff2', 'instrument-serif-latin-400-normal.woff2', 'instrument-serif-latin-400-italic.woff2' );
+	foreach ( $fonts as $font ) {
+		echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( 'assets/fonts/' . $font ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
+	}
+}
+add_action( 'wp_head', 'visitazo_preload_fonts', 1 );

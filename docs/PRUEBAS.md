@@ -8,7 +8,7 @@
 | PHP | 8.3.6 (CLI con servidor integrado `php -S`) |
 | Base de datos | SQLite mediante el plugin oficial *SQLite Database Integration* v3.1.3 |
 | Navegador | Chromium (Playwright), modo headless |
-| Fecha | 25 de noviembre de 2026 |
+| Fecha | 25 de noviembre de 2026; repetidas el 29 de noviembre de 2026 tras el rediseño |
 
 **No se probó en producción ni en un hosting real**, tampoco con MySQL/MariaDB, Apache/Nginx, HTTPS, caché de servidor ni un servidor de correo real. El entorno no tenía acceso a wordpress.org, por eso el registro de depuración muestra avisos de «no se pudo comprobar actualizaciones». Esos avisos son ajenos al tema y al plugin.
 
@@ -102,12 +102,14 @@
 
 | Página | Rendimiento | Accesibilidad | Buenas prácticas | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
-| Inicio | 98 | 100 | 100 | 100 | 2.1 s | 0 | 0 ms |
-| Contacto | 99 | 100 | 100 | 100 | 2.0 s | 0 | 0 ms |
-| Portafolio | 99 | 100 | 100 | 100 | 2.1 s | 0 | 0 ms |
-| Servicios | 98 | 100 | 100 | 100 | 2.3 s | 0 | 0 ms |
+| Inicio | 95 | 100 | 100 | 100 | 2.9 s | 0 | 0 ms |
+| Contacto | 98 | 100 | 100 | 100 | 2.4 s | 0 | 0 ms |
+| Portafolio | 97 | 100 | 100 | 100 | 2.5 s | 0 | 0 ms |
+| Servicios | 94 | 100 | 100 | 100 | 3.0 s | 0 | 0 ms |
 
-**Factores a tener en cuenta:** se midió en local, sin latencia de red real, con ilustraciones WebP muy ligeras (3–15 KB) en lugar de fotografías, sin analítica activa y sin plugins adicionales. En el hosting real los resultados dependerán del servidor, de la caché, del peso de las fotografías reales y de las etiquetas de analítica que se activen. Es una referencia, no una garantía.
+Medido tras el rediseño editorial (29 de noviembre de 2026). Respecto a la primera versión (98–99) bajó un poco por las dos tipografías propias (~120 KB en total, precargadas para evitar saltos de diseño).
+
+**Factores a tener en cuenta:** se midió en local, sin latencia de red real, con ilustraciones WebP muy ligeras (3–15 KB) y tipografías alojadas en el propio sitio en lugar de fotografías, sin analítica activa y sin plugins adicionales. En el hosting real los resultados dependerán del servidor, de la caché, del peso de las fotografías reales y de las etiquetas de analítica que se activen. Es una referencia, no una garantía.
 
 ## Pendientes (requieren el entorno real o datos del negocio)
 

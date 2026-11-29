@@ -16,7 +16,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading"><?php esc_html_e( 'Proyectos', 'visitazo' ); ?></h1>
+<h1 class="wp-block-heading"><?php echo wp_kses( __( 'Trabajo <em>reciente.</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"vz-lead"} -->

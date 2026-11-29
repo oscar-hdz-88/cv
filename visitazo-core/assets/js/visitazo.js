@@ -254,7 +254,7 @@
 	}
 
 	function showErrors( form, errs ) {
-		var keys = [ 'nombre', 'email', 'telefono', 'contacto', 'servicio', 'mensaje', 'privacidad' ];
+		var keys = [ 'nombre', 'email', 'telefono', 'contacto', 'servicio', 'localidad', 'mensaje', 'privacidad' ];
 		var first = null;
 		keys.forEach( function ( k ) {
 			var ids = fieldIds( form, k );

@@ -22,9 +22,10 @@ No se usaron bancos de imágenes, fotografías de terceros ni imágenes generada
 | Recurso | Origen | Licencia |
 |---|---|---|
 | Icono de WhatsApp (SVG en línea en `visitazo-core/includes/contact.php`) | Trazado simplificado del logotipo de WhatsApp | El logotipo es marca de WhatsApp LLC / Meta; se usa solo para identificar el canal de contacto, conforme a sus lineamientos de marca. Verifica su uso vigente con el negocio. |
-| Números de servicio (01–05), flechas y check | Texto y CSS | — |
-| Tipografía | Fuentes del sistema (San Francisco, Segoe UI, Roboto, etc.) | No se incluye ni descarga ninguna fuente |
-| Wordmark «VISITAZO» | Texto con espaciado en CSS | Provisional; se oculta al subir el logotipo |
+| Iconos de línea de los servicios, flechas y check | SVG en línea dentro del CSS del tema, creados para este proyecto | GPL-2.0-or-later |
+| Tipografía de títulos: **Instrument Serif** (normal y cursiva) | Alojada en el tema (`assets/fonts/`), obtenida del paquete npm `@fontsource/instrument-serif` 5.2.8 | SIL Open Font License 1.1 (`assets/fonts/OFL-InstrumentSerif.txt`) |
+| Tipografía de texto: **DM Sans** (variable) | Alojada en el tema, paquete npm `@fontsource-variable/dm-sans` 5.2.8 | SIL Open Font License 1.1 (`assets/fonts/OFL-DMSans.txt`) |
+| Wordmark «VISITAZO.» | Texto en CSS (DM Sans en negrita, punto terracota) | Provisional; se oculta al subir el logotipo |
 
 ## Código de terceros
 
@@ -33,7 +34,7 @@ No se usaron bancos de imágenes, fotografías de terceros ni imágenes generada
 | Fragmento estándar de carga de Meta Pixel | `visitazo-core/assets/js/visitazo.js`, solo se ejecuta tras el consentimiento y si hay ID configurado | Código de instalación publicado por Meta |
 | Bloques, lightbox y navegación de WordPress | Núcleo de WordPress | GPL-2.0-or-later |
 
-No hay dependencias de npm ni de Composer en el tema ni en el plugin, y no se cargan CDN externos.
+No hay dependencias de npm ni de Composer en el tema ni en el plugin, y no se cargan CDN externos: las tipografías se sirven desde el propio sitio (sin Google Fonts).
 
 ## Material que debe aportar el negocio
 

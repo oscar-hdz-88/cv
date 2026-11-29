@@ -14,7 +14,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading"><?php esc_html_e( 'Un proceso simple, de la solicitud a la entrega', 'visitazo' ); ?></h2>
+<h2 class="wp-block-heading"><?php echo wp_kses( __( 'Un proceso simple, <em>de la solicitud a la entrega.</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:columns {"align":"wide","style":{"spacing":{"margin":{"top":"var:preset|spacing|50"},"blockGap":{"left":"var:preset|spacing|50"}}}} -->

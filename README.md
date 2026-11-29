@@ -9,7 +9,7 @@ Se compone de dos piezas:
 | Tema de bloques | `visitazo-theme/` | `dist/visitazo-theme.zip` | Diseño, plantillas, patrones de página, estilos (theme.json). |
 | Plugin complementario | `visitazo-core/` | `dist/visitazo-core.zip` | Portafolio, formulario de cotización, WhatsApp, SEO local, analítica con consentimiento y asistente de páginas iniciales. |
 
-La funcionalidad está en un plugin aparte para que no se pierda si algún día cambias de tema. No se usa Elementor ni ningún plugin de pago, y no hay dependencias externas (ni fuentes de Google ni librerías JS).
+La funcionalidad está en un plugin aparte para que no se pierda si algún día cambias de tema. No se usa Elementor ni ningún plugin de pago, y no hay dependencias externas: las tipografías (Instrument Serif y DM Sans, licencia OFL) se sirven desde el propio sitio y no hay librerías JS de terceros.
 
 Otros documentos:
 
@@ -184,7 +184,8 @@ En ambos casos configura SPF, DKIM y DMARC del dominio con tu proveedor de corre
 
 - **Textos de las páginas**: *Páginas* › editar. Todo el contenido es de bloques normales.
 - **Encabezado y pie**: **Apariencia › Editor › Patrones › Partes de plantilla**. El bloque de contacto del pie toma los datos de *Ajustes › VISITAZO*.
-- **Colores y tipografía**: **Apariencia › Editor › Estilos**. La paleta incluye Azul profundo, Marfil, Blanco, Verde petróleo, Verde claro, Texto, Texto secundario y Líneas.
+- **Colores y tipografía**: **Apariencia › Editor › Estilos**. La paleta incluye Verde profundo, Crema, Arena, Blanco, Terracota, Dorado, Texto, Texto secundario y Líneas. Los títulos usan Instrument Serif y el texto DM Sans.
+- **Palabras en cursiva de los títulos**: en el editor, selecciona la palabra y pulsa *Cursiva* (Ctrl/Cmd + I). Se pintan en terracota sobre fondos claros y en dorado sobre fondos oscuros.
 - **Logotipo**: **Apariencia › Editor › Patrones › Encabezado** › bloque *Logo del sitio* › Subir. Cuando hay logotipo, el wordmark de texto «VISITAZO» se oculta solo. Se recomienda un PNG o SVG horizontal de unos 320 × 80 px.
 - **Patrones reutilizables**: menú **+** › *Patrones* › **VISITAZO**: Hero, Servicios (tarjetas o detalle), Portafolio, Beneficios, Cómo trabajamos, Cobertura, CTA con formulario, Nosotros, Contacto, Aviso de privacidad y **Paquetes y precios**. Este último **no está en ninguna página**: insértalo solo cuando los precios estén aprobados.
 
@@ -288,6 +289,7 @@ visitazo-theme/
                cta-quote, about, contact, privacy, packages, page-header, page-* (páginas completas)
   assets/css/theme.css   estilos complementarios
   assets/img/            ilustraciones de demostración (WebP) y og-default.jpg
+  assets/fonts/          Instrument Serif y DM Sans (woff2) con sus licencias OFL
   languages/visitazo.pot
 visitazo-core/
   visitazo-core.php      arranque, activación, recursos

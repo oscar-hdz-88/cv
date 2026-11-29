@@ -148,8 +148,8 @@ function vz_validate_quote( $raw ) {
 		$errors['servicio'] = __( 'Selecciona el servicio que te interesa.', 'visitazo-core' );
 	}
 
-	if ( '' !== $data['localidad'] && 'otra' !== $data['localidad'] && ! in_array( $data['localidad'], $areas, true ) ) {
-		$data['localidad'] = '';
+	if ( ( function_exists( 'mb_strlen' ) ? mb_strlen( $data['localidad'] ) : strlen( $data['localidad'] ) ) > 120 ) {
+		$errors['localidad'] = __( 'La ubicación no puede superar 120 caracteres.', 'visitazo-core' );
 	}
 
 	if ( ( function_exists( 'mb_strlen' ) ? mb_strlen( $data['mensaje'] ) : strlen( $data['mensaje'] ) ) > 2000 ) {
@@ -211,7 +211,7 @@ function vz_send_quote_mail( $data, $source ) {
 		__( 'Correo:', 'visitazo-core' ) . ' ' . ( $data['email'] ? $data['email'] : '—' ),
 		__( 'Teléfono / WhatsApp:', 'visitazo-core' ) . ' ' . ( $data['telefono'] ? $data['telefono'] : '—' ),
 		__( 'Servicio:', 'visitazo-core' ) . ' ' . $clean( $service ),
-		__( 'Localidad de la propiedad:', 'visitazo-core' ) . ' ' . ( $data['localidad'] ? ( 'otra' === $data['localidad'] ? __( 'Otra', 'visitazo-core' ) : $clean( $data['localidad'] ) ) : '—' ),
+		__( 'Ubicación de la propiedad:', 'visitazo-core' ) . ' ' . ( $data['localidad'] ? $clean( $data['localidad'] ) : '—' ),
 		'',
 		__( 'Mensaje:', 'visitazo-core' ),
 		$data['mensaje'] ? $data['mensaje'] : '—',
@@ -473,23 +473,23 @@ function vz_shortcode_quote( $atts ) {
 				</select>
 				<?php echo $err( 'servicio' ); // phpcs:ignore ?>
 			</div>
-			<?php if ( $full && $areas ) : ?>
 			<div class="vz-field">
-				<label for="<?php echo esc_attr( $uid ); ?>-localidad"><?php esc_html_e( 'Localidad de la propiedad', 'visitazo-core' ); ?></label>
-				<select id="<?php echo esc_attr( $uid ); ?>-localidad" name="localidad">
-					<option value=""><?php esc_html_e( 'Selecciona (opcional)', 'visitazo-core' ); ?></option>
+				<label for="<?php echo esc_attr( $uid ); ?>-localidad"><?php esc_html_e( 'Ubicación de la propiedad', 'visitazo-core' ); ?></label>
+				<input type="text" id="<?php echo esc_attr( $uid ); ?>-localidad" name="localidad" maxlength="120" placeholder="<?php esc_attr_e( 'Colonia o desarrollo', 'visitazo-core' ); ?>" list="<?php echo esc_attr( $uid ); ?>-areas" value="<?php echo esc_attr( $val( 'localidad' ) ); ?>" aria-describedby="<?php echo esc_attr( $uid ); ?>-localidad-err"<?php echo $inv( 'localidad' ); // phpcs:ignore ?>>
+				<?php if ( $areas ) : ?>
+				<datalist id="<?php echo esc_attr( $uid ); ?>-areas">
 					<?php foreach ( $areas as $area ) : ?>
-						<option value="<?php echo esc_attr( $area ); ?>" <?php selected( $val( 'localidad' ), $area ); ?>><?php echo esc_html( $area ); ?></option>
+						<option value="<?php echo esc_attr( $area ); ?>"></option>
 					<?php endforeach; ?>
-					<option value="otra" <?php selected( $val( 'localidad' ), 'otra' ); ?>><?php esc_html_e( 'Otra localidad', 'visitazo-core' ); ?></option>
-				</select>
+				</datalist>
+				<?php endif; ?>
+				<?php echo $err( 'localidad' ); // phpcs:ignore ?>
 			</div>
-			<?php endif; ?>
 		</div>
 
 		<div class="vz-field">
-			<label for="<?php echo esc_attr( $uid ); ?>-mensaje"><?php echo $full ? esc_html__( 'Cuéntanos sobre la propiedad', 'visitazo-core' ) : esc_html__( 'Mensaje (opcional)', 'visitazo-core' ); ?></label>
-			<textarea id="<?php echo esc_attr( $uid ); ?>-mensaje" name="mensaje" rows="<?php echo $full ? 5 : 3; ?>" maxlength="2000" aria-describedby="<?php echo esc_attr( $uid ); ?>-mensaje-err"<?php echo $inv( 'mensaje' ); // phpcs:ignore ?>><?php echo esc_textarea( $val( 'mensaje' ) ); ?></textarea>
+			<label for="<?php echo esc_attr( $uid ); ?>-mensaje"><?php esc_html_e( 'Detalles de la propiedad', 'visitazo-core' ); ?></label>
+			<textarea id="<?php echo esc_attr( $uid ); ?>-mensaje" name="mensaje" rows="<?php echo $full ? 5 : 4; ?>" maxlength="2000" placeholder="<?php esc_attr_e( 'Tipo de propiedad, tamaño y fecha tentativa', 'visitazo-core' ); ?>" aria-describedby="<?php echo esc_attr( $uid ); ?>-mensaje-err"<?php echo $inv( 'mensaje' ); // phpcs:ignore ?>><?php echo esc_textarea( $val( 'mensaje' ) ); ?></textarea>
 			<?php echo $err( 'mensaje' ); // phpcs:ignore ?>
 		</div>
 
@@ -512,7 +512,7 @@ function vz_shortcode_quote( $atts ) {
 			<?php echo $err( 'privacidad' ); // phpcs:ignore ?>
 		</div>
 
-		<div class="wp-block-buttons"><div class="wp-block-button">
+		<div class="wp-block-buttons"><div class="wp-block-button vz-arrow">
 			<button type="submit" class="wp-block-button__link wp-element-button vz-form__submit"><?php esc_html_e( 'Solicitar cotización', 'visitazo-core' ); ?></button>
 		</div></div>
 	</form>

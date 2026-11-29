@@ -16,7 +16,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading"><?php esc_html_e( 'Producción visual y marketing para bienes raíces', 'visitazo' ); ?></h1>
+<h1 class="wp-block-heading"><?php echo wp_kses( __( 'Producción visual y marketing <em>para bienes raíces.</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"vz-lead"} -->
