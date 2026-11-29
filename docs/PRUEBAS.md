@@ -95,8 +95,21 @@
 
 ### Accesibilidad (axe-core 4.10, WCAG 2.0/2.1 A y AA + buenas prácticas)
 
-- 7 páginas × 2 anchos (390 y 1280 px): **0 violaciones** ✅.
+- 13 páginas (7 en español y 6 en inglés) × 2 anchos (390 y 1280 px): **0 violaciones** ✅.
 - Problemas encontrados y corregidos durante las pruebas: contraste de los números de tarjeta, orden de encabezados en Portafolio y Nosotros, y una sección fuera de un *landmark* en la página de proyecto.
+
+### Español e inglés con Polylang 3.9.2 (29 de noviembre de 2026): 15/15 ✅
+
+Polylang se compiló desde su repositorio oficial de GitHub (versión 3.9.2), porque este entorno no tiene acceso a wordpress.org. En producción se instala desde el directorio de plugins.
+
+- Instalación limpia desde los ZIP: el asistente crea los idiomas, las 12 páginas (6 por idioma), sus vínculos de traducción y los dos menús.
+- `/en/` sirve la portada en inglés; `/en/home/` redirige a `/en/`.
+- Formulario en inglés: etiquetas, servicio precargado, validación y mensaje de éxito en inglés, y enlace al aviso de privacidad en inglés.
+- **El correo al negocio llega en español** aunque la solicitud venga de la página en inglés.
+- Menú, pie, `lang="en-US"`, portafolio con categorías traducidas y página 404 en inglés.
+- El selector de idioma enlaza la página equivalente (Servicios ↔ Services), y hay etiquetas `hreflang` es/en.
+- Sin Polylang: el sitio funciona en un solo idioma, sin selector y con el menú del idioma del sitio.
+- Detectado y corregido durante las pruebas: el mensaje de éxito salía en inglés en la página en español (ahora el formulario envía el idioma de la página), y la portada en inglés quedaba en `/en/home/` (el asistente activa la opción de Polylang correspondiente).
 
 ### Lighthouse 12.8 (móvil, configuración por defecto)
 
@@ -122,4 +135,6 @@ Medido tras el rediseño editorial (29 de noviembre de 2026). Respecto a la prim
 - [ ] Verificación de eventos en GA4 DebugView, GTM Preview y Meta Events Manager con los IDs reales.
 - [ ] Validación de datos estructurados con la Prueba de resultados enriquecidos de Google una vez publicado el sitio.
 - [ ] Revisión del aviso de privacidad por un especialista.
+- [ ] Revisión de las traducciones al inglés por una persona nativa o con dominio profesional del idioma.
+- [ ] Configuración de Polylang instalado desde wordpress.org en el hosting real.
 - [ ] Prueba con versiones anteriores de WordPress (6.6–7.0) y PHP 7.4–8.2, si el hosting las usa.

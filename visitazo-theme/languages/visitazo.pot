@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T07:07:54+00:00\n"
+"POT-Creation-Date: 2026-11-29T06:44:12+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: visitazo\n"
@@ -117,7 +117,7 @@ msgid "Por qué VISITAZO"
 msgstr ""
 
 #: patterns/benefits.php:19
-msgid "Una presentación a la altura de tu propiedad"
+msgid "Una presentación <em>a la altura</em> de tu propiedad"
 msgstr ""
 
 #: patterns/benefits.php:23
@@ -185,23 +185,28 @@ msgstr ""
 
 #: patterns/coverage.php
 msgctxt "Pattern description"
-msgid "Localidades atendidas (propuesta editable sujeta a confirmación)."
+msgid "Zona de trabajo (propuesta editable sujeta a confirmación)."
 msgstr ""
 
-#: patterns/coverage.php:15
+#: patterns/coverage.php:14
 msgid "Cobertura"
 msgstr ""
 
-#: patterns/coverage.php:19
-msgid "Puerto Vallarta y Bahía de Banderas"
+#: patterns/coverage.php:18
+msgid "De Vallarta a <em>Punta de Mita.</em>"
 msgstr ""
 
-#: patterns/coverage.php:23
-msgid "Trabajamos en estas zonas. Si tu propiedad está en otra localidad cercana, escríbenos y confirmamos disponibilidad."
+#: patterns/coverage.php:22
+msgid "Trabajamos en Puerto Vallarta y Bahía de Banderas, con sesiones en Marina Vallarta, Nuevo Nayarit, Bucerías, La Cruz de Huanacaxtle y Punta de Mita."
 msgstr ""
 
-#: patterns/coverage.php:55
+#: patterns/coverage.php:26
 msgid "Cobertura sujeta a confirmación según fecha y tipo de producción."
+msgstr ""
+
+#: patterns/coverage.php:30
+#: patterns/services-grid.php:123
+msgid "Hablemos de tu propiedad →"
 msgstr ""
 
 #: patterns/cta-quote.php
@@ -215,15 +220,15 @@ msgid "Llamada a la acción final con formulario breve de cotización."
 msgstr ""
 
 #: patterns/cta-quote.php:15
-msgid "Cotización"
+msgid "Cotizaciones"
 msgstr ""
 
 #: patterns/cta-quote.php:19
-msgid "¿Tienes una propiedad que presentar?"
+msgid "¿Dónde está <em>tu propiedad?</em>"
 msgstr ""
 
 #: patterns/cta-quote.php:23
-msgid "Déjanos tus datos y te enviaremos una propuesta según la propiedad y los servicios que necesitas."
+msgid "Pásanos la colonia o el nombre del desarrollo y qué necesitas. Te respondemos con una propuesta por el medio que prefieras."
 msgstr ""
 
 #: patterns/hero.php
@@ -233,36 +238,34 @@ msgstr ""
 
 #: patterns/hero.php
 msgctxt "Pattern description"
-msgid "Imagen de gran formato con título, subtítulo y dos llamadas a la acción."
+msgid "Hero dividido: texto sobre verde profundo a la izquierda y fotografía a la derecha."
 msgstr ""
 
-#: patterns/hero.php:11
-#: patterns/hero.php:12
-msgid "Ilustración de demostración: villa con alberca frente a la bahía al atardecer"
+#: patterns/hero.php:14
+msgid "Puerto Vallarta · Bahía de Banderas"
 msgstr ""
 
-#: patterns/hero.php:13
-msgid "Puerto Vallarta · Riviera Nayarit"
+#: patterns/hero.php:18
+msgid "Hacemos que tus propiedades <em>destaquen.</em>"
 msgstr ""
 
-#: patterns/hero.php:17
-msgid "Hacemos que tus propiedades destaquen."
+#: patterns/hero.php:22
+msgid "Desde un depa en Vallarta hasta una casa en Bucerías. Hacemos las fotos, los videos y el contenido que necesitas para publicar tu propiedad o compartirla con tus clientes."
 msgstr ""
 
-#: patterns/hero.php:21
-msgid "Fotografía, video y marketing inmobiliario en Puerto Vallarta y Riviera Nayarit."
-msgstr ""
-
-#: patterns/hero.php:26
-#: patterns/page-contact.php:19
+#: patterns/hero.php:28
 msgid "Solicita una cotización"
 msgstr ""
 
-#: patterns/hero.php:30
-msgid "Explora nuestros servicios"
+#: patterns/hero.php:33
+msgid "Explora nuestros servicios ↓"
 msgstr ""
 
-#: patterns/hero.php:35
+#: patterns/hero.php:40
+msgid "Ilustración de demostración: villa con alberca frente a la bahía al atardecer"
+msgstr ""
+
+#: patterns/hero.php:44
 msgid "Ilustración de demostración · reemplázala por una fotografía real"
 msgstr ""
 
@@ -299,7 +302,7 @@ msgid "Nosotros"
 msgstr ""
 
 #: patterns/page-about.php:19
-msgid "Imágenes que comunican el valor de cada propiedad"
+msgid "Imágenes que comunican <em>el valor de cada propiedad.</em>"
 msgstr ""
 
 #: patterns/page-about.php:23
@@ -318,6 +321,10 @@ msgstr ""
 
 #: patterns/page-contact.php:15
 msgid "Contacto"
+msgstr ""
+
+#: patterns/page-contact.php:19
+msgid "Solicita una <em>cotización.</em>"
 msgstr ""
 
 #: patterns/page-contact.php:23
@@ -367,7 +374,7 @@ msgid "Portafolio"
 msgstr ""
 
 #: patterns/page-portfolio.php:19
-msgid "Proyectos"
+msgid "Trabajo <em>reciente.</em>"
 msgstr ""
 
 #: patterns/page-portfolio.php:23
@@ -390,7 +397,7 @@ msgid "Servicios"
 msgstr ""
 
 #: patterns/page-services.php:19
-msgid "Producción visual y marketing para bienes raíces"
+msgid "Producción visual y marketing <em>para bienes raíces.</em>"
 msgstr ""
 
 #: patterns/page-services.php:23
@@ -506,7 +513,7 @@ msgid "Cómo trabajamos"
 msgstr ""
 
 #: patterns/process.php:17
-msgid "Un proceso simple, de la solicitud a la entrega"
+msgid "Un proceso simple, <em>de la solicitud a la entrega.</em>"
 msgstr ""
 
 #: patterns/process.php:27
@@ -548,7 +555,7 @@ msgid "Ilustración de demostración: sala con ventanales hacia el mar"
 msgstr ""
 
 #: patterns/services-detail.php:22
-#: patterns/services-grid.php:33
+#: patterns/services-grid.php:25
 msgid "Fotografía inmobiliaria"
 msgstr ""
 
@@ -714,62 +721,86 @@ msgstr ""
 
 #: patterns/services-grid.php
 msgctxt "Pattern title"
-msgid "Servicios (tarjetas)"
+msgid "Servicios (retícula)"
 msgstr ""
 
 #: patterns/services-grid.php
 msgctxt "Pattern description"
-msgid "Cinco tarjetas de servicio con enlace al detalle."
+msgid "Cinco servicios y una celda de contacto en retícula de líneas."
 msgstr ""
 
 #: patterns/services-grid.php:18
-msgid "Todo lo que tu propiedad necesita para presentarse bien"
+msgid "Material para <em>tu próxima publicación.</em>"
 msgstr ""
 
-#: patterns/services-grid.php:22
-msgid "Producción visual y marketing para asesores, agencias, propietarios, administradores y desarrolladores."
+#: patterns/services-grid.php:29
+msgid "Fotos de cada espacio, desde la sala y la terraza hasta las áreas comunes. Listas para tu ficha y los portales inmobiliarios."
 msgstr ""
 
-#: patterns/services-grid.php:37
-msgid "Imágenes profesionales con luz cuidada y composición arquitectónica para que cada espacio se vea como es en su mejor momento."
-msgstr ""
-
-#: patterns/services-grid.php:41
-#: patterns/services-grid.php:59
-#: patterns/services-grid.php:77
-#: patterns/services-grid.php:95
-#: patterns/services-grid.php:113
+#: patterns/services-grid.php:33
+#: patterns/services-grid.php:51
+#: patterns/services-grid.php:69
+#: patterns/services-grid.php:87
+#: patterns/services-grid.php:105
 msgid "Ver detalle"
 msgstr ""
 
-#: patterns/services-grid.php:51
+#: patterns/services-grid.php:37
+msgid "Portales · Fichas · Catálogos"
+msgstr ""
+
+#: patterns/services-grid.php:43
 msgid "Video y recorridos"
 msgstr ""
 
-#: patterns/services-grid.php:55
-msgid "Recorridos cinematográficos que muestran la distribución, los acabados y la experiencia de vivir la propiedad."
+#: patterns/services-grid.php:47
+msgid "Un recorrido para que tus clientes entiendan cómo se conecta cada espacio y cómo se vive la propiedad."
 msgstr ""
 
-#: patterns/services-grid.php:69
-msgid "Fotografía y video con dron"
+#: patterns/services-grid.php:55
+msgid "Recorridos · Anuncios · YouTube"
+msgstr ""
+
+#: patterns/services-grid.php:61
+msgid "Foto y video con dron"
+msgstr ""
+
+#: patterns/services-grid.php:65
+msgid "Tomas para ubicar un terreno, mostrar el acceso a un desarrollo o enseñar qué tan cerca está la propiedad de la playa. Sujeto a condiciones de vuelo y permisos."
 msgstr ""
 
 #: patterns/services-grid.php:73
-msgid "Tomas aéreas para mostrar ubicación, vistas y entorno, sujetas a condiciones climáticas, espacio aéreo y permisos aplicables."
+msgid "Entorno · Ubicación · Desarrollos"
 msgstr ""
 
-#: patterns/services-grid.php:87
-msgid "Contenido para redes"
+#: patterns/services-grid.php:79
+msgid "Videos para redes"
+msgstr ""
+
+#: patterns/services-grid.php:83
+msgid "Reels y videos verticales para Instagram, TikTok o WhatsApp, con el ritmo y el formato de cada red."
 msgstr ""
 
 #: patterns/services-grid.php:91
-msgid "Videos verticales y piezas cortas pensadas para Instagram, TikTok, Facebook y WhatsApp."
+msgid "Reels · Historias · Estados"
 msgstr ""
 
-#: patterns/services-grid.php:105
+#: patterns/services-grid.php:97
 msgid "Campañas y prospectos"
 msgstr ""
 
+#: patterns/services-grid.php:101
+msgid "Como servicio complementario, campañas digitales para dar visibilidad a tu propiedad y recibir contactos interesados."
+msgstr ""
+
 #: patterns/services-grid.php:109
-msgid "Como servicio complementario, campañas digitales para dar visibilidad a tus propiedades y captar contactos interesados."
+msgid "Pauta · Públicos · Reportes"
+msgstr ""
+
+#: patterns/services-grid.php:115
+msgid "¿Necesitas algo distinto?"
+msgstr ""
+
+#: patterns/services-grid.php:119
+msgid "Cuéntanos qué quieres publicar y armamos una propuesta a la medida de tu propiedad."
 msgstr ""

@@ -1,0 +1,837 @@
+# Copyright (C) 2026 VISITAZO
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: VISITAZO 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/visitazo-theme\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-29T06:44:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: visitazo\n"
+
+#. Theme Name of the theme
+#. Author of the theme
+#: style.css
+#: functions.php:68
+#: patterns/page-header.php:14
+msgid "VISITAZO"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://example.com/visitazo"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Tema de bloques ligero para VISITAZO, producción audiovisual y marketing inmobiliario en Puerto Vallarta y Bahía de Banderas. Incluye patrones editables para Inicio, Servicios, Portafolio, Nosotros, Contacto y Aviso de privacidad. Se recomienda usarlo junto con el plugin VISITAZO Core (formulario de cotización, portafolio, WhatsApp, SEO y analítica con consentimiento)."
+msgstr ""
+
+#: functions.php:69
+msgid "Secciones del sitio VISITAZO."
+msgstr "VISITAZO site sections."
+
+#: functions.php:75
+msgid "VISITAZO · Páginas completas"
+msgstr "VISITAZO · Full pages"
+
+#: functions.php:76
+msgid "Composiciones completas de página."
+msgstr "Full page layouts."
+
+#: functions.php:141
+msgid "Aviso para administradores: activa el plugin «VISITAZO Core» para mostrar esta sección."
+msgstr "Admin notice: activate the “VISITAZO Core” plugin to display this section."
+
+#: functions.php:153
+msgid "El tema VISITAZO funciona mejor con el plugin «VISITAZO Core» (formulario de cotización, portafolio, WhatsApp, SEO y analítica). Instálalo y actívalo desde Plugins."
+msgstr ""
+
+#: patterns/about.php
+msgctxt "Pattern title"
+msgid "Nosotros (sección)"
+msgstr "About (section)"
+
+#: patterns/about.php
+msgctxt "Pattern description"
+msgid "Texto de presentación de la marca."
+msgstr "Brand introduction text."
+
+#: patterns/about.php:14
+msgid "VISITAZO nace para ayudar a profesionales inmobiliarios a presentar sus propiedades con imágenes que comuniquen su verdadero valor."
+msgstr "VISITAZO was created to help real estate professionals present their properties with images that convey their true value."
+
+#: patterns/about.php:18
+msgid "Combinamos producción visual y marketing digital con un enfoque local en Puerto Vallarta y Bahía de Banderas."
+msgstr "We combine visual production and digital marketing with a local focus on Puerto Vallarta and Banderas Bay."
+
+#: patterns/about.php:22
+msgid "No somos una inmobiliaria ni un portal de compraventa: trabajamos con asesores, agencias, propietarios, administradores de propiedades y desarrolladores para que su inventario se presente con la calidad que merece."
+msgstr "We are not a real estate agency or a listings portal: we work with agents, brokerages, owners, property managers and developers so their listings are presented with the quality they deserve."
+
+#: patterns/about.php:28
+msgid "Ilustración de demostración: terraza con alberca frente al mar"
+msgstr "Demo illustration: oceanfront terrace with a pool"
+
+#: patterns/about.php:36
+msgid "Lo que nos importa"
+msgstr "What matters to us"
+
+#: patterns/about.php:40
+msgid "Imágenes honestas que muestren la propiedad tal como es, en su mejor luz."
+msgstr "Honest images that show the property as it is, in its best light."
+
+#: patterns/about.php:46
+msgid "Cómo lo hacemos"
+msgstr "How we do it"
+
+#: patterns/about.php:50
+msgid "Planeamos cada producción según la propiedad, el canal donde se publicará y el público al que va dirigida."
+msgstr "We plan every shoot around the property, the channel where it will be published and the audience it is meant for."
+
+#: patterns/about.php:56
+msgid "Dónde trabajamos"
+msgstr "Where we work"
+
+#: patterns/about.php:60
+msgid "Puerto Vallarta, Riviera Nayarit y Bahía de Banderas, con cobertura sujeta a confirmación."
+msgstr "Puerto Vallarta, Riviera Nayarit and Banderas Bay, with coverage subject to confirmation."
+
+#: patterns/benefits.php
+msgctxt "Pattern title"
+msgid "Beneficios"
+msgstr "Benefits"
+
+#: patterns/benefits.php
+msgctxt "Pattern description"
+msgid "Tres beneficios sin promesas de resultados."
+msgstr "Three benefits, with no promised results."
+
+#: patterns/benefits.php:15
+msgid "Por qué VISITAZO"
+msgstr "Why VISITAZO"
+
+#: patterns/benefits.php:19
+msgid "Una presentación <em>a la altura</em> de tu propiedad"
+msgstr "A presentation <em>worthy</em> of your property"
+
+#: patterns/benefits.php:23
+msgid "La primera impresión de una propiedad suele ocurrir en una pantalla. Cuidamos esa impresión de principio a fin."
+msgstr "A property’s first impression usually happens on a screen. We take care of that impression from start to finish."
+
+#: patterns/benefits.php:31
+msgid "Presentación profesional"
+msgstr "Professional presentation"
+
+#: patterns/benefits.php:35
+msgid "Composición, luz y edición cuidadas para que los espacios se vean amplios, reales y atractivos."
+msgstr "Careful composition, lighting and editing so every space looks open, true to life and inviting."
+
+#: patterns/benefits.php:41
+msgid "Contenido optimizado por canal"
+msgstr "Content made for each channel"
+
+#: patterns/benefits.php:45
+msgid "Formatos y proporciones pensados para portales, sitio web, redes sociales y WhatsApp."
+msgstr "Formats and aspect ratios designed for listing portals, websites, social media and WhatsApp."
+
+#: patterns/benefits.php:51
+msgid "Atención local"
+msgstr "Local service"
+
+#: patterns/benefits.php:55
+msgid "Conocemos Puerto Vallarta y Bahía de Banderas, su luz, sus distancias y lo que buscan quienes compran o rentan aquí."
+msgstr "We know Puerto Vallarta and Banderas Bay: the light, the distances and what buyers and renters look for here."
+
+#: patterns/contact.php
+msgctxt "Pattern title"
+msgid "Contacto (formulario completo)"
+msgstr "Contact (full form)"
+
+#: patterns/contact.php
+msgctxt "Pattern description"
+msgid "Formulario completo de cotización, WhatsApp y datos de contacto."
+msgstr "Full quote form, WhatsApp and contact details."
+
+#: patterns/contact.php:22
+msgid "Otras formas de contacto"
+msgstr "Other ways to reach us"
+
+#: patterns/contact.php:34
+msgid "Qué pasa después"
+msgstr "What happens next"
+
+#: patterns/contact.php:39
+msgid "Revisamos tu solicitud y la información de la propiedad."
+msgstr "We review your request and the property details."
+
+#: patterns/contact.php:43
+msgid "Te contactamos por el medio que nos indicaste para afinar detalles."
+msgstr "We contact you through your preferred channel to fine-tune the details."
+
+#: patterns/contact.php:47
+msgid "Te enviamos una propuesta con alcance y condiciones."
+msgstr "We send you a proposal with scope and terms."
+
+#: patterns/coverage.php
+msgctxt "Pattern title"
+msgid "Cobertura geográfica"
+msgstr "Service area"
+
+#: patterns/coverage.php
+msgctxt "Pattern description"
+msgid "Zona de trabajo (propuesta editable sujeta a confirmación)."
+msgstr "Service area (editable, subject to confirmation)."
+
+#: patterns/coverage.php:14
+msgid "Cobertura"
+msgstr "Service area"
+
+#: patterns/coverage.php:18
+msgid "De Vallarta a <em>Punta de Mita.</em>"
+msgstr "From Vallarta to <em>Punta de Mita.</em>"
+
+#: patterns/coverage.php:22
+msgid "Trabajamos en Puerto Vallarta y Bahía de Banderas, con sesiones en Marina Vallarta, Nuevo Nayarit, Bucerías, La Cruz de Huanacaxtle y Punta de Mita."
+msgstr "We work in Puerto Vallarta and Banderas Bay, with shoots in Marina Vallarta, Nuevo Nayarit, Bucerías, La Cruz de Huanacaxtle and Punta de Mita."
+
+#: patterns/coverage.php:26
+msgid "Cobertura sujeta a confirmación según fecha y tipo de producción."
+msgstr "Coverage subject to confirmation depending on date and type of shoot."
+
+#: patterns/coverage.php:30
+#: patterns/services-grid.php:123
+msgid "Hablemos de tu propiedad →"
+msgstr "Let’s talk about your property →"
+
+#: patterns/cta-quote.php
+msgctxt "Pattern title"
+msgid "CTA final con formulario breve"
+msgstr "Final CTA with short form"
+
+#: patterns/cta-quote.php
+msgctxt "Pattern description"
+msgid "Llamada a la acción final con formulario breve de cotización."
+msgstr "Final call to action with a short quote form."
+
+#: patterns/cta-quote.php:15
+msgid "Cotizaciones"
+msgstr "Quotes"
+
+#: patterns/cta-quote.php:19
+msgid "¿Dónde está <em>tu propiedad?</em>"
+msgstr "Where is <em>your property?</em>"
+
+#: patterns/cta-quote.php:23
+msgid "Pásanos la colonia o el nombre del desarrollo y qué necesitas. Te respondemos con una propuesta por el medio que prefieras."
+msgstr "Tell us the neighborhood or development name and what you need. We’ll reply with a proposal through your preferred channel."
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero principal"
+msgstr "Main hero"
+
+#: patterns/hero.php
+msgctxt "Pattern description"
+msgid "Hero dividido: texto sobre verde profundo a la izquierda y fotografía a la derecha."
+msgstr "Split hero: text on deep green on the left, photo on the right."
+
+#: patterns/hero.php:14
+msgid "Puerto Vallarta · Bahía de Banderas"
+msgstr "Puerto Vallarta · Banderas Bay"
+
+#: patterns/hero.php:18
+msgid "Hacemos que tus propiedades <em>destaquen.</em>"
+msgstr "We make your properties <em>stand out.</em>"
+
+#: patterns/hero.php:22
+msgid "Desde un depa en Vallarta hasta una casa en Bucerías. Hacemos las fotos, los videos y el contenido que necesitas para publicar tu propiedad o compartirla con tus clientes."
+msgstr "From a condo in Vallarta to a house in Bucerías. We create the photos, videos and content you need to list your property or share it with your clients."
+
+#: patterns/hero.php:28
+msgid "Solicita una cotización"
+msgstr "Request a quote"
+
+#: patterns/hero.php:33
+msgid "Explora nuestros servicios ↓"
+msgstr "Explore our services ↓"
+
+#: patterns/hero.php:40
+msgid "Ilustración de demostración: villa con alberca frente a la bahía al atardecer"
+msgstr "Demo illustration: villa with a pool overlooking the bay at sunset"
+
+#: patterns/hero.php:44
+msgid "Ilustración de demostración · reemplázala por una fotografía real"
+msgstr "Demo illustration · replace it with a real photo"
+
+#: patterns/packages.php
+msgctxt "Pattern title"
+msgid "Paquetes y precios (oculto hasta aprobación)"
+msgstr "Packages and pricing (hidden until approved)"
+
+#: patterns/packages.php
+msgctxt "Pattern description"
+msgid "Tabla de paquetes con marcadores. No está incluida en ninguna página: insértala solo cuando el negocio apruebe precios."
+msgstr "Package table with placeholders. It is not on any page: insert it only once pricing is approved."
+
+#: patterns/packages.php:12
+msgid "Plantilla de paquetes: sustituye todos los campos entre corchetes por información aprobada antes de publicar. Elimina este aviso al terminar."
+msgstr "Package template: replace every field in brackets with approved information before publishing. Remove this notice when done."
+
+#: patterns/packages.php:16
+msgid "Paquetes"
+msgstr "Packages"
+
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "Página: Nosotros"
+msgstr "Page: About"
+
+#: patterns/page-about.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página Nosotros."
+msgstr "Full About page layout."
+
+#: patterns/page-about.php:15
+msgid "Nosotros"
+msgstr "About"
+
+#: patterns/page-about.php:19
+msgid "Imágenes que comunican <em>el valor de cada propiedad.</em>"
+msgstr "Images that convey <em>the value of every property.</em>"
+
+#: patterns/page-about.php:23
+msgid "Producción visual y marketing digital con enfoque local."
+msgstr "Visual production and digital marketing with a local focus."
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Página: Contacto / Cotización"
+msgstr "Page: Contact / Quote"
+
+#: patterns/page-contact.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página de contacto y cotización."
+msgstr "Full contact and quote page layout."
+
+#: patterns/page-contact.php:15
+msgid "Contacto"
+msgstr "Contact"
+
+#: patterns/page-contact.php:19
+msgid "Solicita una <em>cotización.</em>"
+msgstr "Request a <em>quote.</em>"
+
+#: patterns/page-contact.php:23
+msgid "Cuéntanos sobre tu propiedad y los servicios que te interesan. Te responderemos por el medio que prefieras."
+msgstr "Tell us about your property and the services you’re interested in. We’ll reply through your preferred channel."
+
+#: patterns/page-header.php
+msgctxt "Pattern title"
+msgid "Encabezado de página interior"
+msgstr "Inner page header"
+
+#: patterns/page-header.php
+msgctxt "Pattern description"
+msgid "Título y entrada para páginas interiores."
+msgstr "Title and intro for inner pages."
+
+#: patterns/page-header.php:18
+msgid "Título de la página"
+msgstr "Page title"
+
+#: patterns/page-header.php:22
+msgid "Entrada breve de la página."
+msgstr "Short page intro."
+
+#: patterns/page-home.php
+msgctxt "Pattern title"
+msgid "Página: Inicio"
+msgstr "Page: Home"
+
+#: patterns/page-home.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página de inicio."
+msgstr "Full home page layout."
+
+#: patterns/page-portfolio.php
+msgctxt "Pattern title"
+msgid "Página: Portafolio"
+msgstr "Page: Portfolio"
+
+#: patterns/page-portfolio.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página de portafolio."
+msgstr "Full portfolio page layout."
+
+#: patterns/page-portfolio.php:15
+msgid "Portafolio"
+msgstr "Portfolio"
+
+#: patterns/page-portfolio.php:19
+msgid "Trabajo <em>reciente.</em>"
+msgstr "Recent <em>work.</em>"
+
+#: patterns/page-portfolio.php:23
+msgid "Una selección de producciones de fotografía, video, dron y contenido para redes."
+msgstr "A selection of photo, video, drone and social media productions."
+
+#: patterns/page-services.php
+msgctxt "Pattern title"
+msgid "Página: Servicios"
+msgstr "Page: Services"
+
+#: patterns/page-services.php
+msgctxt "Pattern description"
+msgid "Composición completa de la página de servicios."
+msgstr "Full services page layout."
+
+#: patterns/page-services.php:15
+#: patterns/services-grid.php:14
+msgid "Servicios"
+msgstr "Services"
+
+#: patterns/page-services.php:19
+msgid "Producción visual y marketing <em>para bienes raíces.</em>"
+msgstr "Visual production and marketing <em>for real estate.</em>"
+
+#: patterns/page-services.php:23
+msgid "Fotografía, video, dron, contenido para redes y campañas digitales para presentar propiedades en Puerto Vallarta y Riviera Nayarit."
+msgstr "Photography, video, drone, social media content and digital campaigns to present properties in Puerto Vallarta and Riviera Nayarit."
+
+#: patterns/portfolio-full.php
+msgctxt "Pattern title"
+msgid "Portafolio (completo con filtros)"
+msgstr "Portfolio (full, with filters)"
+
+#: patterns/portfolio-full.php
+msgctxt "Pattern description"
+msgid "Rejilla completa de proyectos con filtros por categoría."
+msgstr "Full project grid with category filters."
+
+#: patterns/portfolio-home.php
+msgctxt "Pattern title"
+msgid "Portafolio (vista previa)"
+msgstr "Portfolio (preview)"
+
+#: patterns/portfolio-home.php
+msgctxt "Pattern description"
+msgid "Muestra los proyectos publicados. Si no hay proyectos, la sección no se muestra a los visitantes."
+msgstr "Shows published projects. If there are none, the section is hidden from visitors."
+
+#: patterns/privacy.php
+msgctxt "Pattern title"
+msgid "Aviso de privacidad (borrador)"
+msgstr "Privacy notice (draft)"
+
+#: patterns/privacy.php
+msgctxt "Pattern description"
+msgid "Borrador de aviso de privacidad, pendiente de revisión legal."
+msgstr "Draft privacy notice, pending legal review."
+
+#: patterns/privacy.php:12
+msgid "BORRADOR PENDIENTE DE REVISIÓN."
+msgstr "DRAFT PENDING REVIEW."
+
+#: patterns/privacy.php:12
+msgid "Este texto es una base inicial y no constituye asesoría legal. Antes de publicar el sitio, complétalo con los datos reales del responsable y haz que lo revise una persona especialista en protección de datos personales (LFPDPPP). Elimina este recuadro cuando el aviso esté aprobado."
+msgstr "This text is an initial draft and is not legal advice. Before publishing the site, complete it with the data controller’s real details and have it reviewed by a specialist in Mexican personal data protection law (LFPDPPP). Remove this box once the notice is approved."
+
+#: patterns/privacy.php:17
+msgid "Responsable del tratamiento"
+msgstr "Data controller"
+
+#: patterns/privacy.php:21
+msgid "[NOMBRE O RAZÓN SOCIAL DEL RESPONSABLE], con domicilio en [DOMICILIO PARA OÍR Y RECIBIR NOTIFICACIONES] y correo de contacto [CORREO DE PRIVACIDAD], es responsable del tratamiento de los datos personales que nos proporcionas a través de este sitio, bajo el nombre comercial VISITAZO."
+msgstr "[NAME OR LEGAL NAME OF THE CONTROLLER], with an address for notices at [ADDRESS] and contact email [PRIVACY EMAIL], is responsible for processing the personal data you provide through this site, under the trade name VISITAZO."
+
+#: patterns/privacy.php:25
+msgid "Datos que recabamos"
+msgstr "Data we collect"
+
+#: patterns/privacy.php:29
+msgid "A través del formulario de cotización recabamos: nombre, correo electrónico y/o teléfono o WhatsApp, el servicio de interés, la localidad de la propiedad y el mensaje que decidas enviarnos. No solicitamos datos personales sensibles."
+msgstr "Through the quote form we collect: name, email and/or phone or WhatsApp, the service you’re interested in, the property location and the message you choose to send. We do not request sensitive personal data."
+
+#: patterns/privacy.php:33
+msgid "Finalidades"
+msgstr "Purposes"
+
+#: patterns/privacy.php:37
+msgid "Finalidad primaria: atender tu solicitud de cotización, contactarte para darle seguimiento y, en su caso, prestarte los servicios contratados. Finalidad secundaria: [DESCRIBIR, por ejemplo, envío de información comercial — o eliminar este párrafo si no aplica]. Puedes negarte a las finalidades secundarias escribiendo a [CORREO DE PRIVACIDAD]."
+msgstr "Primary purpose: to handle your quote request, follow up with you and, where applicable, provide the services you hire. Secondary purpose: [DESCRIBE, for example, sending marketing information — or delete this paragraph if not applicable]. You can opt out of secondary purposes by writing to [PRIVACY EMAIL]."
+
+#: patterns/privacy.php:41
+msgid "Conservación y transferencias"
+msgstr "Retention and transfers"
+
+#: patterns/privacy.php:45
+msgid "Las solicitudes se reciben por correo electrónico y, si la opción está activa, se guarda una copia en el administrador del sitio durante [PLAZO, p. ej. 180 días], tras lo cual se elimina automáticamente. Los datos se alojan con [PROVEEDOR DE HOSTING Y CORREO]. No transferimos tus datos a terceros salvo [DESCRIBIR o indicar que no aplica] y en los casos previstos por la ley."
+msgstr "Requests are received by email and, if the option is enabled, a copy is kept in the site’s dashboard for [PERIOD, e.g. 180 days], after which it is deleted automatically. Data is hosted with [HOSTING AND EMAIL PROVIDER]. We do not transfer your data to third parties except [DESCRIBE or state not applicable] and where required by law."
+
+#: patterns/privacy.php:49
+msgid "Cookies y analítica"
+msgstr "Cookies and analytics"
+
+#: patterns/privacy.php:53
+msgid "Este sitio solo carga herramientas de medición o publicidad (como Google Analytics, Google Tag Manager o Meta Pixel) si las aceptas en el aviso de cookies. Puedes cambiar tu decisión en cualquier momento desde el enlace «Preferencias de cookies» del pie de página. [AJUSTAR según las herramientas que realmente se activen]."
+msgstr "This site only loads measurement or advertising tools (such as Google Analytics, Google Tag Manager or Meta Pixel) if you accept them in the cookie notice. You can change your choice at any time from the “Cookie preferences” link in the footer. [ADJUST to the tools actually enabled]."
+
+#: patterns/privacy.php:57
+msgid "Derechos ARCO y revocación del consentimiento"
+msgstr "ARCO rights and withdrawal of consent"
+
+#: patterns/privacy.php:61
+msgid "Puedes acceder, rectificar, cancelar u oponerte al tratamiento de tus datos, así como revocar tu consentimiento, enviando una solicitud a [CORREO DE PRIVACIDAD] con [REQUISITOS Y PLAZOS DE RESPUESTA]."
+msgstr "You may access, rectify, cancel or object to the processing of your data (ARCO rights), and withdraw your consent, by sending a request to [PRIVACY EMAIL] with [REQUIREMENTS AND RESPONSE TIMES]."
+
+#: patterns/privacy.php:65
+msgid "Cambios al aviso"
+msgstr "Changes to this notice"
+
+#: patterns/privacy.php:69
+msgid "Cualquier cambio a este aviso se publicará en esta página. Última actualización: [FECHA]."
+msgstr "Any changes to this notice will be posted on this page. Last updated: [DATE]."
+
+#: patterns/process.php
+msgctxt "Pattern title"
+msgid "Cómo trabajamos"
+msgstr "How we work"
+
+#: patterns/process.php
+msgctxt "Pattern description"
+msgid "Tres pasos del proceso de trabajo."
+msgstr "The three steps of our process."
+
+#: patterns/process.php:13
+msgid "Cómo trabajamos"
+msgstr "How we work"
+
+#: patterns/process.php:17
+msgid "Un proceso simple, <em>de la solicitud a la entrega.</em>"
+msgstr "A simple process, <em>from request to delivery.</em>"
+
+#: patterns/process.php:27
+msgid "Comparte tu propiedad"
+msgstr "Share your property"
+
+#: patterns/process.php:31
+msgid "Cuéntanos qué propiedad quieres presentar, dónde está y qué servicios te interesan."
+msgstr "Tell us which property you want to showcase, where it is and which services you need."
+
+#: patterns/process.php:41
+msgid "Coordinamos la producción"
+msgstr "We coordinate the shoot"
+
+#: patterns/process.php:45
+msgid "Acordamos alcance, fecha y horario de la sesión según la luz, el clima y la disponibilidad de la propiedad."
+msgstr "We agree on scope, date and time based on the light, the weather and the property’s availability."
+
+#: patterns/process.php:55
+msgid "Recibe tus materiales"
+msgstr "Receive your content"
+
+#: patterns/process.php:59
+msgid "Te entregamos el material editado en los formatos acordados, listo para publicar y compartir."
+msgstr "We deliver the edited content in the agreed formats, ready to publish and share."
+
+#: patterns/services-detail.php
+msgctxt "Pattern title"
+msgid "Servicios (detalle)"
+msgstr "Services (detail)"
+
+#: patterns/services-detail.php
+msgctxt "Pattern description"
+msgid "Bloques individuales por servicio con descripción, entregables orientativos, tipo de cliente y CTA."
+msgstr "One block per service with description, typical deliverables, ideal clients and CTA."
+
+#: patterns/services-detail.php:16
+msgid "Ilustración de demostración: sala con ventanales hacia el mar"
+msgstr "Demo illustration: living room with windows facing the ocean"
+
+#: patterns/services-detail.php:22
+#: patterns/services-grid.php:25
+msgid "Fotografía inmobiliaria"
+msgstr "Real estate photography"
+
+#: patterns/services-detail.php:26
+msgid "Fotografía de interiores y exteriores con composición arquitectónica, corrección de perspectiva y edición cuidada de color y luz. Pensada para portales, fichas de venta, renta vacacional y presentaciones a clientes."
+msgstr "Interior and exterior photography with architectural composition, perspective correction and careful color and light editing. Made for listing portals, sales sheets, vacation rentals and client presentations."
+
+#: patterns/services-detail.php:30
+#: patterns/services-detail.php:72
+#: patterns/services-detail.php:126
+#: patterns/services-detail.php:168
+#: patterns/services-detail.php:222
+msgid "Entregables orientativos"
+msgstr "Typical deliverables"
+
+#: patterns/services-detail.php:35
+msgid "Selección de fotografías editadas en alta resolución"
+msgstr "A selection of edited high-resolution photos"
+
+#: patterns/services-detail.php:39
+msgid "Versiones optimizadas para web y portales"
+msgstr "Versions optimized for the web and listing portals"
+
+#: patterns/services-detail.php:43
+msgid "Tomas de detalles, amenidades y áreas comunes"
+msgstr "Detail, amenity and common-area shots"
+
+#: patterns/services-detail.php:48
+#: patterns/services-detail.php:90
+#: patterns/services-detail.php:144
+#: patterns/services-detail.php:186
+#: patterns/services-detail.php:240
+msgid "Ideal para:"
+msgstr "Ideal for:"
+
+#: patterns/services-detail.php:48
+msgid "Asesores, agencias, propietarios y administradores de renta vacacional."
+msgstr "Agents, brokerages, owners and vacation rental managers."
+
+#: patterns/services-detail.php:53
+#: patterns/services-detail.php:95
+#: patterns/services-detail.php:149
+#: patterns/services-detail.php:191
+#: patterns/services-detail.php:245
+msgid "Cotizar este servicio"
+msgstr "Get a quote for this service"
+
+#: patterns/services-detail.php:64
+msgid "Video y recorridos cinematográficos"
+msgstr "Video and cinematic walkthroughs"
+
+#: patterns/services-detail.php:68
+msgid "Recorridos que cuentan cómo se vive la propiedad: distribución, luz, acabados y entorno. Edición con música licenciada y un ritmo pensado para retener la atención."
+msgstr "Walkthroughs that show what it’s like to live in the property: layout, light, finishes and surroundings. Edited with licensed music and a pace designed to hold attention."
+
+#: patterns/services-detail.php:77
+msgid "Video horizontal editado para web y YouTube"
+msgstr "Edited horizontal video for the web and YouTube"
+
+#: patterns/services-detail.php:81
+msgid "Versión corta para anuncios y redes"
+msgstr "Short cut for ads and social media"
+
+#: patterns/services-detail.php:85
+msgid "Música con licencia de uso"
+msgstr "Licensed music"
+
+#: patterns/services-detail.php:90
+msgid "Propiedades de gama media y alta, desarrollos y lanzamientos."
+msgstr "Mid- to high-end properties, developments and launches."
+
+#: patterns/services-detail.php:102
+msgid "Ilustración de demostración: cocina contemporánea"
+msgstr "Demo illustration: contemporary kitchen"
+
+#: patterns/services-detail.php:112
+msgid "Ilustración de demostración: vista aérea de la costa"
+msgstr "Demo illustration: aerial view of the coast"
+
+#: patterns/services-detail.php:118
+msgid "Fotografía y video aéreo con dron"
+msgstr "Aerial drone photography and video"
+
+#: patterns/services-detail.php:122
+msgid "Tomas aéreas para mostrar ubicación, vistas, cercanía al mar y contexto del desarrollo. Cada vuelo depende de las condiciones climáticas, las restricciones del espacio aéreo y los permisos aplicables, que se revisan antes de confirmar la producción."
+msgstr "Aerial shots that show location, views, distance to the ocean and the development’s surroundings. Every flight depends on weather, airspace restrictions and applicable permits, which are reviewed before the shoot is confirmed."
+
+#: patterns/services-detail.php:131
+msgid "Fotografías aéreas editadas"
+msgstr "Edited aerial photos"
+
+#: patterns/services-detail.php:135
+msgid "Clips aéreos integrables al video de la propiedad"
+msgstr "Aerial clips ready to add to the property video"
+
+#: patterns/services-detail.php:139
+msgid "Revisión previa de viabilidad del vuelo"
+msgstr "Flight feasibility check beforehand"
+
+#: patterns/services-detail.php:144
+msgid "Terrenos, desarrollos, villas con vista y propiedades frente al mar."
+msgstr "Land, developments, villas with views and oceanfront properties."
+
+#: patterns/services-detail.php:160
+msgid "Videos verticales para redes sociales"
+msgstr "Vertical videos for social media"
+
+#: patterns/services-detail.php:164
+msgid "Piezas cortas en formato 9:16 pensadas para Reels, TikTok, historias y estados de WhatsApp. Ritmo ágil, textos en pantalla y versiones listas para publicar."
+msgstr "Short 9:16 pieces made for Reels, TikTok, Stories and WhatsApp Status. Fast-paced, with on-screen text and versions ready to post."
+
+#: patterns/services-detail.php:173
+msgid "Videos verticales editados"
+msgstr "Edited vertical videos"
+
+#: patterns/services-detail.php:177
+msgid "Portadas y textos en pantalla"
+msgstr "Covers and on-screen text"
+
+#: patterns/services-detail.php:181
+msgid "Formatos adaptados a cada red"
+msgstr "Formats adapted to each platform"
+
+#: patterns/services-detail.php:186
+msgid "Asesores que promueven su inventario en redes y agencias con presencia digital."
+msgstr "Agents who promote their listings on social media and brokerages with a digital presence."
+
+#: patterns/services-detail.php:198
+msgid "Ilustración de demostración: recámara en formato vertical"
+msgstr "Demo illustration: bedroom in vertical format"
+
+#: patterns/services-detail.php:208
+msgid "Ilustración de demostración: fachada de residencia al anochecer"
+msgstr "Demo illustration: house façade at dusk"
+
+#: patterns/services-detail.php:214
+msgid "Campañas digitales y generación de prospectos"
+msgstr "Digital campaigns and lead generation"
+
+#: patterns/services-detail.php:218
+msgid "Servicio complementario para dar visibilidad a tus propiedades con campañas segmentadas y formularios de contacto. Los resultados dependen del mercado, la propiedad y el presupuesto de pauta; no se garantizan ventas ni un número de prospectos."
+msgstr "An add-on service to give your properties visibility with targeted campaigns and contact forms. Results depend on the market, the property and the ad budget; sales or a number of leads are not guaranteed."
+
+#: patterns/services-detail.php:227
+msgid "Planeación de campaña y públicos"
+msgstr "Campaign and audience planning"
+
+#: patterns/services-detail.php:231
+msgid "Creatividades a partir del material producido"
+msgstr "Ad creatives made from the produced content"
+
+#: patterns/services-detail.php:235
+msgid "Reporte de resultados de la campaña"
+msgstr "Campaign results report"
+
+#: patterns/services-detail.php:240
+msgid "Agencias, desarrolladores y propietarios con inventario activo."
+msgstr "Brokerages, developers and owners with active listings."
+
+#: patterns/services-detail.php:253
+msgid "Los entregables son orientativos y se confirman en cada cotización según la propiedad, la localidad y el alcance acordado. Paquetes, precios y tiempos de entrega se definen caso por caso."
+msgstr "Deliverables are indicative and confirmed in each quote based on the property, location and agreed scope. Packages, pricing and turnaround times are defined case by case."
+
+#: patterns/services-grid.php
+msgctxt "Pattern title"
+msgid "Servicios (retícula)"
+msgstr "Services (grid)"
+
+#: patterns/services-grid.php
+msgctxt "Pattern description"
+msgid "Cinco servicios y una celda de contacto en retícula de líneas."
+msgstr "Five services and a contact cell in a lined grid."
+
+#: patterns/services-grid.php:18
+msgid "Material para <em>tu próxima publicación.</em>"
+msgstr "Content for <em>your next listing.</em>"
+
+#: patterns/services-grid.php:29
+msgid "Fotos de cada espacio, desde la sala y la terraza hasta las áreas comunes. Listas para tu ficha y los portales inmobiliarios."
+msgstr "Photos of every space, from the living room and terrace to the common areas. Ready for your listing sheet and real estate portals."
+
+#: patterns/services-grid.php:33
+#: patterns/services-grid.php:51
+#: patterns/services-grid.php:69
+#: patterns/services-grid.php:87
+#: patterns/services-grid.php:105
+msgid "Ver detalle"
+msgstr "See details"
+
+#: patterns/services-grid.php:37
+msgid "Portales · Fichas · Catálogos"
+msgstr "Portals · Listings · Catalogs"
+
+#: patterns/services-grid.php:43
+msgid "Video y recorridos"
+msgstr "Video and walkthroughs"
+
+#: patterns/services-grid.php:47
+msgid "Un recorrido para que tus clientes entiendan cómo se conecta cada espacio y cómo se vive la propiedad."
+msgstr "A walkthrough so your clients understand how each space connects and what it’s like to live there."
+
+#: patterns/services-grid.php:55
+msgid "Recorridos · Anuncios · YouTube"
+msgstr "Walkthroughs · Ads · YouTube"
+
+#: patterns/services-grid.php:61
+msgid "Foto y video con dron"
+msgstr "Drone photo and video"
+
+#: patterns/services-grid.php:65
+msgid "Tomas para ubicar un terreno, mostrar el acceso a un desarrollo o enseñar qué tan cerca está la propiedad de la playa. Sujeto a condiciones de vuelo y permisos."
+msgstr "Shots to locate a lot, show access to a development or reveal how close the property is to the beach. Subject to flight conditions and permits."
+
+#: patterns/services-grid.php:73
+msgid "Entorno · Ubicación · Desarrollos"
+msgstr "Surroundings · Location · Developments"
+
+#: patterns/services-grid.php:79
+msgid "Videos para redes"
+msgstr "Social media videos"
+
+#: patterns/services-grid.php:83
+msgid "Reels y videos verticales para Instagram, TikTok o WhatsApp, con el ritmo y el formato de cada red."
+msgstr "Reels and vertical videos for Instagram, TikTok or WhatsApp, with the pace and format of each platform."
+
+#: patterns/services-grid.php:91
+msgid "Reels · Historias · Estados"
+msgstr "Reels · Stories · Status"
+
+#: patterns/services-grid.php:97
+msgid "Campañas y prospectos"
+msgstr "Campaigns and leads"
+
+#: patterns/services-grid.php:101
+msgid "Como servicio complementario, campañas digitales para dar visibilidad a tu propiedad y recibir contactos interesados."
+msgstr "As an add-on service, digital campaigns to give your property visibility and bring in interested contacts."
+
+#: patterns/services-grid.php:109
+msgid "Pauta · Públicos · Reportes"
+msgstr "Ads · Audiences · Reports"
+
+#: patterns/services-grid.php:115
+msgid "¿Necesitas algo distinto?"
+msgstr "Need something different?"
+
+#: patterns/services-grid.php:119
+msgid "Cuéntanos qué quieres publicar y armamos una propuesta a la medida de tu propiedad."
+msgstr "Tell us what you want to publish and we’ll put together a proposal tailored to your property."
+
+
+#. Texto dinámico (atributo de shortcode o ajuste)
+msgid "Error 404"
+msgstr "Error 404"
+
+#. Texto dinámico (atributo de shortcode o ajuste)
+msgid "No encontramos esta página"
+msgstr "We couldn’t find this page"
+
+#. Texto dinámico (atributo de shortcode o ajuste)
+msgid "Es posible que el enlace haya cambiado. Puedes volver al inicio o solicitarnos una cotización directamente."
+msgstr "The link may have changed. You can go back to the home page or request a quote directly."
+
+#. Texto dinámico (atributo de shortcode o ajuste)
+msgid "Ir al inicio"
+msgstr "Go to home page"
+
+#. Texto dinámico (atributo de shortcode o ajuste)
+msgid "Contenido 404"
+msgstr "404 content"
+
+#. Texto dinámico (atributo de shortcode o ajuste)
+msgid "Mensaje para páginas no encontradas."
+msgstr "Message for pages that are not found."
+
+#. Texto dinámico (atributo de shortcode o ajuste)
+msgid "← Portafolio"
+msgstr "← Portfolio"

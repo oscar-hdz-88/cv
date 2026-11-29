@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'VISITAZO_THEME_VERSION', '1.0.0' );
+define( 'VISITAZO_THEME_VERSION', '1.1.1' );
 
 /**
  * Soportes del tema.
@@ -116,6 +116,8 @@ function visitazo_fallback_shortcodes() {
 		'visitazo_proyecto_meta',
 		'visitazo_cookies',
 		'visitazo_anio',
+		'visitazo_idiomas',
+		'visitazo_404_botones',
 	);
 	foreach ( $tags as $tag ) {
 		if ( ! shortcode_exists( $tag ) ) {
@@ -136,6 +138,9 @@ add_action( 'init', 'visitazo_fallback_shortcodes', 99 );
 function visitazo_fallback_shortcode_output( $atts, $content = '', $tag = '' ) {
 	if ( 'visitazo_anio' === $tag ) {
 		return esc_html( wp_date( 'Y' ) );
+	}
+	if ( 'visitazo_404_botones' === $tag ) {
+		return '<p><a href="' . esc_url( home_url( '/' ) ) . '">' . esc_html__( 'Ir al inicio', 'visitazo' ) . '</a></p>';
 	}
 	if ( current_user_can( 'activate_plugins' ) && in_array( $tag, array( 'visitazo_cotizacion', 'visitazo_portafolio' ), true ) ) {
 		return '<p class="visitazo-admin-note">' . esc_html__( 'Aviso para administradores: activa el plugin «VISITAZO Core» para mostrar esta sección.', 'visitazo' ) . '</p>';
@@ -185,3 +190,28 @@ function visitazo_preload_fonts() {
 	}
 }
 add_action( 'wp_head', 'visitazo_preload_fonts', 1 );
+
+/**
+ * Idiomas (Polylang): en un idioma distinto del predeterminado se usa la
+ * parte de plantilla «header-{idioma}» / «footer-{idioma}» si existe.
+ * Cada parte se edita por separado en Apariencia › Editor.
+ *
+ * @param array $block Datos del bloque.
+ * @return array
+ */
+function visitazo_language_template_parts( $block ) {
+	if ( 'core/template-part' !== $block['blockName'] || ! function_exists( 'pll_current_language' ) ) {
+		return $block;
+	}
+	$slug = isset( $block['attrs']['slug'] ) ? $block['attrs']['slug'] : '';
+	$lang = pll_current_language();
+	if ( ! in_array( $slug, array( 'header', 'footer' ), true ) || ! $lang || pll_default_language() === $lang ) {
+		return $block;
+	}
+	$candidate = $slug . '-' . sanitize_key( $lang );
+	if ( get_block_template( get_stylesheet() . '//' . $candidate, 'wp_template_part' ) ) {
+		$block['attrs']['slug'] = $candidate;
+	}
+	return $block;
+}
+add_filter( 'render_block_data', 'visitazo_language_template_parts' );

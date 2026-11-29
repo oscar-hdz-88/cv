@@ -265,7 +265,7 @@ function vz_shortcode_portfolio( $atts ) {
 		$terms = vz_project_terms( $id );
 		$slugs = wp_list_pluck( $terms, 'slug' );
 		foreach ( $terms as $t ) {
-			$used_terms[ $t->slug ] = $t->name;
+			$used_terms[ $t->slug ] = vz_t( $t->name );
 		}
 		$demo     = (bool) get_post_meta( $id, '_vz_demo', true );
 		$has_demo = $has_demo || $demo;
@@ -274,7 +274,7 @@ function vz_shortcode_portfolio( $atts ) {
 		$img      = has_post_thumbnail( $id )
 			? get_the_post_thumbnail( $id, 'visitazo-card', array( 'loading' => 'lazy', 'sizes' => '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 400px' ) )
 			: '<span class="vz-pcard__noimg" aria-hidden="true"></span>';
-		$meta     = array_filter( array( $loc, implode( ' · ', wp_list_pluck( $terms, 'name' ) ) ) );
+		$meta     = array_filter( array( $loc, implode( ' · ', array_map( 'vz_t', wp_list_pluck( $terms, 'name' ) ) ) ) );
 
 		$cards .= '<article class="vz-pcard" data-cats="' . esc_attr( implode( ' ', $slugs ) ) . '">';
 		$cards .= '<a class="vz-pcard__media" href="' . esc_url( get_permalink() ) . '" tabindex="-1" aria-hidden="true">' . $img;
@@ -299,10 +299,10 @@ function vz_shortcode_portfolio( $atts ) {
 	if ( $atts['titulo'] || $atts['etiqueta'] ) {
 		$html .= '<div class="vz-portfolio__head">';
 		if ( $atts['etiqueta'] ) {
-			$html .= '<p class="vz-eyebrow">' . esc_html( $atts['etiqueta'] ) . '</p>';
+			$html .= '<p class="vz-eyebrow">' . esc_html( vz_t( $atts['etiqueta'] ) ) . '</p>';
 		}
 		if ( $atts['titulo'] ) {
-			$html .= '<h2 class="wp-block-heading">' . esc_html( $atts['titulo'] ) . '</h2>';
+			$html .= '<h2 class="wp-block-heading">' . esc_html( vz_t( $atts['titulo'] ) ) . '</h2>';
 		}
 		$html .= '</div>';
 	}
@@ -336,7 +336,7 @@ function vz_shortcode_portfolio( $atts ) {
 	if ( 'si' === $atts['boton'] ) {
 		$page = get_page_by_path( 'portafolio' );
 		if ( $page ) {
-			$html .= '<div class="wp-block-buttons vz-portfolio__more"><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html__( 'Ver todo el portafolio', 'visitazo-core' ) . '</a></div></div>';
+			$html .= '<div class="wp-block-buttons vz-portfolio__more"><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="' . esc_url( get_permalink( vz_translated_id( $page->ID ) ) ) . '">' . esc_html__( 'Ver todo el portafolio', 'visitazo-core' ) . '</a></div></div>';
 		}
 	}
 
@@ -400,7 +400,7 @@ function vz_shortcode_project_meta() {
 	if ( $terms ) {
 		$links = array();
 		foreach ( $terms as $t ) {
-			$links[] = esc_html( $t->name );
+			$links[] = esc_html( vz_t( $t->name ) );
 		}
 		$items[] = '<li><span>' . esc_html__( 'Categoría', 'visitazo-core' ) . '</span> ' . implode( ', ', $links ) . '</li>';
 	}

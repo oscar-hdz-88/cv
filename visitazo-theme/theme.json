@@ -389,6 +389,16 @@
 			"name": "footer",
 			"title": "Pie de página",
 			"area": "footer"
+		},
+		{
+			"name": "header-en",
+			"title": "Encabezado (English)",
+			"area": "header"
+		},
+		{
+			"name": "footer-en",
+			"title": "Pie de página (English)",
+			"area": "footer"
 		}
 	],
 	"customTemplates": [

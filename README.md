@@ -38,6 +38,7 @@ Otros documentos:
 1. Haz una copia de seguridad si el sitio ya tiene contenido.
 2. **Apariencia › Temas › Añadir nuevo › Subir tema** → `dist/visitazo-theme.zip` → Instalar → **Activar**.
 3. **Plugins › Añadir nuevo › Subir plugin** → `dist/visitazo-core.zip` → Instalar → **Activar**.
+3b. **Inglés:** **Plugins › Añadir nuevo** → busca **Polylang** (gratuito) → Instalar → **Activar**. Si aparece su asistente de configuración, puedes cerrarlo: el paso 6 crea los idiomas.
 4. **Ajustes › Generales**: elige *Idioma del sitio: Español de México* y la zona horaria *Ciudad de México*.
 5. **Ajustes › Enlaces permanentes**: elige *Nombre de la entrada* (`/%postname%/`) y guarda.
 6. **Ajustes › VISITAZO › Herramientas › Crear páginas iniciales y menú** (ver sección 3).
@@ -71,6 +72,7 @@ wp visitazo demo-delete  # eliminar los proyectos de demostración
 - Pone *Inicio* como página de portada y el *Aviso de privacidad* como página de privacidad de WordPress.
 - Rellena el título SEO y la metadescripción de cada página con las palabras clave propuestas.
 - Crea el menú «Menú principal» (Servicios, Portafolio, Nosotros, Contacto).
+- **Si Polylang está activo**: crea los idiomas Español (predeterminado, en `/`) e English (en `/en/`) si no existen, crea **Home, Services, Portfolio, About, Contact y Privacy notice** con el contenido en inglés, las vincula con su página en español, rellena su SEO en inglés y crea el menú «Main menu».
 
 No sobrescribe nada: si ya existe una página con el mismo slug, la deja como está.
 
@@ -253,11 +255,27 @@ Recomendaciones de imagen:
 
 ---
 
-## 11. Preparado para inglés (fase 2)
+## 11. Español e inglés (Polylang)
 
-- Todos los textos del tema y del plugin usan funciones de traducción (`visitazo` y `visitazo-core`), con plantillas `.pot` en `languages/`.
-- Los textos de origen están en español; para inglés se crea `en_US.po` (por ejemplo con Loco Translate) y un plugin multilingüe gratuito como *Polylang* para duplicar las páginas.
-- No se muestra ningún selector de idioma hasta que exista la versión en inglés.
+El sitio funciona en **español (predeterminado)** e **inglés** con el plugin gratuito **Polylang**. Sin Polylang, el sitio funciona en un solo idioma y no muestra ningún selector.
+
+| Qué | Cómo se traduce |
+|---|---|
+| Páginas (Inicio, Servicios…) | Cada una tiene su versión en inglés, creada por el asistente. Se editan por separado en *Páginas*: el icono de bandera indica el idioma y permite saltar a la traducción. |
+| Encabezado y pie | Partes de plantilla separadas: **Encabezado** / **Pie de página** (español) y **Encabezado (English)** / **Pie de página (English)**. Se editan en *Apariencia › Editor › Patrones › Partes de plantilla*. |
+| Menú | «Menú principal» (español) y «Main menu» (inglés), en *Apariencia › Editor › Navegación*. |
+| Textos de *Ajustes › VISITAZO* (descripción, mensaje de WhatsApp, nombres de servicios) | *Idiomas › Traducciones*, grupo «VISITAZO». Ya incluyen una traducción al inglés; si escribes otra ahí, tiene prioridad. |
+| Formulario, avisos, portafolio, cookies | Incluidos en el plugin (`languages/visitazo-core-en_US.po`). |
+| Selector de idioma | El encabezado muestra **ES / EN** y lleva a la página equivalente. En móvil solo muestra el otro idioma. |
+
+Detalles:
+
+- **Los correos de cotización te llegan siempre en español**, aunque el visitante escriba desde la versión en inglés. El visitante ve los mensajes en su idioma.
+- **Proyectos del portafolio**: son los mismos en ambos idiomas (no hay que duplicarlos) y las categorías se muestran traducidas. El título y la descripción de cada proyecto se escriben una sola vez; si quieres que sirvan para ambos públicos, usa títulos neutros (ej. «Villa en Punta de Mita») o bilingües. La página individual de un proyecto se muestra con la interfaz del idioma predeterminado.
+- **SEO**: Polylang agrega las etiquetas `hreflang` y el sitemap incluye ambos idiomas. Cada página en inglés tiene su propio título y metadescripción.
+- **URLs**: español en `/servicios/`, inglés en `/en/services/`. La portada en inglés es `/en/`.
+- Para cambiar los textos fijos del tema en inglés (por ejemplo, el titular del hero en futuras páginas creadas con patrones), edita `visitazo-theme/languages/en_US.po` con un editor de traducciones (Poedit o Loco Translate). Las páginas ya creadas se editan directamente en el editor.
+- Si en el futuro quieres un tercer idioma, añádelo en *Idiomas* y crea las traducciones; el código no necesita cambios, solo las partes de encabezado y pie de ese idioma (`header-xx` / `footer-xx`).
 
 ---
 
@@ -272,7 +290,8 @@ Recomendaciones de imagen:
 - [ ] Precios, paquetes, localidades atendidas y tiempos de entrega definitivos (los paquetes siguen ocultos).
 - [ ] **Aviso de privacidad** completado con los datos del responsable y revisado por un especialista. Quita el recuadro «BORRADOR».
 - [ ] IDs de analítica, si se decide usarlos.
-- [ ] Revisar textos de Servicios, Nosotros y Cobertura con el negocio.
+- [ ] Revisar textos de Servicios, Nosotros y Cobertura con el negocio, en español **y en inglés**.
+- [ ] Revisar la traducción del aviso de privacidad al inglés junto con la versión en español.
 - [ ] *Ajustes › Lectura*: desmarcar «Pedir a los motores de búsqueda que no indexen» al publicar.
 - [ ] Repetir las pruebas de `docs/PRUEBAS.md` en el hosting real (Lighthouse, formulario, móvil).
 

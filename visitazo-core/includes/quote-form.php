@@ -198,7 +198,19 @@ function vz_form_recipient() {
  * @return bool
  */
 function vz_send_quote_mail( $data, $source ) {
-	$services = vz_services();
+	// El correo al negocio siempre va en el idioma predeterminado del sitio.
+	// Los textos fuente del plugin están en español: si el sitio es en
+	// español se usan tal cual; si no, se cambia a su configuración regional.
+	$site_locale = vz_site_locale();
+	$keep_source = 0 === strpos( $site_locale, 'es' );
+	$untranslate = static function ( $translation, $text ) {
+		return $text;
+	};
+	if ( $keep_source ) {
+		add_filter( 'gettext_visitazo-core', $untranslate, 99, 2 );
+	}
+	$switched = $keep_source ? false : switch_to_locale( $site_locale );
+	$services = vz_services( false );
 	$service  = isset( $services[ $data['servicio'] ] ) ? $services[ $data['servicio'] ] : $data['servicio'];
 	$clean    = static function ( $v ) {
 		return str_replace( array( "\r", "\n" ), ' ', (string) $v );
@@ -246,6 +258,10 @@ function vz_send_quote_mail( $data, $source ) {
 		$data
 	);
 
+	if ( $switched ) {
+		restore_previous_locale();
+	}
+	remove_filter( 'gettext_visitazo-core', $untranslate, 99 );
 	return wp_mail( $mail['to'], $mail['subject'], $mail['body'], $mail['headers'] );
 }
 
@@ -261,7 +277,7 @@ function vz_store_quote( $data, $sent, $source ) {
 	if ( ! vz_opt( 'form_store' ) ) {
 		return 0;
 	}
-	$services = vz_services();
+	$services = vz_services( false );
 	$id       = wp_insert_post(
 		array(
 			'post_type'   => 'vz_solicitud',
@@ -326,12 +342,36 @@ function vz_quote_respond( $ok, $message, $errors = array(), $data = array(), $s
 }
 
 /**
+ * Responde en el idioma de la página donde está el formulario.
+ *
+ * @param string $locale Configuración regional enviada por el formulario.
+ */
+function vz_use_form_locale( $locale ) {
+	$locale  = preg_replace( '/[^A-Za-z_]/', '', (string) $locale );
+	$allowed = function_exists( 'pll_languages_list' ) ? (array) pll_languages_list( array( 'fields' => 'locale' ) ) : array( determine_locale() );
+	if ( ! $locale || ! in_array( $locale, $allowed, true ) ) {
+		return;
+	}
+	if ( 0 === strpos( $locale, 'es' ) ) {
+		// Textos fuente en español: se usan sin traducir.
+		$keep = static function ( $translation, $text ) {
+			return $text;
+		};
+		add_filter( 'gettext_visitazo-core', $keep, 50, 2 );
+	} else {
+		switch_to_locale( $locale );
+	}
+}
+
+/**
  * Procesa el envío.
  */
 function vz_handle_quote() {
 	// phpcs:disable WordPress.Security.NonceVerification.Missing -- verificado abajo.
 	$raw = wp_unslash( $_POST );
 	// phpcs:enable
+
+	vz_use_form_locale( isset( $raw['vz_locale'] ) ? $raw['vz_locale'] : '' );
 
 	$generic_error = __( 'No pudimos procesar tu solicitud. Recarga la página e inténtalo de nuevo.', 'visitazo-core' );
 
@@ -431,6 +471,7 @@ function vz_shortcode_quote( $atts ) {
 		<div class="vz-form__status" role="alert" aria-live="assertive"<?php echo $saved ? '' : ' hidden'; ?>><?php echo $saved ? esc_html( $saved['message'] ) : ''; ?></div>
 
 		<input type="hidden" name="action" value="vz_quote">
+		<input type="hidden" name="vz_locale" value="<?php echo esc_attr( determine_locale() ); ?>">
 		<input type="hidden" name="_vz_nonce" value="<?php echo esc_attr( wp_create_nonce( 'vz_quote' ) ); ?>">
 		<input type="hidden" name="vz_ts" value="<?php echo esc_attr( vz_sign_ts( time() ) ); ?>">
 		<div class="vz-hp" aria-hidden="true">

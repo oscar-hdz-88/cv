@@ -171,7 +171,7 @@ function vz_seo_description() {
 		$desc = get_the_excerpt( $id );
 	}
 	if ( ! $desc && ( is_front_page() || ! $id ) ) {
-		$desc = (string) vz_opt( 'business_desc' );
+		$desc = vz_t( (string) vz_opt( 'business_desc' ) );
 	}
 	return trim( wp_strip_all_tags( (string) $desc ) );
 }
@@ -239,7 +239,7 @@ add_action(
 		if ( $desc ) {
 			echo '<meta name="description" content="' . esc_attr( $desc ) . '">' . "\n";
 		}
-		echo '<meta property="og:locale" content="es_MX">' . "\n";
+		echo '<meta property="og:locale" content="' . esc_attr( get_locale() ) . '">' . "\n";
 		echo '<meta property="og:type" content="' . ( is_singular( array( 'post', 'vz_proyecto' ) ) ? 'article' : 'website' ) . '">' . "\n";
 		echo '<meta property="og:site_name" content="' . esc_attr( get_bloginfo( 'name' ) ) . '">' . "\n";
 		echo '<meta property="og:title" content="' . esc_attr( $title ) . '">' . "\n";
@@ -279,7 +279,7 @@ add_action(
 			'@id'         => $home . '#negocio',
 			'name'        => $s['business_name'] ? $s['business_name'] : get_bloginfo( 'name' ),
 			'url'         => $home,
-			'description' => $s['business_desc'],
+			'description' => vz_t( $s['business_desc'] ),
 		);
 		$logo_id = get_theme_mod( 'custom_logo' );
 		if ( $logo_id ) {
@@ -341,7 +341,7 @@ add_action(
 				'@id'        => $home . '#sitio',
 				'url'        => $home,
 				'name'       => get_bloginfo( 'name' ),
-				'inLanguage' => 'es-MX',
+				'inLanguage' => str_replace( '_', '-', get_locale() ),
 				'publisher'  => array( '@id' => $home . '#negocio' ),
 			),
 		);

@@ -78,16 +78,17 @@ function vz_lines( $text ) {
 /**
  * Servicios del formulario como [slug => etiqueta].
  *
+ * @param bool $translate Traducir las etiquetas al idioma actual.
  * @return array
  */
-function vz_services() {
+function vz_services( $translate = true ) {
 	$out = array();
 	foreach ( vz_lines( vz_opt( 'form_services' ) ) as $line ) {
 		$parts = array_map( 'trim', explode( '|', $line, 2 ) );
 		$label = isset( $parts[1] ) && '' !== $parts[1] ? $parts[1] : $parts[0];
 		$slug  = sanitize_key( remove_accents( $parts[0] ) );
 		if ( $slug ) {
-			$out[ $slug ] = $label;
+			$out[ $slug ] = ( $translate && function_exists( 'vz_t' ) ) ? vz_t( $label ) : $label;
 		}
 	}
 	return $out;
@@ -123,7 +124,7 @@ function vz_whatsapp_url( $message = '' ) {
 	if ( ! $number ) {
 		return '';
 	}
-	$message = '' !== $message ? $message : (string) vz_opt( 'whatsapp_message' );
+	$message = '' !== $message ? $message : vz_t( (string) vz_opt( 'whatsapp_message' ) );
 	$url     = 'https://wa.me/' . $number;
 	if ( '' !== trim( $message ) ) {
 		$url .= '?text=' . rawurlencode( $message );
@@ -138,15 +139,17 @@ function vz_whatsapp_url( $message = '' ) {
  */
 function vz_privacy_url() {
 	$id = (int) vz_opt( 'privacy_page_id' );
-	if ( $id && 'publish' === get_post_status( $id ) ) {
-		return get_permalink( $id );
+	if ( ! $id ) {
+		$id = (int) get_option( 'wp_page_for_privacy_policy' );
 	}
-	$core = get_privacy_policy_url();
-	if ( $core ) {
-		return $core;
+	if ( ! $id ) {
+		$page = get_page_by_path( 'aviso-de-privacidad' );
+		$id   = $page ? $page->ID : 0;
 	}
-	$page = get_page_by_path( 'aviso-de-privacidad' );
-	return $page ? get_permalink( $page ) : '';
+	if ( $id && function_exists( 'vz_translated_id' ) ) {
+		$id = vz_translated_id( $id );
+	}
+	return ( $id && 'publish' === get_post_status( $id ) ) ? get_permalink( $id ) : '';
 }
 
 /**

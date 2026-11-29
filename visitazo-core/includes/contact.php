@@ -31,11 +31,11 @@ function vz_shortcode_whatsapp( $atts ) {
 		$atts,
 		'visitazo_whatsapp'
 	);
-	$url = vz_whatsapp_url( $atts['mensaje'] );
+	$url = vz_whatsapp_url( $atts['mensaje'] ? vz_t( $atts['mensaje'] ) : '' );
 	if ( ! $url ) {
 		return '';
 	}
-	return '<p class="vz-wa-inline"><a class="vz-wa-btn" href="' . esc_url( $url ) . '" target="_blank" rel="noopener" data-vz-event="click_whatsapp">' . vz_whatsapp_icon() . '<span>' . esc_html( $atts['texto'] ) . '</span><span class="screen-reader-text"> ' . esc_html__( '(se abre en una pestaña nueva)', 'visitazo-core' ) . '</span></a></p>';
+	return '<p class="vz-wa-inline"><a class="vz-wa-btn" href="' . esc_url( $url ) . '" target="_blank" rel="noopener" data-vz-event="click_whatsapp">' . vz_whatsapp_icon() . '<span>' . esc_html( vz_t( $atts['texto'] ) ) . '</span><span class="screen-reader-text"> ' . esc_html__( '(se abre en una pestaña nueva)', 'visitazo-core' ) . '</span></a></p>';
 }
 add_shortcode( 'visitazo_whatsapp', 'vz_shortcode_whatsapp' );
 
