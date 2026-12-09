@@ -16,11 +16,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading"><?php echo wp_kses( __( 'Imágenes que comunican <em>el valor de cada propiedad.</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h1>
+<h1 class="wp-block-heading"><?php esc_html_e( 'Un estudio boutique con mirada arquitectónica y visión comercial.', 'visitazo' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"vz-lead"} -->
-<p class="vz-lead"><?php esc_html_e( 'Producción visual y marketing digital con enfoque local.', 'visitazo' ); ?></p>
+<p class="vz-lead"><?php esc_html_e( 'Ayudamos a los profesionales inmobiliarios a comunicar el verdadero valor de sus propiedades.', 'visitazo' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

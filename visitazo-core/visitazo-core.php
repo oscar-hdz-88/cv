@@ -3,9 +3,9 @@
  * Plugin Name:       VISITAZO Core
  * Plugin URI:        https://example.com/visitazo
  * Description:       Funcionalidad persistente del sitio VISITAZO: portafolio de proyectos, formulario de cotización con antispam, botón de WhatsApp, SEO local (metadatos, Open Graph, datos estructurados), analítica opcional con consentimiento y asistente de páginas iniciales.
- * Version:           1.1.0
+ * Version:           1.2.0
  * Requires at least: 6.6
- * Tested up to:      7.1
+ * Tested up to:      7.2
  * Requires PHP:      7.4
  * Author:            VISITAZO
  * License:           GPL-2.0-or-later
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'VISITAZO_CORE_VERSION', '1.1.0' );
+define( 'VISITAZO_CORE_VERSION', '1.2.0' );
 define( 'VISITAZO_CORE_FILE', __FILE__ );
 define( 'VISITAZO_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'VISITAZO_CORE_URL', plugin_dir_url( __FILE__ ) );
@@ -33,6 +33,7 @@ require_once VISITAZO_CORE_DIR . 'includes/analytics.php';
 require_once VISITAZO_CORE_DIR . 'includes/mail.php';
 require_once VISITAZO_CORE_DIR . 'includes/setup.php';
 require_once VISITAZO_CORE_DIR . 'includes/settings.php';
+require_once VISITAZO_CORE_DIR . 'includes/brand-v2.php';
 
 add_action(
 	'init',
@@ -65,6 +66,7 @@ function vz_enqueue_assets() {
 				'email'        => __( 'Escribe un correo válido, por ejemplo nombre@dominio.com.', 'visitazo-core' ),
 				'phone'        => __( 'Escribe un teléfono válido de 10 a 15 dígitos.', 'visitazo-core' ),
 				'contact'      => __( 'Indica al menos un correo o un teléfono/WhatsApp para contactarte.', 'visitazo-core' ),
+				'company'      => __( 'El nombre de la empresa no puede superar 120 caracteres.', 'visitazo-core' ),
 				'service'      => __( 'Selecciona el servicio que te interesa.', 'visitazo-core' ),
 				'privacy'      => __( 'Debes aceptar el aviso de privacidad para enviar la solicitud.', 'visitazo-core' ),
 				'sending'      => __( 'Enviando…', 'visitazo-core' ),

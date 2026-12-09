@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'VISITAZO_THEME_VERSION', '1.1.1' );
+define( 'VISITAZO_THEME_VERSION', '1.2.0' );
 
 /**
  * Soportes del tema.
@@ -79,19 +79,7 @@ function visitazo_pattern_categories() {
 }
 add_action( 'init', 'visitazo_pattern_categories', 9 );
 
-/**
- * Cuando se sube un logotipo, se oculta el wordmark de texto para no duplicarlo.
- *
- * @param string $content Contenido del bloque.
- * @return string
- */
-function visitazo_hide_title_with_logo( $content ) {
-	if ( has_custom_logo() ) {
-		return '';
-	}
-	return $content;
-}
-add_filter( 'render_block_core/site-title', 'visitazo_hide_title_with_logo' );
+require_once get_template_directory() . '/inc/brand.php';
 
 /**
  * URL de un recurso del tema (para patrones).
@@ -170,13 +158,16 @@ add_action( 'admin_notices', 'visitazo_admin_notice_core' );
 function visitazo_fix_root_relative_links( $content ) {
 	static $base = null;
 	if ( null === $base ) {
-		$path = wp_parse_url( home_url( '/' ), PHP_URL_PATH );
-		$base = ( $path && '/' !== $path ) ? untrailingslashit( home_url() ) : '';
+		// Se usa la opción «home» sin filtros: home_url() cambia según el idioma
+		// activo de Polylang (/en/) y duplicaba el prefijo (/en/en/contact/).
+		$path = wp_parse_url( (string) get_option( 'home' ), PHP_URL_PATH );
+		$path = $path ? untrailingslashit( $path ) : '';
+		$base = $path;
 	}
 	if ( '' === $base || false === strpos( $content, 'href="/' ) ) {
 		return $content;
 	}
-	return preg_replace( '#href="/(?!/)#', 'href="' . esc_url( $base ) . '/', $content );
+	return preg_replace( '#href="/(?!/)#', 'href="' . esc_attr( $base ) . '/', $content );
 }
 add_filter( 'render_block', 'visitazo_fix_root_relative_links', 20 );
 
@@ -184,7 +175,7 @@ add_filter( 'render_block', 'visitazo_fix_root_relative_links', 20 );
  * Precarga de las tipografías principales para evitar saltos de diseño (CLS).
  */
 function visitazo_preload_fonts() {
-	$fonts = array( 'dm-sans-latin-wght-normal.woff2', 'instrument-serif-latin-400-normal.woff2', 'instrument-serif-latin-400-italic.woff2' );
+	$fonts = array( 'dm-sans-latin-wght-normal.woff2' );
 	foreach ( $fonts as $font ) {
 		echo '<link rel="preload" href="' . esc_url( get_theme_file_uri( 'assets/fonts/' . $font ) ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	}

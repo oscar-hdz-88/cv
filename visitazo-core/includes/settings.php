@@ -81,7 +81,7 @@ function vz_sanitize_settings( $in ) {
 	// Casillas: solo se procesan si su pestaña se envió.
 	$tab_boxes = array(
 		'negocio'    => array( 'whatsapp_float' ),
-		'formulario' => array( 'form_store' ),
+		'formulario' => array( 'form_store', 'phase3_enable' ),
 		'seo'        => array( 'seo_enable', 'schema_enable' ),
 	);
 	$tab = isset( $in['_tab'] ) ? sanitize_key( $in['_tab'] ) : '';
@@ -89,6 +89,10 @@ function vz_sanitize_settings( $in ) {
 		foreach ( $tab_boxes[ $tab ] as $k ) {
 			$out[ $k ] = empty( $in[ $k ] ) ? 0 : 1;
 		}
+	}
+
+	if ( isset( $in['portfolio_mode'] ) ) {
+		$out['portfolio_mode'] = in_array( $in['portfolio_mode'], array( 'auto', 'hide', 'show' ), true ) ? $in['portfolio_mode'] : 'auto';
 	}
 
 	$patterns = array(
@@ -125,8 +129,11 @@ add_action(
 			case 'setup':
 				$log = vz_run_setup();
 				break;
-			case 'demo':
-				$log = vz_create_demo_projects();
+			case 'v2_apply':
+				$log = vz_v2_apply( isset( $_POST['vz_pages'] ) ? array_map( 'absint', (array) wp_unslash( $_POST['vz_pages'] ) ) : array(), ! empty( $_POST['vz_v2_services'] ) );
+				break;
+			case 'v2_restore':
+				$log = vz_v2_restore( isset( $_POST['vz_pages'] ) ? array_map( 'absint', (array) wp_unslash( $_POST['vz_pages'] ) ) : array() );
 				break;
 			case 'demo_delete':
 				$log = vz_delete_demo_projects();
@@ -221,10 +228,21 @@ function vz_settings_page() {
 				vz_field( 'facebook', 'Facebook', '', 'url' );
 				vz_field( 'tiktok', 'TikTok', '', 'url' );
 				vz_field( 'youtube', 'YouTube', '', 'url' );
+				$mode = (string) vz_opt( 'portfolio_mode' );
+				echo '<tr><th scope="row"><label for="vz_portfolio_mode">' . esc_html__( 'Portafolio', 'visitazo-core' ) . '</label></th><td><select id="vz_portfolio_mode" name="visitazo_settings[portfolio_mode]">';
+				foreach ( array(
+					'auto' => __( 'Automático: mostrar solo cuando haya proyectos reales publicados', 'visitazo-core' ),
+					'hide' => __( 'Ocultar la sección, el botón «Ver portafolio» y el enlace del menú', 'visitazo-core' ),
+					'show' => __( 'Mostrar siempre', 'visitazo-core' ),
+				) as $k => $label ) {
+					echo '<option value="' . esc_attr( $k ) . '" ' . selected( $mode, $k, false ) . '>' . esc_html( $label ) . '</option>';
+				}
+				echo '</select><p class="description">' . esc_html__( 'Los proyectos de demostración no cuentan como proyectos reales.', 'visitazo-core' ) . '</p></td></tr>';
 			} elseif ( 'formulario' === $tab ) {
 				vz_field( 'form_recipient', __( 'Correo que recibe las solicitudes', 'visitazo-core' ), sprintf( /* translators: %s: correo */ __( 'Vacío = correo del administrador (%s).', 'visitazo-core' ), esc_html( get_option( 'admin_email' ) ) ), 'email' );
 				vz_field( 'form_subject', __( 'Asunto del correo', 'visitazo-core' ) );
 				vz_field( 'form_services', __( 'Servicios del formulario', 'visitazo-core' ), __( 'Uno por línea con el formato <code>clave|Etiqueta visible</code>. La clave se usa en enlaces como <code>/contacto/?servicio=dron</code>.', 'visitazo-core' ), 'textarea' );
+				vz_field( 'phase3_enable', __( 'Servicios de Fase 3', 'visitazo-core' ), __( 'Ofrecer en el formulario las opciones de campañas y generación de prospectos (claves marketing, campanas, ads, prospectos, leads). Déjalo desactivado hasta confirmar la capacidad operativa.', 'visitazo-core' ), 'checkbox' );
 				vz_field( 'form_store', __( 'Copia en el administrador', 'visitazo-core' ), __( 'Guardar una copia privada de cada solicitud (menú «Solicitudes»), útil si el correo falla', 'visitazo-core' ), 'checkbox' );
 				vz_field( 'form_retention', __( 'Conservar copias (días)', 'visitazo-core' ), __( 'Después de este plazo se eliminan automáticamente. Indícalo también en el aviso de privacidad.', 'visitazo-core' ), 'number' );
 				vz_field( 'form_rate_limit', __( 'Límite por hora', 'visitazo-core' ), __( 'Máximo de solicitudes aceptadas por hora desde una misma conexión.', 'visitazo-core' ), 'number' );
@@ -249,7 +267,7 @@ function vz_settings_page() {
 				vz_field( 'og_image_id', __( 'Imagen para compartir (ID de medio)', 'visitazo-core' ), __( 'ID de una imagen de 1200×630 px de la biblioteca de medios. Vacío = imagen predeterminada del tema.', 'visitazo-core' ), 'number' );
 				echo '<tr><th scope="row">' . esc_html__( 'Sitemap', 'visitazo-core' ) . '</th><td><p><a href="' . esc_url( home_url( '/wp-sitemap.xml' ) ) . '" target="_blank" rel="noopener">' . esc_html( home_url( '/wp-sitemap.xml' ) ) . '</a></p><p class="description">' . esc_html__( 'Sitemap nativo de WordPress. Envíalo en Google Search Console una vez publicado el sitio.', 'visitazo-core' ) . '</p></td></tr>';
 			} elseif ( 'analitica' === $tab ) {
-				echo '<tr><td colspan="2"><p>' . esc_html__( 'Deja estos campos vacíos si no usarás analítica: no se cargará ningún script ni aviso de cookies. Si completas alguno, se mostrará un aviso de consentimiento y las etiquetas solo se cargarán cuando el visitante acepte.', 'visitazo-core' ) . '</p><p>' . esc_html__( 'Eventos enviados (sin datos personales): click_whatsapp, quote_start, generate_lead (solo tras un envío exitoso) y portfolio_view.', 'visitazo-core' ) . '</p></td></tr>';
+				echo '<tr><td colspan="2"><p>' . esc_html__( 'Deja estos campos vacíos si no usarás analítica: no se cargará ningún script ni aviso de cookies. Si completas alguno, se mostrará un aviso de consentimiento y las etiquetas solo se cargarán cuando el visitante acepte.', 'visitazo-core' ) . '</p><p>' . esc_html__( 'Eventos enviados (sin datos personales): generate_lead (solo tras un envío exitoso), quote_click, whatsapp_click, email_click y portfolio_view.', 'visitazo-core' ) . '</p></td></tr>';
 				vz_field( 'gtm_id', __( 'Google Tag Manager', 'visitazo-core' ), __( 'Formato GTM-XXXXXXX. Si usas GTM, configura GA4 dentro de GTM y deja vacío el campo GA4.', 'visitazo-core' ) );
 				vz_field( 'ga4_id', __( 'Google Analytics 4', 'visitazo-core' ), __( 'Formato G-XXXXXXXXXX.', 'visitazo-core' ) );
 				vz_field( 'pixel_id', __( 'Meta Pixel', 'visitazo-core' ), __( 'Identificador numérico del píxel.', 'visitazo-core' ) );
@@ -279,7 +297,6 @@ function vz_tools_tab() {
 	$buttons = array(
 		'setup'       => array( __( 'Crear páginas iniciales y menú', 'visitazo-core' ), __( 'Crea Inicio, Servicios, Portafolio, Nosotros, Contacto y Aviso de privacidad con los patrones del tema, define la portada y crea el menú principal. No modifica páginas existentes con el mismo slug.', 'visitazo-core' ), 'primary' ),
 		'test_mail'   => array( __( 'Enviar correo de prueba', 'visitazo-core' ), sprintf( /* translators: %s: correo */ __( 'Envía un mensaje a %s para verificar la configuración de correo.', 'visitazo-core' ), vz_form_recipient() ), 'secondary' ),
-		'demo'        => array( __( 'Crear proyectos de demostración', 'visitazo-core' ), __( 'Crea 6 proyectos con ilustraciones y la etiqueta visible «Demostración». No se indexan en buscadores. Úsalos solo para revisar el diseño.', 'visitazo-core' ), 'secondary' ),
 		'demo_delete' => array( __( 'Eliminar proyectos de demostración', 'visitazo-core' ), __( 'Borra definitivamente los proyectos de demostración y sus imágenes. No afecta a proyectos reales.', 'visitazo-core' ), 'delete' ),
 	);
 	echo '<table class="form-table" role="presentation">';
@@ -291,6 +308,7 @@ function vz_tools_tab() {
 		echo '<p class="description">' . esc_html( $b[1] ) . '</p></form></td></tr>';
 	}
 	echo '</table>';
+	vz_v2_tools_section();
 }
 
 /**

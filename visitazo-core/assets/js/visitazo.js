@@ -108,8 +108,9 @@
 	var PIXEL_MAP = {
 		generate_lead: [ 'track', 'Lead' ],
 		portfolio_view: [ 'track', 'ViewContent' ],
-		click_whatsapp: [ 'trackCustom', 'ClickWhatsApp' ],
-		quote_start: [ 'trackCustom', 'QuoteStart' ],
+		whatsapp_click: [ 'track', 'Contact' ],
+		email_click: [ 'track', 'Contact' ],
+		quote_click: [ 'trackCustom', 'QuoteClick' ],
 	};
 
 	function send( name, params ) {
@@ -184,28 +185,37 @@
 
 	/* ---------- Eventos declarativos ---------- */
 
-	var quoteStarted = false;
-	function quoteStart( source ) {
-		if ( quoteStarted ) {
+	/* quote_click: clic en un enlace o botón hacia la página de cotización
+	   (/contacto/ o /en/contact/). Se registra una vez por página. */
+	var quoteClicked = false;
+	var CONTACT_RE = /\/(contacto|contact)\/?([?#]|$)/;
+	function quoteClick( source ) {
+		if ( quoteClicked ) {
 			return;
 		}
-		quoteStarted = true;
-		track( 'quote_start', { source: source } );
+		quoteClicked = true;
+		track( 'quote_click', { source: source } );
 	}
 
 	document.addEventListener( 'click', function ( e ) {
-		if ( e.target.closest( 'a[href*="/contacto"]' ) ) {
-			quoteStart( 'cta' );
+		var a = e.target.closest( 'a[href]' );
+		if ( a ) {
+			var href = a.getAttribute( 'href' ) || '';
+			if ( /^mailto:/i.test( href ) ) {
+				track( 'email_click', { location: a.closest( 'footer' ) ? 'footer' : 'content' } );
+			} else if ( CONTACT_RE.test( href.split( '#' )[ 0 ] ) || CONTACT_RE.test( href ) ) {
+				quoteClick( a.closest( 'header' ) ? 'header' : 'content' );
+			}
 		}
 		var el = e.target.closest( '[data-vz-event]' );
 		if ( ! el ) {
 			return;
 		}
 		var ev = el.getAttribute( 'data-vz-event' );
-		if ( ev === 'quote_start' ) {
-			quoteStart( 'cta' );
-		} else if ( ev === 'click_whatsapp' ) {
-			track( 'click_whatsapp', { location: el.classList.contains( 'vz-wa-float' ) ? 'float' : 'inline' } );
+		if ( ev === 'quote_click' || ev === 'quote_start' ) {
+			quoteClick( 'cta' );
+		} else if ( ev === 'whatsapp_click' || ev === 'click_whatsapp' ) {
+			track( 'whatsapp_click', { location: el.classList.contains( 'vz-wa-float' ) ? 'float' : 'inline' } );
 		}
 	} );
 
@@ -318,7 +328,6 @@
 
 	function initForm( form ) {
 		form.addEventListener( 'focusin', function () {
-			quoteStart( 'form' );
 			refreshToken( form );
 		} );
 

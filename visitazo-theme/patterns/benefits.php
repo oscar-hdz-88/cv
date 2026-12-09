@@ -1,61 +1,44 @@
 <?php
 /**
- * Title: Beneficios
+ * Title: Por qué VISITAZO
  * Slug: visitazo/benefits
  * Categories: visitazo, featured
- * Keywords: beneficios, ventajas
- * Description: Tres beneficios sin promesas de resultados.
+ * Keywords: beneficios, diferenciadores
+ * Description: Seis diferenciadores del Brand Book v2.0, sin promesas de resultados.
  * Viewport Width: 1400
  */
+
+$visitazo_items = array(
+	array( __( 'Producción con intención comercial', 'visitazo' ), __( 'Planeamos tomas, duración y formatos según dónde se va a publicar: portal, ficha, Reel, WhatsApp o anuncio.', 'visitazo' ) ),
+	array( __( 'Mirada arquitectónica', 'visitazo' ), __( 'Composición, verticales rectas y luz natural que respetan el diseño de cada propiedad.', 'visitazo' ) ),
+	array( __( 'Especialización inmobiliaria', 'visitazo' ), __( 'Solo hacemos esto. Conocemos los tiempos, los formatos y lo que pregunta un comprador.', 'visitazo' ) ),
+	array( __( 'Conocimiento local', 'visitazo' ), __( 'De Marina Vallarta a Punta de Mita: luz, clima, accesos y contexto de cada zona.', 'visitazo' ) ),
+	array( __( 'Contenido bilingüe', 'visitazo' ), __( 'Textos y piezas pensados para compradores de México, Estados Unidos y Canadá.', 'visitazo' ) ),
+	array( __( 'Un solo equipo, varios formatos', 'visitazo' ), __( 'De una producción salen fotografía, video horizontal, vertical y piezas para redes.', 'visitazo' ) ),
+);
 ?>
-<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"backgroundColor":"white","layout":{"type":"constrained","contentSize":"1240px"}} -->
-<section class="wp-block-group alignfull has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
-<div class="wp-block-columns alignwide"><!-- wp:column {"width":"38%"} -->
-<div class="wp-block-column" style="flex-basis:38%"><!-- wp:paragraph {"className":"vz-eyebrow"} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"vz-section","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"backgroundColor":"white","layout":{"type":"constrained","contentSize":"1240px"}} -->
+<section class="wp-block-group alignfull vz-section has-white-background-color has-background" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:group {"align":"wide","layout":{"type":"constrained","contentSize":"760px","justifyContent":"left"}} -->
+<div class="wp-block-group alignwide"><!-- wp:paragraph {"className":"vz-eyebrow"} -->
 <p class="vz-eyebrow"><?php esc_html_e( 'Por qué VISITAZO', 'visitazo' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading"><?php echo wp_kses( __( 'Una presentación <em>a la altura</em> de tu propiedad', 'visitazo' ), array( 'em' => array() ) ); ?></h2>
-<!-- /wp:heading -->
+<h2 class="wp-block-heading"><?php esc_html_e( 'Una fotografía inmobiliaria no solo debe verse bien: debe cumplir una función comercial.', 'visitazo' ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
 
-<!-- wp:paragraph {"textColor":"muted"} -->
-<p class="has-muted-color has-text-color"><?php esc_html_e( 'La primera impresión de una propiedad suele ocurrir en una pantalla. Cuidamos esa impresión de principio a fin.', 'visitazo' ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:group {"className":"vz-benefits","style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"grid","minimumColumnWidth":"14rem"}} -->
-<div class="wp-block-group vz-benefits"><!-- wp:group {"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
-<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Presentación profesional', 'visitazo' ); ?></h3>
+<!-- wp:group {"align":"wide","className":"vz-benefits","style":{"spacing":{"blockGap":"var:preset|spacing|50","margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"16rem"}} -->
+<div class="wp-block-group alignwide vz-benefits" style="margin-top:var(--wp--preset--spacing--50)"><?php foreach ( $visitazo_items as $visitazo_i ) : ?><!-- wp:group {"layout":{"type":"default"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><?php echo esc_html( $visitazo_i[0] ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><?php esc_html_e( 'Composición, luz y edición cuidadas para que los espacios se vean amplios, reales y atractivos.', 'visitazo' ); ?></p>
+<p><?php echo esc_html( $visitazo_i[1] ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
-<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Contenido optimizado por canal', 'visitazo' ); ?></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'Formatos y proporciones pensados para portales, sitio web, redes sociales y WhatsApp.', 'visitazo' ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-
-<!-- wp:group {"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
-<h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Atención local', 'visitazo' ); ?></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'Conocemos Puerto Vallarta y Bahía de Banderas, su luz, sus distancias y lo que buscan quienes compran o rentan aquí.', 'visitazo' ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns --></section>
+<?php endforeach; ?></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->

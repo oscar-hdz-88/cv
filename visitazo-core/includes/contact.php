@@ -35,7 +35,7 @@ function vz_shortcode_whatsapp( $atts ) {
 	if ( ! $url ) {
 		return '';
 	}
-	return '<p class="vz-wa-inline"><a class="vz-wa-btn" href="' . esc_url( $url ) . '" target="_blank" rel="noopener" data-vz-event="click_whatsapp">' . vz_whatsapp_icon() . '<span>' . esc_html( vz_t( $atts['texto'] ) ) . '</span><span class="screen-reader-text"> ' . esc_html__( '(se abre en una pestaña nueva)', 'visitazo-core' ) . '</span></a></p>';
+	return '<p class="vz-wa-inline"><a class="vz-wa-btn" href="' . esc_url( $url ) . '" target="_blank" rel="noopener" data-vz-event="whatsapp_click">' . vz_whatsapp_icon() . '<span>' . esc_html( vz_t( $atts['texto'] ) ) . '</span><span class="screen-reader-text"> ' . esc_html__( '(se abre en una pestaña nueva)', 'visitazo-core' ) . '</span></a></p>';
 }
 add_shortcode( 'visitazo_whatsapp', 'vz_shortcode_whatsapp' );
 
@@ -50,7 +50,7 @@ function vz_whatsapp_float() {
 	if ( ! $url ) {
 		return;
 	}
-	echo '<a class="vz-wa-float" href="' . esc_url( $url ) . '" target="_blank" rel="noopener" data-vz-event="click_whatsapp" aria-label="' . esc_attr__( 'Escríbenos por WhatsApp (se abre en una pestaña nueva)', 'visitazo-core' ) . '">' . vz_whatsapp_icon() . '</a>'; // phpcs:ignore WordPress.Security.EscapeOutput
+	echo '<a class="vz-wa-float" href="' . esc_url( $url ) . '" target="_blank" rel="noopener" data-vz-event="whatsapp_click" aria-label="' . esc_attr__( 'Escríbenos por WhatsApp (se abre en una pestaña nueva)', 'visitazo-core' ) . '">' . vz_whatsapp_icon() . '</a>'; // phpcs:ignore WordPress.Security.EscapeOutput
 }
 add_action( 'wp_footer', 'vz_whatsapp_float', 5 );
 
@@ -73,7 +73,7 @@ function vz_shortcode_contact( $atts ) {
 		$items[] = '<li><span class="vz-contact__label">' . esc_html__( 'Teléfono', 'visitazo-core' ) . '</span> <a href="tel:' . esc_attr( $phone ) . '">' . esc_html( $s['public_phone'] ) . '</a></li>';
 	}
 	if ( 'si' === $atts['mostrar_whatsapp'] && vz_whatsapp_url() ) {
-		$items[] = '<li><span class="vz-contact__label">WhatsApp</span> <a href="' . esc_url( vz_whatsapp_url() ) . '" target="_blank" rel="noopener" data-vz-event="click_whatsapp">' . esc_html__( 'Enviar mensaje', 'visitazo-core' ) . '<span class="screen-reader-text"> ' . esc_html__( '(se abre en una pestaña nueva)', 'visitazo-core' ) . '</span></a></li>';
+		$items[] = '<li><span class="vz-contact__label">WhatsApp</span> <a href="' . esc_url( vz_whatsapp_url() ) . '" target="_blank" rel="noopener" data-vz-event="whatsapp_click">' . esc_html__( 'Enviar mensaje', 'visitazo-core' ) . '<span class="screen-reader-text"> ' . esc_html__( '(se abre en una pestaña nueva)', 'visitazo-core' ) . '</span></a></li>';
 	}
 
 	$social = array(
@@ -94,7 +94,7 @@ function vz_shortcode_contact( $atts ) {
 
 	$areas = vz_areas();
 	if ( $areas ) {
-		$items[] = '<li><span class="vz-contact__label">' . esc_html__( 'Zona', 'visitazo-core' ) . '</span> ' . esc_html__( 'Puerto Vallarta y Bahía de Banderas', 'visitazo-core' ) . '</li>';
+		$items[] = '<li><span class="vz-contact__label">' . esc_html__( 'Zona', 'visitazo-core' ) . '</span> ' . esc_html__( 'Puerto Vallarta y Riviera Nayarit', 'visitazo-core' ) . '</li>';
 	}
 
 	if ( ! $items ) {

@@ -21,31 +21,31 @@ function vz_setup_pages() {
 			'title'    => 'Inicio',
 			'pattern'  => 'visitazo/page-home',
 			'template' => 'page-no-title',
-			'seo'      => array( 'Fotografía y video inmobiliario en Puerto Vallarta | VISITAZO', 'Fotografía inmobiliaria, video, dron y marketing para propiedades en Puerto Vallarta, Riviera Nayarit y Bahía de Banderas. Solicita una cotización.' ),
+			'seo'      => vz_v2_seo()['inicio'][0],
 		),
 		'servicios'           => array(
 			'title'    => 'Servicios',
 			'pattern'  => 'visitazo/page-services',
 			'template' => 'page-no-title',
-			'seo'      => array( 'Servicios de fotografía, video y dron inmobiliario | VISITAZO', 'Fotografía de propiedades, video inmobiliario, dron, videos verticales para redes y campañas digitales en Puerto Vallarta y Riviera Nayarit.' ),
+			'seo'      => vz_v2_seo()['servicios'][0],
 		),
 		'portafolio'          => array(
 			'title'    => 'Portafolio',
 			'pattern'  => 'visitazo/page-portfolio',
 			'template' => 'page-no-title',
-			'seo'      => array( 'Portafolio de fotografía y video inmobiliario | VISITAZO', 'Proyectos de fotografía, video, dron y contenido para redes de propiedades en Bahía de Banderas.' ),
+			'seo'      => vz_v2_seo()['portafolio'][0],
 		),
 		'nosotros'            => array(
 			'title'    => 'Nosotros',
 			'pattern'  => 'visitazo/page-about',
 			'template' => 'page-no-title',
-			'seo'      => array( 'Nosotros | VISITAZO, producción visual inmobiliaria', 'VISITAZO ayuda a profesionales inmobiliarios de Puerto Vallarta y Bahía de Banderas a presentar sus propiedades con imágenes de calidad.' ),
+			'seo'      => vz_v2_seo()['nosotros'][0],
 		),
 		'contacto'            => array(
 			'title'    => 'Contacto',
 			'pattern'  => 'visitazo/page-contact',
 			'template' => 'page-no-title',
-			'seo'      => array( 'Solicita una cotización | VISITAZO', 'Cotiza fotografía inmobiliaria, video, dron o contenido para redes en Puerto Vallarta y Riviera Nayarit.' ),
+			'seo'      => vz_v2_seo()['contacto'][0],
 		),
 		'aviso-de-privacidad' => array(
 			'title'    => 'Aviso de privacidad',
@@ -64,11 +64,11 @@ function vz_setup_pages() {
  */
 function vz_setup_pages_en() {
 	return array(
-		'inicio'              => array( 'home', 'Home', array( 'Real Estate Photography & Video in Puerto Vallarta | VISITAZO', 'Real estate photography, video, drone and marketing for properties in Puerto Vallarta, Riviera Nayarit and Banderas Bay. Request a quote.' ) ),
-		'servicios'           => array( 'services', 'Services', array( 'Real Estate Photo, Video & Drone Services | VISITAZO', 'Property photography, real estate video, drone, vertical social media videos and digital campaigns in Puerto Vallarta and Riviera Nayarit.' ) ),
-		'portafolio'          => array( 'portfolio', 'Portfolio', array( 'Real Estate Photo & Video Portfolio | VISITAZO', 'Photography, video, drone and social media projects for properties in Banderas Bay.' ) ),
-		'nosotros'            => array( 'about', 'About', array( 'About | VISITAZO, Real Estate Visual Production', 'VISITAZO helps real estate professionals in Puerto Vallarta and Banderas Bay present their properties with high-quality images.' ) ),
-		'contacto'            => array( 'contact', 'Contact', array( 'Request a Quote | VISITAZO', 'Get a quote for real estate photography, video, drone or social media content in Puerto Vallarta and Riviera Nayarit.' ) ),
+		'inicio'              => array( 'home', 'Home', vz_v2_seo()['inicio'][1] ),
+		'servicios'           => array( 'services', 'Services', vz_v2_seo()['servicios'][1] ),
+		'portafolio'          => array( 'portfolio', 'Portfolio', vz_v2_seo()['portafolio'][1] ),
+		'nosotros'            => array( 'about', 'About', vz_v2_seo()['nosotros'][1] ),
+		'contacto'            => array( 'contact', 'Contact', vz_v2_seo()['contacto'][1] ),
 		'aviso-de-privacidad' => array( 'privacy-notice', 'Privacy notice', array( '', '' ) ),
 	);
 }
@@ -597,7 +597,7 @@ if ( defined( 'WP_CLI' ) && WP_CLI ) {
 		static function ( $args ) {
 			$cmd = isset( $args[0] ) ? $args[0] : 'setup';
 			if ( 'demo' === $cmd ) {
-				$log = vz_create_demo_projects();
+				$log = array( 'Los proyectos de demostración se retiraron en la versión 1.2.0 (Brand Book v2.0).' );
 			} elseif ( 'demo-delete' === $cmd ) {
 				$log = vz_delete_demo_projects();
 			} else {

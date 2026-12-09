@@ -23,7 +23,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:shortcode -->
-[visitazo_whatsapp texto="Escríbenos por WhatsApp"]
+[visitazo_whatsapp]
 <!-- /wp:shortcode -->
 
 <!-- wp:shortcode -->

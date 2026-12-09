@@ -16,11 +16,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading"><?php echo wp_kses( __( 'Solicita una <em>cotización.</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h1>
+<h1 class="wp-block-heading"><?php esc_html_e( 'Solicita una cotización', 'visitazo' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"vz-lead"} -->
-<p class="vz-lead"><?php esc_html_e( 'Cuéntanos sobre tu propiedad y los servicios que te interesan. Te responderemos por el medio que prefieras.', 'visitazo' ); ?></p>
+<p class="vz-lead"><?php esc_html_e( 'Cuéntanos sobre tu propiedad y los servicios que te interesan. Te respondemos con una propuesta por el medio que prefieras.', 'visitazo' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

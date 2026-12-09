@@ -16,11 +16,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading"><?php echo wp_kses( __( 'Trabajo <em>reciente.</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h1>
+<h1 class="wp-block-heading"><?php esc_html_e( 'Proyectos', 'visitazo' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"vz-lead"} -->
-<p class="vz-lead"><?php esc_html_e( 'Una selección de producciones de fotografía, video, dron y contenido para redes.', 'visitazo' ); ?></p>
+<p class="vz-lead"><?php esc_html_e( 'Producciones de fotografía, video y dron realizadas por VISITAZO.', 'visitazo' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

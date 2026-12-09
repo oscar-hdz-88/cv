@@ -1,16 +1,16 @@
 /* VISITAZO Core — componentes. Usa variables del tema si existen. */
 :root {
-	--vz-deep: var(--wp--preset--color--deep, #253B3E);
-	--vz-teal: var(--wp--preset--color--teal, #8D4630);
-	--vz-teal-light: var(--wp--preset--color--teal-light, #EBC189);
-	--vz-ink: var(--wp--preset--color--ink, #26393B);
-	--vz-muted: var(--wp--preset--color--muted, #56635F);
-	--vz-line: var(--wp--preset--color--line, #D9D0C1);
-	--vz-ivory: var(--wp--preset--color--ivory, #F8F4ED);
+	--vz-deep: var(--wp--preset--color--deep, #17324D);
+	--vz-teal: var(--wp--preset--color--teal, #A04B32);
+	--vz-teal-light: var(--wp--preset--color--sand, #D8C5A3);
+	--vz-ink: var(--wp--preset--color--ink, #17324D);
+	--vz-muted: var(--wp--preset--color--muted, #1E4B4F);
+	--vz-line: var(--wp--preset--color--line, #D8C5A3);
+	--vz-ivory: var(--wp--preset--color--ivory, #F3EEE4);
 	--vz-error: #B32D2E;
 }
 
-.vz-admin-note { border: 2px dashed #B7791F; background: #FFF8EC; color: #5B3A07; padding: 1rem; border-radius: 8px; font-size: 0.9rem; }
+.vz-admin-note { border: 2px dashed #B7791F; background: #FFF8EC; color: #5B3A07; padding: 1rem; border-radius: 0; font-size: 0.9rem; }
 
 /* ---------- Formulario ---------- */
 .vz-form { display: grid; gap: 1.1rem; }
@@ -18,12 +18,12 @@
 .vz-req { font-weight: 400; color: var(--vz-muted); font-size: 0.85em; }
 .vz-form input[type="text"], .vz-form input[type="email"], .vz-form input[type="tel"], .vz-form select, .vz-form textarea {
 	width: 100%; box-sizing: border-box; font: inherit; color: var(--vz-ink);
-	background: #FDFBF7; border: 1px solid #8E9690; border-radius: 6px; padding: 0.85rem 1rem; min-height: 52px;
+	background: #FFFFFF; border: 1px solid #5B6B7A; border-radius: 0; padding: 0.75rem 1rem; min-height: 48px; font-size: 1rem;
 	transition: border-color .15s ease, box-shadow .15s ease;
 }
 .vz-form textarea { min-height: 0; resize: vertical; }
-.vz-form ::placeholder { color: #6E7772; opacity: 1; }
-.vz-form input:focus, .vz-form select:focus, .vz-form textarea:focus { border-color: var(--vz-deep); box-shadow: 0 0 0 3px rgba(37,59,62,.25); outline: none; }
+.vz-form ::placeholder { color: #5B6B7A; opacity: 1; }
+.vz-form input:focus, .vz-form select:focus, .vz-form textarea:focus { border-color: var(--vz-deep); box-shadow: 0 0 0 2px var(--vz-deep); outline: none; }
 .vz-form [aria-invalid="true"] { border-color: var(--vz-error); }
 .vz-field__error { color: var(--vz-error); font-size: 0.9rem; margin: 0.35rem 0 0; font-weight: 500; }
 .vz-field__error::before { content: "⚠ "; }
@@ -36,25 +36,27 @@
 .vz-field--check .vz-field__error { grid-column: 1 / -1; }
 .vz-form__submit { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
 .vz-form__submit[disabled] { opacity: .7; cursor: progress; }
-.vz-form__status { padding: 0.85rem 1rem; border-radius: 10px; background: #FDECEC; color: #7A1E1E; border: 1px solid #F2B8B8; }
-.vz-form-success { padding: 1.25rem 1.4rem; border-radius: 8px; background: #EEF1E8; color: #233A2C; border: 1px solid #C5CFBA; }
+.vz-form__status { padding: 0.85rem 1rem; border-radius: 0; background: #FDECEC; color: #7A1E1E; border: 1px solid #F2B8B8; }
+.vz-form-success { padding: 1.25rem 1.5rem; border-radius: 0; background: #FFFFFF; color: var(--vz-deep); border: 1px solid var(--vz-line); border-left: 3px solid var(--vz-deep); }
 .vz-form-success:focus { outline: 3px solid var(--vz-deep); outline-offset: 3px; }
 .vz-hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
 
 /* ---------- WhatsApp ---------- */
 .vz-wa-btn {
 	display: inline-flex; align-items: center; gap: 0.55rem; text-decoration: none !important;
-	border: 2px solid #1F7A45; color: #145A32 !important; border-radius: 999px; padding: 0.65rem 1.2rem; font-weight: 600;
+	border: 1.5px solid #1F7A45; color: #145A32 !important; border-radius: 2px; padding: 0.75rem 1.25rem; font-weight: 600; min-height: 48px;
 	transition: background-color .2s ease, color .2s ease;
 }
 .vz-wa-btn:hover { background: #1F7A45; color: #fff !important; }
 .vz-wa-float {
-	position: fixed; right: 1rem; bottom: 1rem; z-index: 90; width: 56px; height: 56px; border-radius: 50%;
-	display: grid; place-items: center; background: #1F7A45; color: #fff; box-shadow: 0 10px 24px -8px rgba(0,0,0,.45);
+	position: fixed; right: 1rem; bottom: 1rem; z-index: 90; width: 56px; height: 56px; border-radius: 2px;
+	display: grid; place-items: center; background: #1F7A45; color: #fff; 
 	transition: transform .2s ease;
 }
 .vz-wa-float svg { width: 28px; height: 28px; }
-.vz-wa-float:hover { transform: scale(1.06); color: #fff; }
+.vz-wa-float:hover { background: #145A32; color: #fff; }
+/* Que el botón flotante no tape el final del contenido en móvil */
+@media (max-width: 781px) { body:has(.vz-wa-float) .wp-site-blocks { padding-bottom: 72px; } }
 .vz-wa-float:focus-visible { outline: 3px solid var(--vz-deep); outline-offset: 3px; }
 
 /* ---------- Contacto ---------- */
@@ -70,7 +72,7 @@
 .vz-demo-note { font-size: 0.875rem; color: #5B3A07; background: #FFF8EC; border-left: 3px solid #B7791F; padding: 0.6rem 0.9rem; margin: 0 0 1.5rem; }
 .vz-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.75rem; }
 .vz-filter {
-	font: inherit; font-weight: 600; font-size: 0.925rem; cursor: pointer; border-radius: 999px; padding: 0.55rem 1.1rem; min-height: 44px;
+	font: inherit; font-weight: 600; font-size: 0.925rem; cursor: pointer; border-radius: 2px; padding: 0.55rem 1.1rem; min-height: 44px;
 	border: 1.5px solid var(--vz-deep); background: transparent; color: var(--vz-deep); transition: background-color .15s ease, color .15s ease;
 }
 .vz-filter:hover { background: rgba(16,43,54,.06); }
@@ -78,20 +80,20 @@
 .vz-pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.75rem 1.5rem; }
 .vz-pcard { position: relative; }
 .vz-pcard[hidden] { display: none; }
-.vz-pcard__media { display: block; position: relative; overflow: hidden; border-radius: 8px; aspect-ratio: 3 / 2; background: #DCD6CA; }
+.vz-pcard__media { display: block; position: relative; overflow: hidden; border-radius: 2px; aspect-ratio: 3 / 2; background: var(--vz-teal-light); }
 .vz-pcard__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
 .vz-pcard:hover .vz-pcard__media img { transform: scale(1.035); }
-.vz-pcard__noimg { display: block; width: 100%; height: 100%; background: linear-gradient(135deg, #DCD6CA, #C9C1B1); }
-.vz-pcard__play { position: absolute; left: 1rem; bottom: 1rem; width: 44px; height: 44px; border-radius: 50%; background: rgba(16,43,54,.78); }
+.vz-pcard__noimg { display: block; width: 100%; height: 100%; background: var(--vz-teal-light); }
+.vz-pcard__play { position: absolute; left: 1rem; bottom: 1rem; width: 44px; height: 44px; border-radius: 2px; background: rgba(23,50,77,.85); }
 .vz-pcard__play::after { content: ""; position: absolute; left: 17px; top: 13px; border-left: 14px solid #fff; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
 .vz-badge-demo {
 	display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
-	background: #FFF1D6; color: #5B3A07; border: 1px solid #E2B867; border-radius: 4px; padding: 0.15rem 0.5rem;
+	background: #FFF1D6; color: #5B3A07; border: 1px solid #E2B867; border-radius: 2px; padding: 0.15rem 0.5rem;
 }
 .vz-pcard > .vz-badge-demo { position: absolute; top: 0.75rem; left: 0.75rem; }
-.vz-pcard__title { font-family: var(--wp--preset--font-family--serif, Georgia, serif); font-weight: 400; font-size: 1.75rem; line-height: 1.1; margin: 1rem 0 0.35rem; }
+.vz-pcard__title { font-family: var(--wp--preset--font-family--sans, sans-serif); font-weight: 600; font-size: 1.25rem; line-height: 1.1; margin: 1rem 0 0.35rem; }
 .vz-pcard__title a { color: var(--vz-deep); text-decoration: none; }
-.vz-pcard__title a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
+.vz-pcard__title a::after { content: ""; position: absolute; inset: 0; border-radius: 2px; }
 .vz-pcard__title a:hover { text-decoration: underline; }
 .vz-pcard__title a:focus-visible { outline: none; }
 .vz-pcard__title a:focus-visible::after { outline: 3px solid var(--vz-teal); outline-offset: 4px; }
@@ -100,15 +102,15 @@
 
 /* ---------- Proyecto individual ---------- */
 .vz-project-meta { margin-block: 1rem 1.75rem; }
-.vz-demo-banner { background: #FFF8EC; border: 1px solid #E2B867; color: #5B3A07; padding: 0.75rem 1rem; border-radius: 10px; font-size: 0.925rem; }
+.vz-demo-banner { background: #FFF8EC; border: 1px solid #E2B867; color: #5B3A07; padding: 0.75rem 1rem; border-radius: 2px; font-size: 0.925rem; }
 .vz-project-meta__list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin: 0 0 1.25rem; }
 .vz-project-meta__list span { display: block; font-size: 0.75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--vz-muted); }
-.vz-video { position: relative; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: var(--vz-deep) center / cover no-repeat; margin-bottom: 1.75rem; }
+.vz-video { position: relative; aspect-ratio: 16 / 9; border-radius: 2px; overflow: hidden; background: var(--vz-deep) center / cover no-repeat; margin-bottom: 1.75rem; }
 .vz-video iframe, .vz-video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .vz-video--facade::before { content: ""; position: absolute; inset: 0; background: rgba(16,43,54,.45); }
 .vz-video__play {
 	position: absolute; inset: 0; margin: auto; width: max-content; height: max-content; display: inline-flex; align-items: center; gap: 0.75rem;
-	font: inherit; font-weight: 600; color: #fff; background: rgba(16,43,54,.85); border: 2px solid #fff; border-radius: 999px; padding: 0.8rem 1.4rem; cursor: pointer;
+	font: inherit; font-weight: 600; color: #fff; background: rgba(23,50,77,.85); border: 2px solid #fff; border-radius: 2px; padding: 0.8rem 1.4rem; cursor: pointer;
 }
 .vz-video__play:hover { background: var(--vz-teal); }
 .vz-video__play:focus-visible { outline: 3px solid var(--vz-teal-light); outline-offset: 3px; }
@@ -118,14 +120,14 @@
 /* ---------- Consentimiento ---------- */
 .vz-consent {
 	position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 100; max-width: 44rem; margin-inline: auto;
-	background: #fff; color: var(--vz-ink); border: 1px solid var(--vz-line); border-radius: 14px; padding: 1rem 1.25rem;
-	box-shadow: 0 20px 40px -20px rgba(16,43,54,.5); display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center;
+	background: #fff; color: var(--vz-ink); border: 1px solid var(--vz-line); border-radius: 2px; padding: 1rem 1.25rem;
+	display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center;
 }
 .vz-consent[hidden] { display: none; }
 .vz-consent p { margin: 0; flex: 1 1 18rem; font-size: 0.925rem; }
 .vz-consent a { color: var(--vz-teal); }
 .vz-consent__actions { display: flex; gap: 0.5rem; }
-.vz-consent__btn { font: inherit; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 0.6rem 1.2rem; min-height: 44px; border: 2px solid var(--vz-teal); background: var(--vz-teal); color: #fff; }
+.vz-consent__btn { font: inherit; font-weight: 600; cursor: pointer; border-radius: 2px; padding: 0.6rem 1.2rem; min-height: 44px; border: 2px solid var(--vz-teal); background: var(--vz-teal); color: #fff; }
 .vz-consent__btn--ghost { background: transparent; color: var(--vz-deep); border-color: var(--vz-deep); }
 
 @media (prefers-reduced-motion: reduce) {

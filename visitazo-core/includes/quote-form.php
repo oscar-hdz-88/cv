@@ -112,6 +112,7 @@ function vz_validate_quote( $raw ) {
 
 	$data = array(
 		'nombre'     => sanitize_text_field( isset( $raw['nombre'] ) ? $raw['nombre'] : '' ),
+		'empresa'    => sanitize_text_field( isset( $raw['empresa'] ) ? $raw['empresa'] : '' ),
 		'email'      => sanitize_email( isset( $raw['email'] ) ? $raw['email'] : '' ),
 		'telefono'   => sanitize_text_field( isset( $raw['telefono'] ) ? $raw['telefono'] : '' ),
 		'servicio'   => sanitize_key( isset( $raw['servicio'] ) ? $raw['servicio'] : '' ),
@@ -148,6 +149,9 @@ function vz_validate_quote( $raw ) {
 		$errors['servicio'] = __( 'Selecciona el servicio que te interesa.', 'visitazo-core' );
 	}
 
+	if ( ( function_exists( 'mb_strlen' ) ? mb_strlen( $data['empresa'] ) : strlen( $data['empresa'] ) ) > 120 ) {
+		$errors['empresa'] = __( 'El nombre de la empresa no puede superar 120 caracteres.', 'visitazo-core' );
+	}
 	if ( ( function_exists( 'mb_strlen' ) ? mb_strlen( $data['localidad'] ) : strlen( $data['localidad'] ) ) > 120 ) {
 		$errors['localidad'] = __( 'La ubicación no puede superar 120 caracteres.', 'visitazo-core' );
 	}
@@ -220,6 +224,7 @@ function vz_send_quote_mail( $data, $source ) {
 		__( 'Nueva solicitud de cotización desde el sitio web.', 'visitazo-core' ),
 		'',
 		__( 'Nombre:', 'visitazo-core' ) . ' ' . $clean( $data['nombre'] ),
+		__( 'Empresa o inmobiliaria:', 'visitazo-core' ) . ' ' . ( ! empty( $data['empresa'] ) ? $clean( $data['empresa'] ) : '—' ),
 		__( 'Correo:', 'visitazo-core' ) . ' ' . ( $data['email'] ? $data['email'] : '—' ),
 		__( 'Teléfono / WhatsApp:', 'visitazo-core' ) . ' ' . ( $data['telefono'] ? $data['telefono'] : '—' ),
 		__( 'Servicio:', 'visitazo-core' ) . ' ' . $clean( $service ),
@@ -289,8 +294,8 @@ function vz_store_quote( $data, $sent, $source ) {
 	if ( is_wp_error( $id ) ) {
 		return 0;
 	}
-	foreach ( array( 'email', 'telefono', 'servicio', 'localidad', 'mensaje' ) as $k ) {
-		update_post_meta( $id, '_vz_' . $k, $data[ $k ] );
+	foreach ( array( 'empresa', 'email', 'telefono', 'servicio', 'localidad', 'mensaje' ) as $k ) {
+		update_post_meta( $id, '_vz_' . $k, isset( $data[ $k ] ) ? $data[ $k ] : '' );
 	}
 	update_post_meta( $id, '_vz_source', esc_url_raw( $source ) );
 	update_post_meta( $id, '_vz_mail_sent', $sent ? 1 : 0 );
@@ -485,6 +490,12 @@ function vz_shortcode_quote( $atts ) {
 			<?php echo $err( 'nombre' ); // phpcs:ignore ?>
 		</div>
 
+		<div class="vz-field">
+			<label for="<?php echo esc_attr( $uid ); ?>-empresa"><?php esc_html_e( 'Empresa o inmobiliaria', 'visitazo-core' ); ?> <span class="vz-req"><?php esc_html_e( '(opcional)', 'visitazo-core' ); ?></span></label>
+			<input type="text" id="<?php echo esc_attr( $uid ); ?>-empresa" name="empresa" autocomplete="organization" maxlength="120" value="<?php echo esc_attr( $val( 'empresa' ) ); ?>" aria-describedby="<?php echo esc_attr( $uid ); ?>-empresa-err"<?php echo $inv( 'empresa' ); // phpcs:ignore ?>>
+			<?php echo $err( 'empresa' ); // phpcs:ignore ?>
+		</div>
+
 		<fieldset class="vz-fieldset" aria-describedby="<?php echo esc_attr( $uid ); ?>-contacto-hint <?php echo esc_attr( $uid ); ?>-contacto-err">
 			<legend><?php esc_html_e( '¿Cómo te contactamos?', 'visitazo-core' ); ?></legend>
 			<p class="vz-hint" id="<?php echo esc_attr( $uid ); ?>-contacto-hint"><?php esc_html_e( 'Indica al menos uno: correo o teléfono/WhatsApp.', 'visitazo-core' ); ?></p>
@@ -529,8 +540,8 @@ function vz_shortcode_quote( $atts ) {
 		</div>
 
 		<div class="vz-field">
-			<label for="<?php echo esc_attr( $uid ); ?>-mensaje"><?php esc_html_e( 'Detalles de la propiedad', 'visitazo-core' ); ?></label>
-			<textarea id="<?php echo esc_attr( $uid ); ?>-mensaje" name="mensaje" rows="<?php echo $full ? 5 : 4; ?>" maxlength="2000" placeholder="<?php esc_attr_e( 'Tipo de propiedad, tamaño y fecha tentativa', 'visitazo-core' ); ?>" aria-describedby="<?php echo esc_attr( $uid ); ?>-mensaje-err"<?php echo $inv( 'mensaje' ); // phpcs:ignore ?>><?php echo esc_textarea( $val( 'mensaje' ) ); ?></textarea>
+			<label for="<?php echo esc_attr( $uid ); ?>-mensaje"><?php esc_html_e( 'Información adicional', 'visitazo-core' ); ?></label>
+			<textarea id="<?php echo esc_attr( $uid ); ?>-mensaje" name="mensaje" rows="<?php echo $full ? 5 : 4; ?>" maxlength="2000" placeholder="<?php esc_attr_e( 'Tipo de propiedad, tamaño, canales donde se publicará y fecha tentativa', 'visitazo-core' ); ?>" aria-describedby="<?php echo esc_attr( $uid ); ?>-mensaje-err"<?php echo $inv( 'mensaje' ); // phpcs:ignore ?>><?php echo esc_textarea( $val( 'mensaje' ) ); ?></textarea>
 			<?php echo $err( 'mensaje' ); // phpcs:ignore ?>
 		</div>
 
@@ -575,6 +586,7 @@ add_action(
 			static function ( $post ) {
 				$services = vz_services();
 				$rows     = array(
+					__( 'Empresa', 'visitazo-core' )   => get_post_meta( $post->ID, '_vz_empresa', true ),
 					__( 'Correo', 'visitazo-core' )    => get_post_meta( $post->ID, '_vz_email', true ),
 					__( 'Teléfono', 'visitazo-core' )  => get_post_meta( $post->ID, '_vz_telefono', true ),
 					__( 'Servicio', 'visitazo-core' )  => ( static function ( $s ) use ( $services ) {

@@ -4,124 +4,105 @@
  * Slug: visitazo/services-grid
  * Categories: visitazo, services
  * Keywords: servicios, tarjetas
- * Description: Cinco servicios y una celda de contacto en retícula de líneas.
+ * Description: Servicios disponibles (Fase 1 y Fase 2 del Brand Book) con qué incluye, para quién y su uso comercial.
  * Viewport Width: 1400
  */
+
+$visitazo_services = array(
+	array(
+		'slug' => 'fotografia',
+		'num'  => '01',
+		'name' => __( 'Fotografía', 'visitazo' ),
+		'what' => __( 'Interiores y exteriores con perspectiva corregida y luz natural.', 'visitazo' ),
+		'who'  => __( 'Para inmobiliarias, asesores y administradores de propiedades.', 'visitazo' ),
+		'use'  => __( 'Portales · Fichas · Redes', 'visitazo' ),
+	),
+	array(
+		'slug' => 'video',
+		'num'  => '02',
+		'name' => __( 'Video', 'visitazo' ),
+		'what' => __( 'Video cinematográfico que presenta la propiedad en un orden lógico, de la llegada a la vista.', 'visitazo' ),
+		'who'  => __( 'Para propiedades que necesitan mostrar cómo se vive el espacio.', 'visitazo' ),
+		'use'  => __( 'Sitio web · YouTube · Presentaciones', 'visitazo' ),
+	),
+	array(
+		'slug' => 'dron',
+		'num'  => '03',
+		'name' => __( 'Dron', 'visitazo' ),
+		'what' => __( 'Fotografía y video aéreo para mostrar ubicación, contexto y cercanía al mar.', 'visitazo' ),
+		'who'  => __( 'Para desarrollos, terrenos y propiedades con vista o entorno relevante.', 'visitazo' ),
+		'use'  => __( 'Ubicación · Contexto · Avance de obra', 'visitazo' ),
+	),
+	array(
+		'slug' => 'recorridos',
+		'num'  => '04',
+		'name' => __( 'Recorridos audiovisuales', 'visitazo' ),
+		'what' => __( 'Recorrido continuo por los espacios para quien todavía no puede visitar la propiedad.', 'visitazo' ),
+		'who'  => __( 'Para compradores nacionales y extranjeros que deciden a distancia.', 'visitazo' ),
+		'use'  => __( 'Fichas · Seguimiento de prospectos · WhatsApp', 'visitazo' ),
+	),
+	array(
+		'slug' => 'redes',
+		'num'  => '05',
+		'name' => __( 'Contenido para redes', 'visitazo' ),
+		'what' => __( 'Reels y videos verticales que salen de la misma producción, según disponibilidad.', 'visitazo' ),
+		'who'  => __( 'Para asesores y marcas inmobiliarias activas en Instagram, Facebook y TikTok.', 'visitazo' ),
+		'use'  => __( 'Reels · Historias · Estados de WhatsApp', 'visitazo' ),
+	),
+);
 ?>
-<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained","contentSize":"1240px"}} -->
-<section class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:group {"align":"wide","layout":{"type":"constrained","contentSize":"900px","justifyContent":"left"}} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"vz-section","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained","contentSize":"1240px"}} -->
+<section class="wp-block-group alignfull vz-section" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--70)"><!-- wp:group {"align":"wide","layout":{"type":"constrained","contentSize":"760px","justifyContent":"left"}} -->
 <div class="wp-block-group alignwide"><!-- wp:paragraph {"className":"vz-eyebrow"} -->
 <p class="vz-eyebrow"><?php esc_html_e( 'Servicios', 'visitazo' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"fontSize":"xx-large"} -->
-<h2 class="wp-block-heading has-xx-large-font-size"><?php echo wp_kses( __( 'Material para <em>tu próxima publicación.</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h2>
+<!-- wp:heading -->
+<h2 class="wp-block-heading"><?php esc_html_e( 'Producción audiovisual pensada para presentar y comercializar propiedades.', 'visitazo' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"wide","className":"vz-svc-grid","style":{"spacing":{"blockGap":"0","margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"19rem"}} -->
-<div class="wp-block-group alignwide vz-svc-grid" style="margin-top:var(--wp--preset--spacing--50)"><!-- wp:group {"className":"vz-svc vz-svc--foto","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group vz-svc vz-svc--foto" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><?php esc_html_e( 'Fotografía inmobiliaria', 'visitazo' ); ?></h3>
+<!-- wp:group {"align":"wide","className":"vz-svc-grid","style":{"spacing":{"blockGap":"0","margin":{"top":"var:preset|spacing|50"}}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"18rem"}} -->
+<div class="wp-block-group alignwide vz-svc-grid" style="margin-top:var(--wp--preset--spacing--50)"><?php foreach ( $visitazo_services as $visitazo_s ) : ?><!-- wp:group {"className":"vz-svc vz-svc--<?php echo esc_attr( $visitazo_s['slug'] ); ?>","layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group vz-svc vz-svc--<?php echo esc_attr( $visitazo_s['slug'] ); ?>"><!-- wp:paragraph {"className":"vz-svc__num"} -->
+<p class="vz-svc__num"><?php echo esc_html( $visitazo_s['num'] ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><?php echo esc_html( $visitazo_s['name'] ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><?php esc_html_e( 'Fotos de cada espacio, desde la sala y la terraza hasta las áreas comunes. Listas para tu ficha y los portales inmobiliarios.', 'visitazo' ); ?></p>
+<p><?php echo esc_html( $visitazo_s['what'] ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"className":"vz-card__link"} -->
-<p class="vz-card__link"><a href="/servicios/#fotografia"><?php esc_html_e( 'Ver detalle', 'visitazo' ); ?></a></p>
+<!-- wp:paragraph {"className":"vz-svc__who"} -->
+<p class="vz-svc__who"><?php echo esc_html( $visitazo_s['who'] ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"vz-tags"} -->
-<p class="vz-tags"><?php esc_html_e( 'Portales · Fichas · Catálogos', 'visitazo' ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"vz-svc vz-svc--video","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group vz-svc vz-svc--video" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><?php esc_html_e( 'Video y recorridos', 'visitazo' ); ?></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'Un recorrido para que tus clientes entiendan cómo se conecta cada espacio y cómo se vive la propiedad.', 'visitazo' ); ?></p>
+<p class="vz-tags"><?php echo esc_html( $visitazo_s['use'] ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"vz-card__link"} -->
-<p class="vz-card__link"><a href="/servicios/#video"><?php esc_html_e( 'Ver detalle', 'visitazo' ); ?></a></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"vz-tags"} -->
-<p class="vz-tags"><?php esc_html_e( 'Recorridos · Anuncios · YouTube', 'visitazo' ); ?></p>
+<p class="vz-card__link"><a href="/servicios/#<?php echo esc_attr( $visitazo_s['slug'] ); ?>"><?php esc_html_e( 'Ver detalle', 'visitazo' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"vz-svc vz-svc--dron","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group vz-svc vz-svc--dron" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><?php esc_html_e( 'Foto y video con dron', 'visitazo' ); ?></h3>
+<?php endforeach; ?><!-- wp:group {"className":"vz-svc vz-svc--cta","backgroundColor":"deep","textColor":"ivory","layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
+<div class="wp-block-group vz-svc vz-svc--cta has-ivory-color has-deep-background-color has-text-color has-background"><!-- wp:heading {"level":3,"textColor":"ivory"} -->
+<h3 class="wp-block-heading has-ivory-color has-text-color"><?php esc_html_e( '¿Necesitas una combinación?', 'visitazo' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p><?php esc_html_e( 'Tomas para ubicar un terreno, mostrar el acceso a un desarrollo o enseñar qué tan cerca está la propiedad de la playa. Sujeto a condiciones de vuelo y permisos.', 'visitazo' ); ?></p>
+<p><?php esc_html_e( 'Planeamos una sola producción para obtener fotografía, video horizontal, vertical y tomas aéreas.', 'visitazo' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"className":"vz-card__link"} -->
-<p class="vz-card__link"><a href="/servicios/#dron"><?php esc_html_e( 'Ver detalle', 'visitazo' ); ?></a></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"vz-tags"} -->
-<p class="vz-tags"><?php esc_html_e( 'Entorno · Ubicación · Desarrollos', 'visitazo' ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"vz-svc vz-svc--redes","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group vz-svc vz-svc--redes" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><?php esc_html_e( 'Videos para redes', 'visitazo' ); ?></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'Reels y videos verticales para Instagram, TikTok o WhatsApp, con el ritmo y el formato de cada red.', 'visitazo' ); ?></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"vz-card__link"} -->
-<p class="vz-card__link"><a href="/servicios/#redes"><?php esc_html_e( 'Ver detalle', 'visitazo' ); ?></a></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"vz-tags"} -->
-<p class="vz-tags"><?php esc_html_e( 'Reels · Historias · Estados', 'visitazo' ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"vz-svc vz-svc--marketing","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group vz-svc vz-svc--marketing" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><?php esc_html_e( 'Campañas y prospectos', 'visitazo' ); ?></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'Como servicio complementario, campañas digitales para dar visibilidad a tu propiedad y recibir contactos interesados.', 'visitazo' ); ?></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"vz-card__link"} -->
-<p class="vz-card__link"><a href="/servicios/#marketing"><?php esc_html_e( 'Ver detalle', 'visitazo' ); ?></a></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"vz-tags"} -->
-<p class="vz-tags"><?php esc_html_e( 'Pauta · Públicos · Reportes', 'visitazo' ); ?></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"vz-svc vz-svc--cta","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"stretch"}} -->
-<div class="wp-block-group vz-svc vz-svc--cta" style="padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--40)"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><?php esc_html_e( '¿Necesitas algo distinto?', 'visitazo' ); ?></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p><?php esc_html_e( 'Cuéntanos qué quieres publicar y armamos una propuesta a la medida de tu propiedad.', 'visitazo' ); ?></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"vz-textlink"} -->
-<p class="vz-textlink"><a href="/contacto/"><?php esc_html_e( 'Hablemos de tu propiedad →', 'visitazo' ); ?></a></p>
-<!-- /wp:paragraph --></div>
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"vz-btn-light"} -->
+<div class="wp-block-button vz-btn-light"><a class="wp-block-button__link wp-element-button" href="/contacto/"><?php esc_html_e( 'Solicita una cotización', 'visitazo' ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

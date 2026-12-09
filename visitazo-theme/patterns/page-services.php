@@ -16,11 +16,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
-<h1 class="wp-block-heading"><?php echo wp_kses( __( 'Producción visual y marketing <em>para bienes raíces.</em>', 'visitazo' ), array( 'em' => array() ) ); ?></h1>
+<h1 class="wp-block-heading"><?php esc_html_e( 'Fotografía y video inmobiliario en Puerto Vallarta y Riviera Nayarit.', 'visitazo' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"vz-lead"} -->
-<p class="vz-lead"><?php esc_html_e( 'Fotografía, video, dron, contenido para redes y campañas digitales para presentar propiedades en Puerto Vallarta y Riviera Nayarit.', 'visitazo' ); ?></p>
+<p class="vz-lead"><?php esc_html_e( 'Producción audiovisual para inmobiliarias, asesores, desarrolladores y administradores de propiedades. Cada pieza se planea pensando en dónde se va a publicar.', 'visitazo' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

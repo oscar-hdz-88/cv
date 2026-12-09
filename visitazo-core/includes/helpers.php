@@ -29,7 +29,7 @@ function vz_default_settings() {
 		'area_served'      => "Puerto Vallarta\nMarina Vallarta\nNuevo Nayarit\nBucerías\nLa Cruz de Huanacaxtle\nPunta de Mita",
 		'form_recipient'   => '',
 		'form_subject'     => 'Nueva solicitud de cotización — VISITAZO',
-		'form_services'    => "fotografia|Fotografía inmobiliaria\nvideo|Video y recorridos\ndron|Fotografía y video con dron\nredes|Videos para redes sociales\nmarketing|Campañas digitales y prospectos\nvarios|Varios servicios / no estoy seguro",
+		'form_services'    => "fotografia|Fotografía inmobiliaria\nvideo|Video cinematográfico inmobiliario\ndron|Fotografía y video con dron\nrecorridos|Recorridos audiovisuales\nredes|Reels y contenido para redes\nfichas|Fichas y materiales digitales\nvarios|Varios servicios / no estoy seguro",
 		'form_store'       => 1,
 		'form_retention'   => 180,
 		'form_rate_limit'  => 5,
@@ -40,6 +40,8 @@ function vz_default_settings() {
 		'ga4_id'           => '',
 		'gtm_id'           => '',
 		'pixel_id'         => '',
+		'portfolio_mode'   => 'auto',
+		'phase3_enable'    => 0,
 	);
 }
 
@@ -87,11 +89,25 @@ function vz_services( $translate = true ) {
 		$parts = array_map( 'trim', explode( '|', $line, 2 ) );
 		$label = isset( $parts[1] ) && '' !== $parts[1] ? $parts[1] : $parts[0];
 		$slug  = sanitize_key( remove_accents( $parts[0] ) );
+		// Fase 3 del Brand Book (campañas, prospectos): no se ofrece mientras
+		// no se active en Ajustes › VISITAZO. El texto guardado no se borra.
+		if ( $slug && in_array( $slug, vz_phase3_keys(), true ) && ! vz_opt( 'phase3_enable' ) ) {
+			continue;
+		}
 		if ( $slug ) {
 			$out[ $slug ] = ( $translate && function_exists( 'vz_t' ) ) ? vz_t( $label ) : $label;
 		}
 	}
 	return $out;
+}
+
+/**
+ * Claves de servicio que pertenecen a la Fase 3 (expansión futura).
+ *
+ * @return string[]
+ */
+function vz_phase3_keys() {
+	return (array) apply_filters( 'visitazo_phase3_keys', array( 'marketing', 'campanas', 'ads', 'prospectos', 'leads' ) );
 }
 
 /**

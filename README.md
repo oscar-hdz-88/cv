@@ -9,7 +9,7 @@ Se compone de dos piezas:
 | Tema de bloques | `visitazo-theme/` | `dist/visitazo-theme.zip` | Diseño, plantillas, patrones de página, estilos (theme.json). |
 | Plugin complementario | `visitazo-core/` | `dist/visitazo-core.zip` | Portafolio, formulario de cotización, WhatsApp, SEO local, analítica con consentimiento y asistente de páginas iniciales. |
 
-La funcionalidad está en un plugin aparte para que no se pierda si algún día cambias de tema. No se usa Elementor ni ningún plugin de pago, y no hay dependencias externas: las tipografías (Instrument Serif y DM Sans, licencia OFL) se sirven desde el propio sitio y no hay librerías JS de terceros.
+La funcionalidad está en un plugin aparte para que no se pierda si algún día cambias de tema. No se usa Elementor ni ningún plugin de pago, y no hay dependencias externas: la tipografía (DM Sans, licencia OFL) se sirven desde el propio sitio y no hay librerías JS de terceros.
 
 Otros documentos:
 
@@ -56,7 +56,6 @@ wp theme install dist/visitazo-theme.zip --activate
 wp plugin install dist/visitazo-core.zip --activate
 wp rewrite structure '/%postname%/'
 wp visitazo setup        # páginas iniciales + menú
-wp visitazo demo         # (opcional) proyectos de demostración
 wp visitazo demo-delete  # eliminar los proyectos de demostración
 ```
 
@@ -108,7 +107,7 @@ No sobrescribe nada: si ya existe una página con el mismo slug, la deja como es
 | Formulario | Correo que recibe las solicitudes, asunto, lista de servicios, copia en el administrador, días de conservación, límite de envíos por hora y página del aviso de privacidad. |
 | SEO | Activar o desactivar metadatos y datos estructurados, imagen para compartir y enlace al sitemap. |
 | Analítica | IDs de Google Tag Manager, GA4 y Meta Pixel (opcionales). |
-| Herramientas | Crear páginas y menú, enviar un correo de prueba, crear o eliminar proyectos de demostración. |
+| Herramientas | Crear páginas y menú, enviar un correo de prueba, eliminar proyectos de demostración antiguos y aplicar o restaurar los textos del Brand Book v2.0. |
 
 Los campos vacíos **no se muestran** en el sitio. No hay datos de contacto inventados: el sitio arranca sin teléfono, correo ni WhatsApp visibles hasta que los configures.
 
@@ -177,7 +176,7 @@ En ambos casos configura SPF, DKIM y DMARC del dominio con tu proveedor de corre
 - **Categorías**: Fotografía, Video, Dron y Redes sociales. Se crean al activar el plugin y sirven para los filtros.
 - El video **no se carga hasta que el visitante pulsa «Reproducir»**: hasta entonces no se conecta con YouTube ni Vimeo. YouTube se carga en modo *nocookie* y Vimeo con `dnt=1`.
 - **Si no hay proyectos publicados, la sección de portafolio no se muestra a los visitantes.** Los administradores ven un aviso en su lugar.
-- **Proyectos de demostración**: en *Herramientas* puedes crear 6 proyectos con ilustraciones. Llevan la etiqueta visible **«Demostración»**, un aviso en su página y `noindex`. **Elimínalos antes de lanzar el sitio** (*Herramientas › Eliminar proyectos de demostración*). Mientras existan, el escritorio muestra un aviso.
+- **Visibilidad del portafolio** (*VISITAZO › Negocio › Portafolio*): «Automático» (se muestra solo cuando hay al menos un proyecto real publicado), «Ocultar» o «Mostrar». Oculto, desaparece del menú y de los botones y su página lleva `noindex`. La creación de proyectos de demostración se retiró en la v1.2.0; si quedan proyectos antiguos de demostración, *Herramientas › Eliminar proyectos de demostración* los borra.
 - Shortcode: `[visitazo_portafolio limite="6" filtros="si" titulo="Trabajo reciente" etiqueta="Portafolio" boton="si" categoria="dron"]`.
 
 ---
@@ -186,18 +185,17 @@ En ambos casos configura SPF, DKIM y DMARC del dominio con tu proveedor de corre
 
 - **Textos de las páginas**: *Páginas* › editar. Todo el contenido es de bloques normales.
 - **Encabezado y pie**: **Apariencia › Editor › Patrones › Partes de plantilla**. El bloque de contacto del pie toma los datos de *Ajustes › VISITAZO*.
-- **Colores y tipografía**: **Apariencia › Editor › Estilos**. La paleta incluye Verde profundo, Crema, Arena, Blanco, Terracota, Dorado, Texto, Texto secundario y Líneas. Los títulos usan Instrument Serif y el texto DM Sans.
+- **Colores y tipografía**: **Apariencia › Editor › Estilos**. La paleta es la del Brand Book v2.0 (Azul profundo, Petróleo, Terracota, Arena, Marfil y tonos de apoyo). Todo el sitio usa DM Sans.
 - **Palabras en cursiva de los títulos**: en el editor, selecciona la palabra y pulsa *Cursiva* (Ctrl/Cmd + I). Se pintan en terracota sobre fondos claros y en dorado sobre fondos oscuros.
 - **Logotipo**: **Apariencia › Editor › Patrones › Encabezado** › bloque *Logo del sitio* › Subir. Cuando hay logotipo, el wordmark de texto «VISITAZO» se oculta solo. Se recomienda un PNG o SVG horizontal de unos 320 × 80 px.
 - **Patrones reutilizables**: menú **+** › *Patrones* › **VISITAZO**: Hero, Servicios (tarjetas o detalle), Portafolio, Beneficios, Cómo trabajamos, Cobertura, CTA con formulario, Nosotros, Contacto, Aviso de privacidad y **Paquetes y precios**. Este último **no está en ninguna página**: insértalo solo cuando los precios estén aprobados.
 
-### Reemplazar las imágenes de demostración
+### Imagen del hero (Inicio)
 
-Las imágenes del tema son **ilustraciones de demostración** (ver `docs/ACTIVOS.md`). Para cambiarlas:
+Desde la v1.2.0 el tema no trae imágenes de demostración. El hero de Inicio usa la **imagen destacada** de la página: en *Páginas › Inicio › Imagen destacada* sube una fotografía real. Mientras no haya imagen, se muestra el símbolo VZ sobre fondo petróleo.
 
-1. Selecciona la imagen (o el bloque *Portada* del hero) › **Reemplazar** › sube tu fotografía.
+1. Sube la foto como **Imagen destacada** de la página Inicio (y de *Home* en inglés).
 2. Escribe un **texto alternativo** que describa la foto (ej. «Sala con ventanales y vista al mar en Nuevo Vallarta»).
-3. En el hero, ajusta el **punto focal** para que se vea bien en móvil, y **borra el texto «Ilustración de demostración…»**.
 
 Recomendaciones de imagen:
 
@@ -283,7 +281,7 @@ Detalles:
 
 - [ ] Logotipo definitivo y lineamientos de marca (sube el logo; ajusta la paleta en *Estilos* si cambia).
 - [ ] Fotografías y videos **reales y autorizados**: reemplaza las ilustraciones del hero, Servicios y Nosotros.
-- [ ] Proyectos reales en el portafolio y **eliminación de los proyectos de demostración**.
+- [ ] Proyectos reales en el portafolio (mientras no haya ninguno, el portafolio se oculta del menú y los botones).
 - [ ] Dominio, hosting con HTTPS y correo receptor del formulario.
 - [ ] SMTP configurado y prueba de entrega correcta (sección 5).
 - [ ] Número de WhatsApp comercial.
@@ -307,8 +305,10 @@ visitazo-theme/
   patterns/    hero, services-grid, services-detail, portfolio-*, benefits, process, coverage,
                cta-quote, about, contact, privacy, packages, page-header, page-* (páginas completas)
   assets/css/theme.css   estilos complementarios
-  assets/img/            ilustraciones de demostración (WebP) y og-default.jpg
-  assets/fonts/          Instrument Serif y DM Sans (woff2) con sus licencias OFL
+  assets/img/            og-default.jpg (imagen para compartir)
+  assets/fonts/          DM Sans (woff2) con su licencia OFL
+  assets/brand/          logotipos maestros v2.0 (SVG)
+  assets/favicon/        kit de favicon v2.0
   languages/visitazo.pot
 visitazo-core/
   visitazo-core.php      arranque, activación, recursos
@@ -324,7 +324,6 @@ visitazo-core/
   assets/js/visitazo.js  JS sin dependencias (formulario, filtros, video, consentimiento, eventos)
   assets/css/visitazo.css
   uninstall.php
-design/source-art/       SVG originales de las ilustraciones de demostración
 docs/                    pruebas, inventario de activos y capturas
 dist/                    ZIP instalables
 ```
