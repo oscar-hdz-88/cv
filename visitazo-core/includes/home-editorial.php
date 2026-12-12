@@ -25,7 +25,7 @@ defined( 'ABSPATH' ) || exit;
  */
 function vz_home_slots() {
 	return array(
-		'hero'       => array( __( 'Hero (fotografía principal)', 'visitazo-core' ), __( 'Horizontal, mínimo 2400 px de ancho.', 'visitazo-core' ), '100vw' ),
+		'hero'       => array( __( 'Hero (fotografía principal)', 'visitazo-core' ), __( 'Horizontal, de 2000 px de ancho o más.', 'visitazo-core' ), '100vw' ),
 		'fotografia' => array( __( 'Servicio: Fotografía', 'visitazo-core' ), __( 'Vertical u horizontal, mínimo 1200 px de lado menor.', 'visitazo-core' ), '(min-width: 1025px) 400px, (min-width: 641px) 33vw, 100vw' ),
 		'video'      => array( __( 'Servicio: Video', 'visitazo-core' ), __( 'Fotograma o foto de producción, mínimo 1200 px de lado menor.', 'visitazo-core' ), '(min-width: 1025px) 400px, (min-width: 641px) 33vw, 100vw' ),
 		'dron'       => array( __( 'Servicio: Dron', 'visitazo-core' ), __( 'Toma aérea, mínimo 1200 px de lado menor.', 'visitazo-core' ), '(min-width: 1025px) 400px, (min-width: 641px) 33vw, 100vw' ),
