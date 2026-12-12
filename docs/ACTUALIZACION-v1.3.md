@@ -116,7 +116,7 @@ En un horario de poco tráfico. Primero el plugin y luego el tema.
 
 Usa **Edición rápida**, que cambia solo la plantilla y no toca el contenido:
 
-1. *Páginas* › cursor sobre **Inicio** › **Edición rápida** › Plantilla: **Inicio editorial** › **Actualizar**.
+1. *Páginas* › cursor sobre **Inicio** › **Edición rápida** › Plantilla: **Inicio editorial** › **Actualizar**. Si tu escritorio de WordPress está en inglés, la opción se llama «Editorial home».
 2. Lo mismo con **Home** (inglés). Si Polylang tiene activada la sincronización de «Plantilla de página», Home puede cambiar sola; compruébalo.
 3. Abre `/` y `/en/` en incógnito, en el celular y en la computadora.
 
