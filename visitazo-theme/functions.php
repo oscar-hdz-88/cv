@@ -11,7 +11,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'VISITAZO_THEME_VERSION', '1.2.0' );
+define( 'VISITAZO_THEME_VERSION', '1.3.0' );
 
 /**
  * Soportes del tema.
@@ -80,6 +80,7 @@ function visitazo_pattern_categories() {
 add_action( 'init', 'visitazo_pattern_categories', 9 );
 
 require_once get_template_directory() . '/inc/brand.php';
+require_once get_template_directory() . '/inc/home-editorial.php';
 
 /**
  * URL de un recurso del tema (para patrones).

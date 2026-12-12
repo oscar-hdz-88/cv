@@ -189,12 +189,32 @@
 	   (/contacto/ o /en/contact/). Se registra una vez por página. */
 	var quoteClicked = false;
 	var CONTACT_RE = /\/(contacto|contact)\/?([?#]|$)/;
-	function quoteClick( source ) {
+	/* Origen del clic: data-vz-source en el enlace o clase vz-src-* en un
+	   contenedor (los bloques Botón no guardan atributos data-). */
+	function quoteSource( a ) {
+		if ( a.getAttribute( 'data-vz-source' ) ) {
+			return a.getAttribute( 'data-vz-source' );
+		}
+		var box = a.closest( '[class*="vz-src-"]' );
+		var m = box ? /(?:^|\s)vz-src-([a-z0-9_-]+)/.exec( box.className ) : null;
+		if ( m ) {
+			return m[ 1 ];
+		}
+		return a.closest( 'header' ) ? 'header' : 'content';
+	}
+
+	function quoteClick( source, href ) {
 		if ( quoteClicked ) {
 			return;
 		}
 		quoteClicked = true;
-		track( 'quote_click', { source: source } );
+		var params = { source: source };
+		// 1.3.0: servicio preseleccionado (?servicio=fotografia) en los CTA del Inicio editorial.
+		var m = /[?&]servicio=([a-z0-9_-]+)/i.exec( href || '' );
+		if ( m ) {
+			params.service = m[ 1 ];
+		}
+		track( 'quote_click', params );
 	}
 
 	document.addEventListener( 'click', function ( e ) {
@@ -204,7 +224,7 @@
 			if ( /^mailto:/i.test( href ) ) {
 				track( 'email_click', { location: a.closest( 'footer' ) ? 'footer' : 'content' } );
 			} else if ( CONTACT_RE.test( href.split( '#' )[ 0 ] ) || CONTACT_RE.test( href ) ) {
-				quoteClick( a.closest( 'header' ) ? 'header' : 'content' );
+				quoteClick( quoteSource( a ), href );
 			}
 		}
 		var el = e.target.closest( '[data-vz-event]' );

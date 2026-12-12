@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: VISITAZO Core 1.2.1\n"
+"Project-Id-Version: VISITAZO Core 1.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/visitazo-core\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-29T06:44:12+00:00\n"
+"POT-Creation-Date: 2026-12-12T07:45:46+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: visitazo-core\n"
@@ -32,7 +32,7 @@ msgstr ""
 #. Author of the plugin
 #: visitazo-core.php
 #: includes/settings.php:13
-#: includes/settings.php:196
+#: includes/settings.php:203
 msgid "VISITAZO"
 msgstr ""
 
@@ -44,12 +44,115 @@ msgstr ""
 msgid "Usamos cookies de medición y publicidad solo si las aceptas. Nos ayudan a entender cómo se usa el sitio."
 msgstr ""
 
+#: includes/analytics.php:44
+msgid "Aviso de privacidad"
+msgstr ""
+
 #: includes/analytics.php:48
 msgid "Rechazar"
 msgstr ""
 
 #: includes/analytics.php:49
 msgid "Aceptar"
+msgstr ""
+
+#: includes/brand-v2.php:136
+msgid "Aviso para administradores: el portafolio está oculto en Ajustes › VISITAZO › Negocio y contacto."
+msgstr ""
+
+#: includes/brand-v2.php:281
+msgid "Activa primero el tema VISITAZO 1.2.0: el contenido nuevo se toma de sus patrones."
+msgstr ""
+
+#. translators: %s: título de la página
+#: includes/brand-v2.php:334
+#, php-format
+msgid "Contenido v2.0 aplicado a «%s»."
+msgstr ""
+
+#: includes/brand-v2.php:342
+msgid "Lista de servicios del formulario actualizada al Brand Book v2.0."
+msgstr ""
+
+#: includes/brand-v2.php:344
+msgid "La lista de servicios del formulario fue personalizada: no se cambió. Revísala en la pestaña Formulario."
+msgstr ""
+
+#: includes/brand-v2.php:348
+msgid "No se eligió ninguna página."
+msgstr ""
+
+#. translators: %s: título de la página
+#: includes/brand-v2.php:386
+#, php-format
+msgid "Contenido anterior restaurado en «%s»."
+msgstr ""
+
+#: includes/brand-v2.php:388
+msgid "No había copias para restaurar en las páginas elegidas."
+msgstr ""
+
+#: includes/brand-v2.php:396
+msgid "Brand Book v2.0: actualizar el contenido de las páginas"
+msgstr ""
+
+#: includes/brand-v2.php:397
+msgid "Actualizar el tema cambia colores, tipografía, logo, encabezado y pie, pero no los textos de las páginas ya creadas. Aquí puedes reemplazar el contenido de las páginas que elijas por el diseño y los textos v2.0."
+msgstr ""
+
+#: includes/brand-v2.php:398
+msgid "Antes de cada cambio se guarda una copia del contenido y del SEO actuales, y una revisión en el editor. Puedes restaurarlos con el segundo botón."
+msgstr ""
+
+#: includes/brand-v2.php:398
+msgid "Los cambios que hayas hecho a mano en esas páginas se sustituyen: revísalas antes."
+msgstr ""
+
+#: includes/brand-v2.php:400
+msgid "No se encontraron las páginas Inicio, Servicios, Portafolio, Nosotros o Contacto."
+msgstr ""
+
+#: includes/brand-v2.php:406
+msgid "Páginas"
+msgstr ""
+
+#: includes/brand-v2.php:406
+msgid "Elegir"
+msgstr ""
+
+#: includes/brand-v2.php:406
+msgid "Página"
+msgstr ""
+
+#: includes/brand-v2.php:406
+#: includes/i18n.php:127
+msgid "Idioma"
+msgstr ""
+
+#: includes/brand-v2.php:406
+msgid "Copia guardada"
+msgstr ""
+
+#: includes/brand-v2.php:410
+msgid "ver"
+msgstr ""
+
+#: includes/brand-v2.php:410
+#: includes/quote-form.php:598
+#: includes/quote-form.php:627
+msgid "Sí"
+msgstr ""
+
+#: includes/brand-v2.php:413
+msgid "Actualizar también la lista de servicios del formulario (solo si no la has personalizado)."
+msgstr ""
+
+#: includes/brand-v2.php:414
+msgid "Aplicar contenido v2.0 a las páginas elegidas"
+msgstr ""
+
+#: includes/brand-v2.php:415
+msgid "Restaurar contenido anterior"
 msgstr ""
 
 #: includes/contact.php:28
@@ -66,12 +169,12 @@ msgid "Escríbenos por WhatsApp (se abre en una pestaña nueva)"
 msgstr ""
 
 #: includes/contact.php:69
-#: includes/quote-form.php:537
+#: includes/quote-form.php:590
 msgid "Correo"
 msgstr ""
 
 #: includes/contact.php:73
-#: includes/quote-form.php:538
+#: includes/quote-form.php:591
 msgid "Teléfono"
 msgstr ""
 
@@ -88,7 +191,7 @@ msgid "Zona"
 msgstr ""
 
 #: includes/contact.php:97
-msgid "Puerto Vallarta y Bahía de Banderas"
+msgid "Puerto Vallarta y Riviera Nayarit"
 msgstr ""
 
 #: includes/contact.php:105
@@ -97,6 +200,137 @@ msgstr ""
 
 #: includes/contact.php:134
 msgid "Preferencias de cookies"
+msgstr ""
+
+#: includes/home-editorial.php:28
+msgid "Hero (fotografía principal)"
+msgstr ""
+
+#: includes/home-editorial.php:28
+msgid "Horizontal, mínimo 2400 px de ancho."
+msgstr ""
+
+#: includes/home-editorial.php:29
+msgid "Servicio: Fotografía"
+msgstr ""
+
+#: includes/home-editorial.php:29
+msgid "Vertical u horizontal, mínimo 1200 px de lado menor."
+msgstr ""
+
+#: includes/home-editorial.php:30
+msgid "Servicio: Video"
+msgstr ""
+
+#: includes/home-editorial.php:30
+msgid "Fotograma o foto de producción, mínimo 1200 px de lado menor."
+msgstr ""
+
+#: includes/home-editorial.php:31
+msgid "Servicio: Dron"
+msgstr ""
+
+#: includes/home-editorial.php:31
+msgid "Toma aérea, mínimo 1200 px de lado menor."
+msgstr ""
+
+#: includes/home-editorial.php:32
+msgid "Por qué VISITAZO: detalle"
+msgstr ""
+
+#: includes/home-editorial.php:32
+msgid "Detalle arquitectónico, vertical, mínimo 1200 px de ancho."
+msgstr ""
+
+#: includes/home-editorial.php:43
+msgid "Centro"
+msgstr ""
+
+#: includes/home-editorial.php:44
+msgid "Arriba"
+msgstr ""
+
+#: includes/home-editorial.php:45
+msgid "Abajo"
+msgstr ""
+
+#: includes/home-editorial.php:46
+msgid "Izquierda"
+msgstr ""
+
+#: includes/home-editorial.php:47
+msgid "Derecha"
+msgstr ""
+
+#: includes/home-editorial.php:219
+#: includes/home-editorial.php:294
+msgid "VISITAZO: Inicio editorial"
+msgstr ""
+
+#: includes/home-editorial.php:220
+msgid "VISITAZO Inicio"
+msgstr ""
+
+#: includes/home-editorial.php:274
+msgid "Elegir fotografía"
+msgstr ""
+
+#: includes/home-editorial.php:275
+msgid "Usar esta fotografía"
+msgstr ""
+
+#: includes/home-editorial.php:295
+msgid "Fotografías de la plantilla «Inicio editorial». Se eligen de la Biblioteca de medios; aquí solo se guarda qué imagen va en cada espacio. Sin imagen, el espacio muestra el símbolo VZ sobre petróleo."
+msgstr ""
+
+#: includes/home-editorial.php:298
+msgid "La página de inicio usa la plantilla «Inicio editorial»."
+msgstr ""
+
+#: includes/home-editorial.php:300
+msgid "La página de inicio todavía no usa la plantilla «Inicio editorial». Para activarla: Páginas › Inicio › panel derecho › Plantilla › «Inicio editorial» › Guardar (y lo mismo en Home)."
+msgstr ""
+
+#: includes/home-editorial.php:303
+msgid "Las fotografías de banco con licencia comercial pueden usarse como ambientación editorial, nunca como portafolio, casos de éxito ni trabajos atribuidos a VISITAZO."
+msgstr ""
+
+#: includes/home-editorial.php:319
+msgid "Elegir de la Biblioteca"
+msgstr ""
+
+#: includes/home-editorial.php:320
+msgid "Quitar"
+msgstr ""
+
+#: includes/home-editorial.php:323
+msgid "Encuadre"
+msgstr ""
+
+#. translators: 1: ID del medio, 2: ancho, 3: alto
+#: includes/home-editorial.php:337
+#, php-format
+msgid "Sin elegir: se usa la fotografía ya publicada en Inicio (medio %1$d, %2$d × %3$d px)."
+msgstr ""
+
+#: includes/home-editorial.php:339
+msgid "Sin elegir y sin fotografía en Inicio: se muestra el símbolo VZ."
+msgstr ""
+
+#: includes/home-editorial.php:349
+msgid "Panel azul del hero (escritorio)"
+msgstr ""
+
+#: includes/home-editorial.php:352
+msgid "Abajo a la izquierda"
+msgstr ""
+
+#: includes/home-editorial.php:353
+msgid "Abajo a la derecha"
+msgstr ""
+
+#: includes/home-editorial.php:355
+msgid "Elige el lado que no tape lo más importante de la foto (por ejemplo, la vista al mar). En tablet y móvil el panel va debajo de la foto."
 msgstr ""
 
 #: includes/portfolio.php:18
@@ -108,7 +342,7 @@ msgid "Proyecto"
 msgstr ""
 
 #: includes/portfolio.php:20
-#: includes/setup.php:33
+#: includes/settings.php:232
 msgid "Portafolio"
 msgstr ""
 
@@ -186,7 +420,7 @@ msgstr ""
 
 #: includes/portfolio.php:130
 #: includes/portfolio.php:398
-#: includes/quote-form.php:542
+#: includes/quote-form.php:595
 msgid "Localidad"
 msgstr ""
 
@@ -288,237 +522,253 @@ msgstr ""
 msgid "No hay solicitudes guardadas."
 msgstr ""
 
-#: includes/quote-form.php:127
-#: visitazo-core.php:63
+#: includes/quote-form.php:128
+#: visitazo-core.php:66
 msgid "Escribe tu nombre (mínimo 2 caracteres)."
 msgstr ""
 
-#: includes/quote-form.php:132
-#: includes/quote-form.php:134
-#: visitazo-core.php:64
+#: includes/quote-form.php:133
+#: includes/quote-form.php:135
+#: visitazo-core.php:67
 msgid "Escribe un correo válido, por ejemplo nombre@dominio.com."
 msgstr ""
 
-#: includes/quote-form.php:139
-#: visitazo-core.php:65
+#: includes/quote-form.php:140
+#: visitazo-core.php:68
 msgid "Escribe un teléfono válido de 10 a 15 dígitos."
 msgstr ""
 
-#: includes/quote-form.php:144
-#: visitazo-core.php:66
+#: includes/quote-form.php:145
+#: visitazo-core.php:69
 msgid "Indica al menos un correo o un teléfono/WhatsApp para contactarte."
 msgstr ""
 
-#: includes/quote-form.php:148
-#: visitazo-core.php:67
+#: includes/quote-form.php:149
+#: visitazo-core.php:71
 msgid "Selecciona el servicio que te interesa."
 msgstr ""
 
-#: includes/quote-form.php:152
-msgid "La ubicación no puede superar 120 caracteres."
+#: includes/quote-form.php:153
+#: visitazo-core.php:70
+msgid "El nombre de la empresa no puede superar 120 caracteres."
 msgstr ""
 
 #: includes/quote-form.php:156
-msgid "El mensaje no puede superar 2000 caracteres."
+msgid "La ubicación no puede superar 120 caracteres."
 msgstr ""
 
 #: includes/quote-form.php:160
-#: visitazo-core.php:68
+msgid "El mensaje no puede superar 2000 caracteres."
+msgstr ""
+
+#: includes/quote-form.php:164
+#: visitazo-core.php:72
 msgid "Debes aceptar el aviso de privacidad para enviar la solicitud."
 msgstr ""
 
-#: includes/quote-form.php:208
+#: includes/quote-form.php:224
 msgid "Nueva solicitud de cotización desde el sitio web."
 msgstr ""
 
-#: includes/quote-form.php:210
+#: includes/quote-form.php:226
 msgid "Nombre:"
 msgstr ""
 
-#: includes/quote-form.php:211
+#: includes/quote-form.php:227
+msgid "Empresa o inmobiliaria:"
+msgstr ""
+
+#: includes/quote-form.php:228
 msgid "Correo:"
 msgstr ""
 
-#: includes/quote-form.php:212
+#: includes/quote-form.php:229
 msgid "Teléfono / WhatsApp:"
 msgstr ""
 
-#: includes/quote-form.php:213
+#: includes/quote-form.php:230
 msgid "Servicio:"
 msgstr ""
 
-#: includes/quote-form.php:214
+#: includes/quote-form.php:231
 msgid "Ubicación de la propiedad:"
 msgstr ""
 
-#: includes/quote-form.php:216
+#: includes/quote-form.php:233
 msgid "Mensaje:"
 msgstr ""
 
-#: includes/quote-form.php:220
+#: includes/quote-form.php:237
 msgid "Página de origen:"
 msgstr ""
 
-#: includes/quote-form.php:221
+#: includes/quote-form.php:238
 msgid "Fecha:"
 msgstr ""
 
-#: includes/quote-form.php:222
+#: includes/quote-form.php:239
 msgid "Aceptó el aviso de privacidad: sí"
 msgstr ""
 
-#: includes/quote-form.php:232
+#: includes/quote-form.php:249
 msgid "Nueva solicitud de cotización"
 msgstr ""
 
-#: includes/quote-form.php:336
+#: includes/quote-form.php:381
 msgid "No pudimos procesar tu solicitud. Recarga la página e inténtalo de nuevo."
 msgstr ""
 
-#: includes/quote-form.php:339
+#: includes/quote-form.php:384
 msgid "El formulario expiró. Recarga la página e inténtalo de nuevo."
 msgstr ""
 
-#: includes/quote-form.php:344
-#: includes/quote-form.php:410
+#: includes/quote-form.php:389
+#: includes/quote-form.php:455
 msgid "Gracias, recibimos tu solicitud."
 msgstr ""
 
-#: includes/quote-form.php:352
+#: includes/quote-form.php:397
 msgid "El envío fue demasiado rápido. Espera unos segundos y vuelve a intentarlo."
 msgstr ""
 
-#: includes/quote-form.php:357
-#: visitazo-core.php:70
+#: includes/quote-form.php:402
+#: visitazo-core.php:74
 msgid "Revisa los campos marcados."
 msgstr ""
 
-#: includes/quote-form.php:361
+#: includes/quote-form.php:406
 msgid "Recibimos varias solicitudes desde tu conexión en poco tiempo. Inténtalo más tarde o escríbenos directamente."
 msgstr ""
 
-#: includes/quote-form.php:371
+#: includes/quote-form.php:416
 msgid " Por favor usa los otros medios de contacto de esta página."
 msgstr ""
 
-#: includes/quote-form.php:373
+#: includes/quote-form.php:418
 msgid "No pudimos enviar tu solicitud por un problema técnico del servidor de correo."
 msgstr ""
 
-#: includes/quote-form.php:377
+#: includes/quote-form.php:422
 msgid "Gracias, recibimos tu solicitud. Te contactaremos pronto por el medio que nos indicaste."
 msgstr ""
 
-#: includes/quote-form.php:410
+#: includes/quote-form.php:455
 msgid "Te contactaremos pronto por el medio que nos indicaste."
 msgstr ""
 
-#: includes/quote-form.php:425
+#: includes/quote-form.php:470
 msgid "(obligatorio)"
 msgstr ""
 
-#: includes/quote-form.php:437
+#: includes/quote-form.php:483
 msgid "No llenes este campo"
 msgstr ""
 
-#: includes/quote-form.php:442
+#: includes/quote-form.php:488
 msgid "Nombre"
 msgstr ""
 
-#: includes/quote-form.php:448
+#: includes/quote-form.php:494
+msgid "Empresa o inmobiliaria"
+msgstr ""
+
+#: includes/quote-form.php:494
+msgid "(opcional)"
+msgstr ""
+
+#: includes/quote-form.php:500
 msgid "¿Cómo te contactamos?"
 msgstr ""
 
-#: includes/quote-form.php:449
+#: includes/quote-form.php:501
 msgid "Indica al menos uno: correo o teléfono/WhatsApp."
 msgstr ""
 
-#: includes/quote-form.php:452
+#: includes/quote-form.php:504
 msgid "Correo electrónico"
 msgstr ""
 
-#: includes/quote-form.php:457
+#: includes/quote-form.php:509
 msgid "Teléfono o WhatsApp"
 msgstr ""
 
-#: includes/quote-form.php:467
+#: includes/quote-form.php:519
 msgid "Servicio de interés"
 msgstr ""
 
-#: includes/quote-form.php:469
+#: includes/quote-form.php:521
 msgid "Selecciona una opción"
 msgstr ""
 
-#: includes/quote-form.php:477
+#: includes/quote-form.php:529
 msgid "Ubicación de la propiedad"
 msgstr ""
 
-#: includes/quote-form.php:478
+#: includes/quote-form.php:530
 msgid "Colonia o desarrollo"
 msgstr ""
 
-#: includes/quote-form.php:491
-msgid "Detalles de la propiedad"
+#: includes/quote-form.php:543
+msgid "Información adicional"
 msgstr ""
 
-#: includes/quote-form.php:492
-msgid "Tipo de propiedad, tamaño y fecha tentativa"
+#: includes/quote-form.php:544
+msgid "Tipo de propiedad, tamaño, canales donde se publicará y fecha tentativa"
 msgstr ""
 
 #. translators: %s: enlace al aviso de privacidad
-#: includes/quote-form.php:503
+#: includes/quote-form.php:555
 #, php-format
 msgid "He leído y acepto el %s."
 msgstr ""
 
-#: includes/quote-form.php:504
+#: includes/quote-form.php:556
 msgid "aviso de privacidad"
 msgstr ""
 
-#: includes/quote-form.php:507
+#: includes/quote-form.php:559
 msgid "He leído y acepto el aviso de privacidad."
 msgstr ""
 
-#: includes/quote-form.php:516
+#: includes/quote-form.php:568
 msgid "Solicitar cotización"
 msgstr ""
 
-#: includes/quote-form.php:533
+#: includes/quote-form.php:585
 msgid "Detalle de la solicitud"
 msgstr ""
 
-#: includes/quote-form.php:539
+#: includes/quote-form.php:589
+msgid "Empresa"
+msgstr ""
+
+#: includes/quote-form.php:592
 msgid "Servicio"
 msgstr ""
 
-#: includes/quote-form.php:543
+#: includes/quote-form.php:596
 msgid "Mensaje"
 msgstr ""
 
-#: includes/quote-form.php:544
+#: includes/quote-form.php:597
 msgid "Origen"
 msgstr ""
 
-#: includes/quote-form.php:545
-#: includes/quote-form.php:566
+#: includes/quote-form.php:598
+#: includes/quote-form.php:619
 msgid "Correo enviado"
 msgstr ""
 
-#: includes/quote-form.php:545
-#: includes/quote-form.php:574
-msgid "Sí"
-msgstr ""
-
-#: includes/quote-form.php:545
+#: includes/quote-form.php:598
 msgid "No (revisa la configuración de correo)"
 msgstr ""
 
-#: includes/quote-form.php:574
+#: includes/quote-form.php:627
 msgid "No"
 msgstr ""
 
 #. translators: %s: URL
-#: includes/quote-form.php:625
+#: includes/quote-form.php:678
 #, php-format
 msgid "VISITAZO: hay solicitudes recientes cuyo correo no pudo enviarse. Revísalas en <a href=\"%s\">Solicitudes</a> y configura el SMTP (ver README)."
 msgstr ""
@@ -548,7 +798,6 @@ msgid "No indexar esta página (noindex) y excluirla del sitemap"
 msgstr ""
 
 #: includes/seo.php:332
-#: includes/setup.php:27
 msgid "Servicios"
 msgstr ""
 
@@ -557,367 +806,380 @@ msgid "El número de WhatsApp debe tener entre 10 y 15 dígitos en formato inter
 msgstr ""
 
 #. translators: %s: valor
-#: includes/settings.php:105
+#: includes/settings.php:109
 #, php-format
 msgid "Identificador no válido: %s. Se dejó vacío."
 msgstr ""
 
-#: includes/settings.php:119
+#: includes/settings.php:123
 msgid "No tienes permisos suficientes."
 msgstr ""
 
-#: includes/settings.php:137
+#: includes/settings.php:144
 msgid "Prueba de correo — VISITAZO"
 msgstr ""
 
-#: includes/settings.php:137
+#: includes/settings.php:144
 msgid "Si recibes este mensaje, el sitio puede enviar correos al destinatario del formulario."
 msgstr ""
 
 #. translators: %s: correo
-#: includes/settings.php:140
+#: includes/settings.php:147
 #, php-format
 msgid "WordPress entregó el mensaje de prueba al servidor de correo para %s. Revisa la bandeja de entrada y la carpeta de spam para confirmar la recepción."
 msgstr ""
 
 #. translators: %s: error
-#: includes/settings.php:142
+#: includes/settings.php:149
 #, php-format
 msgid "El envío falló: %s"
 msgstr ""
 
 #. translators: %s: error
-#: includes/settings.php:142
+#: includes/settings.php:149
 msgid "error desconocido"
 msgstr ""
 
-#: includes/settings.php:186
+#: includes/settings.php:193
 msgid "Negocio y contacto"
 msgstr ""
 
-#: includes/settings.php:187
+#: includes/settings.php:194
 msgid "Formulario"
 msgstr ""
 
-#: includes/settings.php:188
+#: includes/settings.php:195
 msgid "SEO"
 msgstr ""
 
-#: includes/settings.php:189
+#: includes/settings.php:196
 msgid "Analítica"
 msgstr ""
 
-#: includes/settings.php:190
+#: includes/settings.php:197
 msgid "Herramientas"
 msgstr ""
 
-#: includes/settings.php:212
+#: includes/settings.php:219
 msgid "Nombre comercial"
 msgstr ""
 
-#: includes/settings.php:213
+#: includes/settings.php:220
 msgid "Descripción breve"
 msgstr ""
 
-#: includes/settings.php:213
+#: includes/settings.php:220
 msgid "Se usa como metadescripción por defecto y en los datos estructurados."
 msgstr ""
 
-#: includes/settings.php:214
+#: includes/settings.php:221
 msgid "Correo público"
 msgstr ""
 
-#: includes/settings.php:214
+#: includes/settings.php:221
 msgid "Se muestra en el pie y en Contacto. Vacío = oculto."
 msgstr ""
 
-#: includes/settings.php:215
+#: includes/settings.php:222
 msgid "Teléfono público"
 msgstr ""
 
-#: includes/settings.php:215
+#: includes/settings.php:222
 msgid "Opcional. Vacío = oculto."
 msgstr ""
 
-#: includes/settings.php:216
+#: includes/settings.php:223
 msgid "WhatsApp comercial"
 msgstr ""
 
-#: includes/settings.php:216
+#: includes/settings.php:223
 msgid "Formato internacional, solo dígitos: código de país + número. Ej. México: 52 seguido de 10 dígitos. <strong>Si queda vacío, todos los botones de WhatsApp se ocultan.</strong>"
 msgstr ""
 
-#: includes/settings.php:217
+#: includes/settings.php:224
 msgid "Mensaje prellenado"
 msgstr ""
 
-#: includes/settings.php:218
+#: includes/settings.php:225
 msgid "Botón flotante"
 msgstr ""
 
-#: includes/settings.php:218
+#: includes/settings.php:225
 msgid "Mostrar botón flotante de WhatsApp en todas las páginas"
 msgstr ""
 
-#: includes/settings.php:219
+#: includes/settings.php:226
 msgid "Localidades atendidas"
 msgstr ""
 
-#: includes/settings.php:219
+#: includes/settings.php:226
 msgid "Una por línea. Se usan en el formulario y en los datos estructurados (areaServed). Confirma la cobertura real antes de publicar."
 msgstr ""
 
-#: includes/settings.php:220
+#: includes/settings.php:227
 msgid "URL completa (https://…). Vacío = oculto."
 msgstr ""
 
-#: includes/settings.php:225
+#: includes/settings.php:234
+msgid "Automático: mostrar solo cuando haya proyectos reales publicados"
+msgstr ""
+
+#: includes/settings.php:235
+msgid "Ocultar la sección, el botón «Ver portafolio» y el enlace del menú"
+msgstr ""
+
+#: includes/settings.php:236
+msgid "Mostrar siempre"
+msgstr ""
+
+#: includes/settings.php:240
+msgid "Los proyectos de demostración no cuentan como proyectos reales."
+msgstr ""
+
+#: includes/settings.php:242
 msgid "Correo que recibe las solicitudes"
 msgstr ""
 
 #. translators: %s: correo
-#: includes/settings.php:225
+#: includes/settings.php:242
 #, php-format
 msgid "Vacío = correo del administrador (%s)."
 msgstr ""
 
 #. translators: %s: correo
-#: includes/settings.php:226
+#: includes/settings.php:243
 msgid "Asunto del correo"
 msgstr ""
 
-#: includes/settings.php:227
+#: includes/settings.php:244
 msgid "Servicios del formulario"
 msgstr ""
 
-#: includes/settings.php:227
+#: includes/settings.php:244
 msgid "Uno por línea con el formato <code>clave|Etiqueta visible</code>. La clave se usa en enlaces como <code>/contacto/?servicio=dron</code>."
 msgstr ""
 
-#: includes/settings.php:228
-msgid "Copia en el administrador"
-msgstr ""
-
-#: includes/settings.php:228
-msgid "Guardar una copia privada de cada solicitud (menú «Solicitudes»), útil si el correo falla"
-msgstr ""
-
-#: includes/settings.php:229
-msgid "Conservar copias (días)"
-msgstr ""
-
-#: includes/settings.php:229
-msgid "Después de este plazo se eliminan automáticamente. Indícalo también en el aviso de privacidad."
-msgstr ""
-
-#: includes/settings.php:230
-msgid "Límite por hora"
-msgstr ""
-
-#: includes/settings.php:230
-msgid "Máximo de solicitudes aceptadas por hora desde una misma conexión."
-msgstr ""
-
-#: includes/settings.php:231
-msgid "Página del aviso de privacidad"
-msgstr ""
-
-#: includes/settings.php:237
-msgid "— Usar la página de privacidad de WordPress —"
-msgstr ""
-
-#: includes/settings.php:242
-msgid "Envío de correo"
-msgstr ""
-
-#: includes/settings.php:242
-msgid "SMTP configurado mediante constantes en wp-config.php."
-msgstr ""
-
-#: includes/settings.php:242
-msgid "Sin SMTP propio: se usa la función de correo del hosting o el plugin SMTP que tengas activo. Consulta el README para configurar SMTP y prueba el envío en «Herramientas»."
+#: includes/settings.php:245
+msgid "Servicios de Fase 3"
 msgstr ""
 
 #: includes/settings.php:245
+msgid "Ofrecer en el formulario las opciones de campañas y generación de prospectos (claves marketing, campanas, ads, prospectos, leads). Déjalo desactivado hasta confirmar la capacidad operativa."
+msgstr ""
+
+#: includes/settings.php:246
+msgid "Copia en el administrador"
+msgstr ""
+
+#: includes/settings.php:246
+msgid "Guardar una copia privada de cada solicitud (menú «Solicitudes»), útil si el correo falla"
+msgstr ""
+
+#: includes/settings.php:247
+msgid "Conservar copias (días)"
+msgstr ""
+
+#: includes/settings.php:247
+msgid "Después de este plazo se eliminan automáticamente. Indícalo también en el aviso de privacidad."
+msgstr ""
+
+#: includes/settings.php:248
+msgid "Límite por hora"
+msgstr ""
+
+#: includes/settings.php:248
+msgid "Máximo de solicitudes aceptadas por hora desde una misma conexión."
+msgstr ""
+
+#: includes/settings.php:249
+msgid "Página del aviso de privacidad"
+msgstr ""
+
+#: includes/settings.php:255
+msgid "— Usar la página de privacidad de WordPress —"
+msgstr ""
+
+#: includes/settings.php:260
+msgid "Envío de correo"
+msgstr ""
+
+#: includes/settings.php:260
+msgid "SMTP configurado mediante constantes en wp-config.php."
+msgstr ""
+
+#: includes/settings.php:260
+msgid "Sin SMTP propio: se usa la función de correo del hosting o el plugin SMTP que tengas activo. Consulta el README para configurar SMTP y prueba el envío en «Herramientas»."
+msgstr ""
+
+#: includes/settings.php:263
 msgid "Se detectó otro plugin SEO: VISITAZO no imprimirá metadatos ni datos estructurados para evitar duplicados."
 msgstr ""
 
-#: includes/settings.php:247
+#: includes/settings.php:265
 msgid "Metadatos"
 msgstr ""
 
-#: includes/settings.php:247
+#: includes/settings.php:265
 msgid "Título, metadescripción, robots y Open Graph por página"
 msgstr ""
 
-#: includes/settings.php:248
+#: includes/settings.php:266
 msgid "Datos estructurados"
 msgstr ""
 
-#: includes/settings.php:248
+#: includes/settings.php:266
 msgid "Publicar JSON-LD del negocio y sus servicios (solo con datos configurados aquí)"
 msgstr ""
 
-#: includes/settings.php:249
+#: includes/settings.php:267
 msgid "Imagen para compartir (ID de medio)"
 msgstr ""
 
-#: includes/settings.php:249
+#: includes/settings.php:267
 msgid "ID de una imagen de 1200×630 px de la biblioteca de medios. Vacío = imagen predeterminada del tema."
 msgstr ""
 
-#: includes/settings.php:250
+#: includes/settings.php:268
 msgid "Sitemap"
 msgstr ""
 
-#: includes/settings.php:250
+#: includes/settings.php:268
 msgid "Sitemap nativo de WordPress. Envíalo en Google Search Console una vez publicado el sitio."
 msgstr ""
 
-#: includes/settings.php:252
+#: includes/settings.php:270
 msgid "Deja estos campos vacíos si no usarás analítica: no se cargará ningún script ni aviso de cookies. Si completas alguno, se mostrará un aviso de consentimiento y las etiquetas solo se cargarán cuando el visitante acepte."
 msgstr ""
 
-#: includes/settings.php:252
-msgid "Eventos enviados (sin datos personales): click_whatsapp, quote_start, generate_lead (solo tras un envío exitoso) y portfolio_view."
+#: includes/settings.php:270
+msgid "Eventos enviados (sin datos personales): generate_lead (solo tras un envío exitoso), quote_click, whatsapp_click, email_click y portfolio_view."
 msgstr ""
 
-#: includes/settings.php:253
+#: includes/settings.php:271
 msgid "Google Tag Manager"
 msgstr ""
 
-#: includes/settings.php:253
+#: includes/settings.php:271
 msgid "Formato GTM-XXXXXXX. Si usas GTM, configura GA4 dentro de GTM y deja vacío el campo GA4."
 msgstr ""
 
-#: includes/settings.php:254
+#: includes/settings.php:272
 msgid "Google Analytics 4"
 msgstr ""
 
-#: includes/settings.php:254
+#: includes/settings.php:272
 msgid "Formato G-XXXXXXXXXX."
 msgstr ""
 
-#: includes/settings.php:255
+#: includes/settings.php:273
 msgid "Meta Pixel"
 msgstr ""
 
-#: includes/settings.php:255
+#: includes/settings.php:273
 msgid "Identificador numérico del píxel."
 msgstr ""
 
-#: includes/settings.php:280
+#: includes/settings.php:298
 msgid "Crear páginas iniciales y menú"
 msgstr ""
 
-#: includes/settings.php:280
+#: includes/settings.php:298
 msgid "Crea Inicio, Servicios, Portafolio, Nosotros, Contacto y Aviso de privacidad con los patrones del tema, define la portada y crea el menú principal. No modifica páginas existentes con el mismo slug."
 msgstr ""
 
-#: includes/settings.php:281
+#: includes/settings.php:299
 msgid "Enviar correo de prueba"
 msgstr ""
 
 #. translators: %s: correo
-#: includes/settings.php:281
+#: includes/settings.php:299
 #, php-format
 msgid "Envía un mensaje a %s para verificar la configuración de correo."
 msgstr ""
 
 #. translators: %s: correo
-#: includes/settings.php:282
-msgid "Crear proyectos de demostración"
-msgstr ""
-
-#. translators: %s: correo
-#: includes/settings.php:282
-msgid "Crea 6 proyectos con ilustraciones y la etiqueta visible «Demostración». No se indexan en buscadores. Úsalos solo para revisar el diseño."
-msgstr ""
-
-#: includes/settings.php:283
+#: includes/settings.php:300
 msgid "Eliminar proyectos de demostración"
 msgstr ""
 
-#: includes/settings.php:283
+#. translators: %s: correo
+#: includes/settings.php:300
 msgid "Borra definitivamente los proyectos de demostración y sus imágenes. No afecta a proyectos reales."
 msgstr ""
 
-#: includes/settings.php:302
+#: includes/settings.php:320
 msgid "Ajustes"
 msgstr ""
 
-#: includes/setup.php:21
-msgid "Inicio"
+#: includes/setup.php:225
+msgid "Idiomas creados en Polylang: Español (predeterminado) e English."
 msgstr ""
 
-#: includes/setup.php:39
-msgid "Nosotros"
-msgstr ""
-
-#: includes/setup.php:45
-msgid "Contacto"
-msgstr ""
-
-#: includes/analytics.php:44
-#: includes/setup.php:51
-msgid "Aviso de privacidad"
-msgstr ""
-
-#: includes/setup.php:93
+#: includes/setup.php:238
 msgid "El tema VISITAZO no está activo: las páginas se crearán vacías. Activa el tema y vuelve a ejecutar el asistente sobre páginas nuevas."
 msgstr ""
 
 #. translators: %s: título
-#: includes/setup.php:101
+#: includes/setup.php:256
 #, php-format
 msgid "Ya existía «%s»; no se modificó."
 msgstr ""
 
 #. translators: %s: título
-#: includes/setup.php:130
+#: includes/setup.php:288
 #, php-format
 msgid "Página creada: «%s»."
 msgstr ""
 
-#: includes/setup.php:178
+#: includes/setup.php:306
 msgid "Menú principal creado (Apariencia › Editor › Navegación)."
 msgstr ""
 
 #. translators: %s: título
-#: includes/setup.php:298
+#: includes/setup.php:352
+#, php-format
+msgid "Página en inglés creada: «%s»."
+msgstr ""
+
+#: includes/setup.php:383
+msgid "Menú en inglés creado."
+msgstr ""
+
+#. translators: %s: título
+#: includes/setup.php:524
 #, php-format
 msgid "Proyecto de demostración creado: %s"
 msgstr ""
 
-#: includes/setup.php:300
+#: includes/setup.php:526
 msgid "Los proyectos de demostración ya existían."
 msgstr ""
 
 #. translators: %d: número
-#: includes/setup.php:331
+#: includes/setup.php:557
 #, php-format
 msgid "Se eliminaron %d proyectos de demostración y sus imágenes."
 msgstr ""
 
 #. translators: %s: URL
-#: includes/setup.php:357
+#: includes/setup.php:583
 #, php-format
 msgid "VISITAZO: hay proyectos de <strong>demostración</strong> publicados (con etiqueta visible). Elimínalos antes del lanzamiento desde <a href=\"%s\">Ajustes › VISITAZO › Herramientas</a>."
 msgstr ""
 
-#: visitazo-core.php:62
+#: visitazo-core.php:65
 msgid "Este campo es obligatorio."
 msgstr ""
 
-#: visitazo-core.php:69
+#: visitazo-core.php:73
 msgid "Enviando…"
 msgstr ""
 
-#: visitazo-core.php:71
+#: visitazo-core.php:75
 msgid "No pudimos conectar con el servidor. Revisa tu conexión e inténtalo de nuevo."
 msgstr ""
 
-#: visitazo-core.php:72
+#: visitazo-core.php:76
 #, php-format
 msgid "Mostrando %d proyectos."
 msgstr ""

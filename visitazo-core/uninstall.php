@@ -12,6 +12,7 @@
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
 delete_option( 'visitazo_settings' );
+delete_option( 'visitazo_home_editorial' );
 
 $vz_requests = get_posts(
 	array(

@@ -1607,3 +1607,95 @@ msgstr ""
 
 msgid "VISITAZO, ir al inicio"
 msgstr "VISITAZO, go to home page"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Fotografía, video y dron para inmobiliarias, asesores y desarrolladores."
+msgstr "Photography, video and drone for real estate agencies, agents and developers."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Tres formatos para presentar cada propiedad."
+msgstr "Three formats to present every property."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Interiores y exteriores con luz natural y verticales rectas."
+msgstr "Interiors and exteriors with natural light and straight verticals."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Un recorrido cinematográfico, de la llegada a la vista."
+msgstr "A cinematic walkthrough, from arrival to the view."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Ubicación, entorno y cercanía al mar desde el aire."
+msgstr "Location, surroundings and distance to the sea, from above."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Cotizar"
+msgstr "Get a quote"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "También: recorridos audiovisuales y contenido para redes."
+msgstr "Also: property walkthroughs and social media content."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Ver todos los servicios"
+msgstr "See all services"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Intención comercial"
+msgstr "Commercial intent"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Cada toma, pensada para dónde se publica."
+msgstr "Every shot planned for where it will run."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Composición, verticales rectas y luz natural."
+msgstr "Composition, straight verticals and natural light."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "La luz y los accesos de cada zona."
+msgstr "The light and access of every area."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "De Puerto Vallarta a Punta de Mita."
+msgstr "From Puerto Vallarta to Punta de Mita."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Otras zonas, según fecha y producción."
+msgstr "Other areas, depending on date and production."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Bahía de Banderas"
+msgstr "Banderas Bay"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Esquema ilustrativo, no a escala"
+msgstr "Illustrative diagram, not to scale"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "¿Tienes una propiedad por presentar?"
+msgstr "Have a property to present?"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Nos cuentas qué necesitas"
+msgstr "Tell us what you need"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Producimos con la mejor luz"
+msgstr "We shoot in the best light"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Recibes todo listo para publicar"
+msgstr "Receive it ready to publish"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Te respondemos con una propuesta."
+msgstr "We reply with a proposal."
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "O escríbenos a"
+msgstr "Or write to"
+
+#: patterns/home-*.php (Inicio editorial 1.3.0)
+msgid "Inicio editorial"
+msgstr "Editorial home"

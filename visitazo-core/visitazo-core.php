@@ -3,7 +3,7 @@
  * Plugin Name:       VISITAZO Core
  * Plugin URI:        https://example.com/visitazo
  * Description:       Funcionalidad persistente del sitio VISITAZO: portafolio de proyectos, formulario de cotización con antispam, botón de WhatsApp, SEO local (metadatos, Open Graph, datos estructurados), analítica opcional con consentimiento y asistente de páginas iniciales.
- * Version:           1.2.1
+ * Version:           1.3.0
  * Requires at least: 6.6
  * Tested up to:      7.2
  * Requires PHP:      7.4
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'VISITAZO_CORE_VERSION', '1.2.1' );
+define( 'VISITAZO_CORE_VERSION', '1.3.0' );
 define( 'VISITAZO_CORE_FILE', __FILE__ );
 define( 'VISITAZO_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'VISITAZO_CORE_URL', plugin_dir_url( __FILE__ ) );
@@ -34,6 +34,7 @@ require_once VISITAZO_CORE_DIR . 'includes/mail.php';
 require_once VISITAZO_CORE_DIR . 'includes/setup.php';
 require_once VISITAZO_CORE_DIR . 'includes/settings.php';
 require_once VISITAZO_CORE_DIR . 'includes/brand-v2.php';
+require_once VISITAZO_CORE_DIR . 'includes/home-editorial.php';
 
 add_action(
 	'init',

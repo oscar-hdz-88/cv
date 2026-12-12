@@ -413,6 +413,13 @@
 			"postTypes": [
 				"page"
 			]
+		},
+		{
+			"name": "page-home-editorial",
+			"title": "Inicio editorial",
+			"postTypes": [
+				"page"
+			]
 		}
 	]
 }
