@@ -41,7 +41,7 @@ add_action(
 			<p id="vz-consent-text">
 				<?php esc_html_e( 'Usamos cookies de medición y publicidad solo si las aceptas. Nos ayudan a entender cómo se usa el sitio.', 'visitazo-core' ); ?>
 				<?php if ( $privacy ) : ?>
-					<a href="<?php echo esc_url( $privacy ); ?>"><?php esc_html_e( 'Más información', 'visitazo-core' ); ?></a>
+					<a href="<?php echo esc_url( $privacy ); ?>"><?php esc_html_e( 'Aviso de privacidad', 'visitazo-core' ); ?></a>
 				<?php endif; ?>
 			</p>
 			<div class="vz-consent__actions">
